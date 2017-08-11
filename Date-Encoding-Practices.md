@@ -5,11 +5,11 @@
 
 A *supplied dateline date* is a date printed in the dateline in the original publication. It must be tagged with:
 
-1. `@when` (for a single date [yyyy-mm-dd]); or
+1. **`@when`** (for a single date [yyyy-mm-dd]); or
 
-2. `@from`/`@to` (for a date range); or
+2. **`@from`/`@to`** (for a date range); or
 
-3. `@notBefore`/`@notAfter`/`@when`/`@ana` (for imprecise date [yyyy-mm or yyyy])
+3. **`@notBefore`/`@notAfter`/`@when`/`@ana`** (for imprecise date [yyyy-mm or yyyy])
   - If the supplied date is imprecise (e.g., the date is only a year or month in a year) and you can determine a more precise date range, record this date range with `@notBefore`/`@notAfter` and the method used for this analysis with `@ana`.
 
 
@@ -17,11 +17,11 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 
 An *undated document* is a document whose dateline in the original publication is missing a date or is labeled "undated" or the like. It must be tagged with:
 
-1. `@when` (for a single date that **can** be reasonably determined); or
+1. **`@when`/`@ana`** (for a single date that **can** be reasonably determined); or
 
-2. `@from`/`@to` (for a date range that **can** be reasonably determined); or
+2. **`@from`/`@to`/`@ana`** (for a date range that **can** be reasonably determined); or
 
-3. `@notBefore`/`@notAfter` (when the date or date range **cannot** be reasonably determined and thus can only be inferred using less precise methods, such as preceding/following document dates or volume dates).
+3. **`@notBefore`/`@notAfter`/`@ana`** (when the date or date range **cannot** be reasonably determined and thus can only be inferred using less precise methods, such as preceding/following document dates or volume dates).
 
 Record the method used for this analysis with `@ana`.
 
