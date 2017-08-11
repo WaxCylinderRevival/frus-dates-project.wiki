@@ -1,4 +1,3 @@
 * [FRUS Search Prototype](https://history.state.gov/exist/apps/frus-dates/)
-* [History@State](https://history.state.gov)
 * [TEI Guidelines (P5)](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html)
 * [UWisc - Browse FRUS](http://digicoll.library.wisc.edu/cgi-bin/FRUS/FRUS-idx?type=browse&scope=FRUS.FRUS1)
