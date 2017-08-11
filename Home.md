@@ -1,1 +1,9 @@
-Welcome to the frus-dates-project wiki!
+Welcome!
+
+# Introduction to the FRUS Dates Project
+
+...
+
+# Table of Contents
+
+...
