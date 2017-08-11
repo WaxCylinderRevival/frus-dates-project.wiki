@@ -1,5 +1,6 @@
 ## Tagging dateline dates in retrospectively digitized volumes
 
+
 ### Case 1: Document has a supplied dateline date
 
 A *supplied dateline date* is a date printed in the dateline in the original publication. It must be tagged with:
@@ -8,6 +9,7 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 2. `@from`/`@to` (for a date range)
 
 If these dates are precise to the day, then this is sufficient. If the supplied date is imprecise (e.g., the date is only a year or month in a year) and you can determine a more precise date range, record this date range with `@notBefore`/`@notAfter` and the method used for this analysis with `@ana`.
+
 
 ### Case 2: Document does not have a supplied dateline date
 
@@ -18,6 +20,15 @@ An *undated document* is a document whose dateline in the original publication i
 3. `@notBefore`/`@notAfter` (when the date or date range **cannot** be reasonably determined and thus can only be inferred using less precise methods, such as preceding/following document dates or volume dates).
 
 Record the method used for this analysis with `@ana`.
+
+
+***
+
+
+## Tagging dateline dates in currently published volumes
+
+
+...
 
 
 ***
