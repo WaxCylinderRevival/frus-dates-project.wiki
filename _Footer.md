@@ -6,10 +6,10 @@
     <img src="http://i.creativecommons.org/p/zero/1.0/88x31.png" style="border-style: none;" alt="CC0" />
   </a>
   <br />
-  To the extent possible under law,
+  To the extent possible under law, the 
   <a rel="dct:publisher"
      href="https://history.state.gov">
-    <span property="dct:title">Amanda Ross</span></a>
+    <span property="dct:title">Office of the Historian at the U.S. Department of State</span></a>
   has waived all copyright and related or neighboring rights to
   <span property="dct:title">FRUS Dates Project</span>.
 This work is published from:
