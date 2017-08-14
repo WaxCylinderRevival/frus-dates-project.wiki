@@ -42,6 +42,11 @@ Examples:
 ```xml
 <date when="1954-07-30" ana="#date_undated-inferred-from-document-head">undated</date>
 ```
+
+* https://history.state.gov/historicaldocuments/frus1955-57v01/d99
+```xml
+<date when="1955-04-05" ana="#date_undated-inferred-from-document-content-and-sibling-dates">undated</date>
+```
 *****
 2. When a precise date range can be reasonably determined, use **`@from`/`@to`/`@ana`**
 
