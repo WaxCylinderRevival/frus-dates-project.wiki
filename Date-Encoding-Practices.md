@@ -18,25 +18,25 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 
 An *undated document* is a document whose dateline in the original publication is missing a date or is labeled "undated" or the like. It must be tagged with:
 
-#### **`@when`/`@ana`** (for a single date that **can** be reasonably determined); or
+#### A. **`@when`/`@ana`** (for a single date that **can** be reasonably determined); or
 
-* https://history.state.gov/historicaldocuments/frus1950v03/d183
+A.1. https://history.state.gov/historicaldocuments/frus1950v03/d183
 ```xml
 <date when="1950-09-15T14:40:00-04:00" 
   ana="#date_undated-inferred-from-document-head">undated</date>
 ```
 
-#### **`@from`/`@to`/`@ana`** (for a date range that **can** be reasonably determined); or
+#### B. **`@from`/`@to`/`@ana`** (for a date range that **can** be reasonably determined); or
 
-* https://history.state.gov/historicaldocuments/frus1950v03/d437
+B.1. https://history.state.gov/historicaldocuments/frus1950v03/d437
 ```xml
 <date from="1950-03-22" to="1950-03-24" 
   ana="#date_undated-inferred-from-document-head">undated</date>
 ```
 
-#### **`@notBefore`/`@notAfter`/`@ana`** (when the date or date range **cannot** be reasonably determined and thus can only be inferred using less precise methods, such as preceding/following document dates or volume dates).
+#### C. **`@notBefore`/`@notAfter`/`@ana`** (when the date or date range **cannot** be reasonably determined and thus can only be inferred using less precise methods, such as preceding/following document dates or volume dates).
 
-* https://history.state.gov/historicaldocuments/frus1950v03/d669
+C.1. https://history.state.gov/historicaldocuments/frus1950v03/d669
 ```xml
 <date notBefore="1950-04-06T00:00:00-05:00" 
   notAfter="1950-05-26T23:59:59-05:00" 
