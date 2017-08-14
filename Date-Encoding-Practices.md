@@ -27,6 +27,16 @@ Examples:
 <date when="1950-09-15T14:40:00-04:00" 
   ana="#date_undated-inferred-from-document-head">undated</date>
 ```
+
+* https://history.state.gov/historicaldocuments/frus1952-54v15p2/d927
+```xml
+<date when="1954-07-30T15:00:00-04:00" ana="#date_undated-inferred-from-document-head">undated</date>
+```
+
+* https://history.state.gov/historicaldocuments/frus1952-54v15p2/d928
+```xml
+<date when="1954-07-30" ana="#date_undated-inferred-from-document-head">undated</date>
+```
 *****
 2. When a precise date range can be reasonably determined, use **`@from`/`@to`/`@ana`**
 
@@ -38,10 +48,6 @@ Examples:
   ana="#date_undated-inferred-from-document-head">undated</date>
 ```
 
-* https://history.state.gov/historicaldocuments/frus1952-54v15p2/d927
-```xml
-<date when="1954-07-30T15:00:00-04:00" ana="#date_undated-inferred-from-document-head">undated</date>
-```
 *****
 3. When the date or date range **cannot** be reasonably determined and thus can only be inferred using less precise methods (such as preceding/following document dates or volume date), use **`@notBefore`/`@notAfter`/`@ana`**
 
