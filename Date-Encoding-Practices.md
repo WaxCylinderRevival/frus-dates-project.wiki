@@ -28,6 +28,11 @@ Examples:
   ana="#date_undated-inferred-from-document-head">undated</date>
 ```
 
+* https://history.state.gov/historicaldocuments/frus1952-54v15p2/d886
+```xml
+<date when="1954-04-13" ana="#date_undated-inferred-from-document-head">undated</date>
+```
+
 * https://history.state.gov/historicaldocuments/frus1952-54v15p2/d927
 ```xml
 <date when="1954-07-30T15:00:00-04:00" ana="#date_undated-inferred-from-document-head">undated</date>
