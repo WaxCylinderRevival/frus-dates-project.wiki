@@ -20,9 +20,24 @@ An *undated document* is a document whose dateline in the original publication i
 
 I. **`@when`/`@ana`** (for a single date that **can** be reasonably determined); or
 
+  I.a. https://history.state.gov/historicaldocuments/frus1950v03/d183
+```xml
+<date when="1950-09-15T14:40:00-04:00" ana="#date_undated-inferred-from-document-head">undated</date>
+```
+
 II. **`@from`/`@to`/`@ana`** (for a date range that **can** be reasonably determined); or
 
+  II.a. https://history.state.gov/historicaldocuments/frus1950v03/d437
+```xml
+<date from="1950-03-22" to="1950-03-24" ana="#date_undated-inferred-from-document-head">undated</date>
+```
+
 III. **`@notBefore`/`@notAfter`/`@ana`** (when the date or date range **cannot** be reasonably determined and thus can only be inferred using less precise methods, such as preceding/following document dates or volume dates).
+
+  III.a. https://history.state.gov/historicaldocuments/frus1950v03/d669
+```xml
+<date notBefore="1950-04-06T00:00:00-05:00" notAfter="1950-05-26T23:59:59-05:00" ana="#date_undated-inferred-from-document-content">undated</date>
+```
 
 Record the method used for this analysis with `@ana`.
 
