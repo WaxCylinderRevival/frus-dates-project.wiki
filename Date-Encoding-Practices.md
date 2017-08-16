@@ -88,7 +88,6 @@ An *undated document* is a document whose dateline in the original publication i
 <date when="1919-05-27T16:00:00+01:00" 
   ana="#date_undated-inferred-from-document-head"
   >May 27, 1919, 4 p.m.</date>
-</dateline>
 ```
 
 * https://history.state.gov/historicaldocuments/frus1944Quebec/d173
