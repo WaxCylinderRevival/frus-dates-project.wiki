@@ -42,7 +42,7 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 
 *****
 
-1.3. For imprecise dates (such as _1969_ or _May 1921_), use **`@notBefore`/`@notAfter`/`@when`/`@ana`**
+1.3. For imprecise dates for which a precise date cannot be determined (such as _May 1921_), use **`@notBefore`/`@notAfter`/`@when`/`@ana`**
 
 1.3.1. Examples:
 
