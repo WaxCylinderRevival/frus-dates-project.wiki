@@ -35,7 +35,7 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 
 1.2.1. Examples:
 
-* https://history.state.gov/historicaldocuments/frus1941-43/d
+* https://history.state.gov/historicaldocuments/frus1941-43/d449
 ```xml
 <date from="1943-01-22" to="1943-01-23"
   >January 22–23, 1943</date>
