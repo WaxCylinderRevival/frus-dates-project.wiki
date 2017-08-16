@@ -5,11 +5,28 @@
 
 A *supplied dateline date* is a date printed in the dateline in the original publication. It must be tagged with:
 
-**`@when`** (for a single date [yyyy-mm-dd]); or
+1.1. `@when`** (for a single date [yyyy-mm-dd])
 
-**`@from`/`@to`** (for a date range); or
+Examples:
 
-**`@notBefore`/`@notAfter`/`@when`/`@ana`** (for imprecise date [yyyy-mm or yyyy])
+
+* https://history.state.gov/historicaldocuments/frus1950v01/d331
+```xml
+<date when="1950-06-08">June 8, 1950</date>
+```
+
+* https://history.state.gov/historicaldocuments/frus1969-76ve01/d249
+```xml
+<date when="1971-01-22T17:27:00+00:00">January 22, 1971, 1727Z</date>
+```
+
+*****
+
+1.2. `@from`/`@to`** (for a date range)
+
+*****
+
+1.3. `@notBefore`/`@notAfter`/`@when`/`@ana`** (for imprecise date [yyyy-mm or yyyy])
 
    - If the supplied date is imprecise (e.g., the date is only a year or month in a year) and you can determine a more precise date range, record this date range with `@notBefore`/`@notAfter` and the method used for this analysis with `@ana`.
 
@@ -22,10 +39,22 @@ An *undated document* is a document whose dateline in the original publication i
 
 Examples:
 
+* https://history.state.gov/historicaldocuments/frus1919Parisv06/d8
+```xml
+<date when="1919-05-27T16:00:00+01:00" 
+ana="#date_undated-inferred-from-document-head">May 27, 1919, 4 p.m.</date>
+</dateline>
+```
+
 * https://history.state.gov/historicaldocuments/frus1950v03/d183
 ```xml
 <date when="1950-09-15T14:40:00-04:00" 
   ana="#date_undated-inferred-from-document-head">undated</date>
+```
+
+* https://history.state.gov/historicaldocuments/frus1952-54v01p2/d34
+```xml
+<date when="1953-03-18" ana="#date_undated-inferred-from-document-head">March 18, 1953</date>
 ```
 
 * https://history.state.gov/historicaldocuments/frus1952-54v15p2/d886
@@ -56,6 +85,11 @@ Examples:
 ```xml
 <date from="1950-03-22" to="1950-03-24" 
   ana="#date_undated-inferred-from-document-head">undated</date>
+```
+
+* https://history.state.gov/historicaldocuments/frus1950v01/d57
+```xml
+<date from="1950-02-02T11:00:00-05:00" to="1950-02-02T13:00:00-05:00" ana="#date_undated-inferred-from-document-head">February 2, 1950, 11 a.m. to 1 p.m.</date>
 ```
 
 *****
