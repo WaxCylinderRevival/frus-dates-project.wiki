@@ -23,6 +23,8 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
   >1969</date>
 ```
 
+{Try to recreate steps to find publication date of essay, include screenshots of footnote}
+
 * https://history.state.gov/historicaldocuments/frus1969-76ve01/d249
 ```xml
 <date when="1971-01-22T17:27:00+00:00"
@@ -42,6 +44,8 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 <date from="1943-01-22" to="1943-01-23"
   >January 22–23, 1943</date>
 ```
+
+* {Include #2 from/to with time range}
 
 *****
 
