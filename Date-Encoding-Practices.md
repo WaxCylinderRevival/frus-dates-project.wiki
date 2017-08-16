@@ -160,7 +160,7 @@ An *undated document* is a document whose dateline in the original publication i
 
 *****
 
-2.3. When the date or date range **cannot** be reasonably determined and thus can only be inferred using less precise methods (such as preceding/following document dates or volume date), use **`@notBefore`/`@notAfter`/`@ana`**
+2.3. When the date or date range **cannot** be reasonably determined and thus can only be inferred using less precise methods (such as preceding/following document dates or volume date range), use **`@notBefore`/`@notAfter`/`@ana`**
 
 2.3.1. Examples:
 
