@@ -55,8 +55,8 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 
 * https://history.state.gov/historicaldocuments/frus1964-68v30/d161
 ```xml
-<date notBefore="1966-06-29T00:00:00" 
-  notAfter="1966-06-30T23:59:59" 
+<date notBefore="1966-06-29T00:00:00-04:00" 
+  notAfter="1966-06-30T23:59:59-04:00" 
   ana="#date_imprecise-inferred-from-sibling-dates" 
   when="1966-06">June 1966</date>
 ```
@@ -167,7 +167,8 @@ An *undated document* is a document whose dateline in the original publication i
 ```xml
 <date notBefore="1950-04-06T00:00:00-05:00" 
   notAfter="1950-05-26T23:59:59-05:00" 
-  ana="#date_undated-inferred-from-document-content">undated</date>
+  ana="#date_undated-inferred-from-document-content"
+  >undated</date>
 ```
 
 ***
