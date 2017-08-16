@@ -60,34 +60,43 @@ ana="#date_undated-inferred-from-document-head">May 27, 1919, 4 p.m.</date>
 
 * https://history.state.gov/historicaldocuments/frus1952-54v01p2/d34
 ```xml
-<date when="1953-03-18" ana="#date_undated-inferred-from-document-head">March 18, 1953</date>
+<date when="1953-03-18" 
+  ana="#date_undated-inferred-from-document-head"
+  >March 18, 1953</date>
 ```
 
 * https://history.state.gov/historicaldocuments/frus1952-54v15p2/d886
 ```xml
-<date when="1954-04-13" ana="#date_undated-inferred-from-document-head">undated</date>
+<date when="1954-04-13" 
+  ana="#date_undated-inferred-from-document-head"
+  >undated</date>
 ```
 
 * https://history.state.gov/historicaldocuments/frus1952-54v15p2/d927
 ```xml
-<date when="1954-07-30T15:00:00-04:00" ana="#date_undated-inferred-from-document-head">undated</date>
+<date when="1954-07-30T15:00:00-04:00" 
+  ana="#date_undated-inferred-from-document-head"
+  >undated</date>
 ```
 
 * https://history.state.gov/historicaldocuments/frus1952-54v15p2/d928
 ```xml
-<date when="1954-07-30" ana="#date_undated-inferred-from-document-head">undated</date>
+<date when="1954-07-30" 
+  ana="#date_undated-inferred-from-document-head"
+  >undated</date>
 ```
 
 * https://history.state.gov/historicaldocuments/frus1955-57v01/d99
 ```xml
-<date when="1955-04-05" ana="#date_undated-inferred-from-document-content-and-sibling-dates">undated</date>
+<date when="1955-04-05" 
+  ana="#date_undated-inferred-from-document-content-and-sibling-dates"
+  >undated</date>
 ```
 *****
 
 2.2. When a precise date range can be reasonably determined, use **`@from`/`@to`/`@ana`**
 
 2.2.1. Examples:
-
 
 * https://history.state.gov/historicaldocuments/frus1946v02/d240
 ```xml
@@ -116,7 +125,6 @@ ana="#date_undated-inferred-from-document-head">May 27, 1919, 4 p.m.</date>
 2.3. When the date or date range **cannot** be reasonably determined and thus can only be inferred using less precise methods (such as preceding/following document dates or volume date), use **`@notBefore`/`@notAfter`/`@ana`**
 
 2.3.1. Examples:
-
 
 * https://history.state.gov/historicaldocuments/frus1914-20v02/d264
 ```xml
