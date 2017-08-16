@@ -109,6 +109,16 @@ Examples:
 
 Examples:
 
+
+* https://history.state.gov/historicaldocuments/frus1914-20v02/d264
+```xml
+<date notBefore="1917-09-25T00:00:00-05:00" 
+  notAfter="1917-09-26T23:00:00-05:00" 
+  ana="#date_undated-inferred-from-sibling-dates">
+    <hi rend="italic">undated</hi>
+</date>
+```
+
 * https://history.state.gov/historicaldocuments/frus1950v03/d669
 ```xml
 <date notBefore="1950-04-06T00:00:00-05:00" 
