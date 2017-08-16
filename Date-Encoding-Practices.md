@@ -15,6 +15,11 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 <date when="1950-06-08">June 8, 1950</date>
 ```
 
+* https://history.state.gov/historicaldocuments/frus1969-76v01/d4
+```xml
+<date when="1969-04-01" ana="#date_imprecise-inferred-from-outside-research">1969</date>
+```
+
 * https://history.state.gov/historicaldocuments/frus1969-76ve01/d249
 ```xml
 <date when="1971-01-22T17:27:00+00:00">January 22, 1971, 1727Z</date>
@@ -34,6 +39,24 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
    - If the supplied date is imprecise (e.g., the date is only a year or month in a year) and you can determine a more precise date range, record this date range with `@notBefore`/`@notAfter` and the method used for this analysis with `@ana`.
 
 1.3.1. Examples:
+
+* https://history.state.gov/historicaldocuments/frus1916Supp/d254
+```xml
+<date notBefore="1915-04-01T00:00:00+00:00" 
+  notAfter="1915-04-30T23:59:59+00:00" 
+  ana="#date_imprecise-inferred-from-date-rules" 
+  when="1915-04">
+      <hi rend="italic">April 1915</hi>
+</date>
+```
+
+* https://history.state.gov/historicaldocuments/frus1964-68v30/d161
+```xml
+<date notBefore="1966-06-29T00:00:00" 
+  notAfter="1966-06-30T23:59:59" 
+  ana="#date_imprecise-inferred-from-sibling-dates" 
+  when="1966-06">June 1966</date>
+```
 
 *****
 
