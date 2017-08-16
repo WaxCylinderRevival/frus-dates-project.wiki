@@ -5,7 +5,7 @@
 
 A *supplied dateline date* is a date printed in the dateline in the original publication. It must be tagged with:
 
-1.1. `@when`** (for a single date [yyyy-mm-dd])
+1.1. `@when` (for a single date [yyyy-mm-dd])
 
 1.1.1. Examples:
 
@@ -17,24 +17,27 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 
 * https://history.state.gov/historicaldocuments/frus1969-76v01/d4
 ```xml
-<date when="1969-04-01" ana="#date_imprecise-inferred-from-outside-research">1969</date>
+<date when="1969-04-01" 
+  ana="#date_imprecise-inferred-from-outside-research"
+  >1969</date>
 ```
 
 * https://history.state.gov/historicaldocuments/frus1969-76ve01/d249
 ```xml
-<date when="1971-01-22T17:27:00+00:00">January 22, 1971, 1727Z</date>
+<date when="1971-01-22T17:27:00+00:00"
+  >January 22, 1971, 1727Z</date>
 ```
 
 *****
 
-1.2. `@from`/`@to`** (for a date range)
+1.2. `@from`/`@to` (for a date range)
 
 1.2.1. Examples:
 
 
 *****
 
-1.3. `@notBefore`/`@notAfter`/`@when`/`@ana`** (for imprecise date [yyyy-mm or yyyy])
+1.3. `@notBefore`/`@notAfter`/`@when`/`@ana` (for imprecise date [yyyy-mm or yyyy])
 
    - If the supplied date is imprecise (e.g., the date is only a year or month in a year) and you can determine a more precise date range, record this date range with `@notBefore`/`@notAfter` and the method used for this analysis with `@ana`.
 
