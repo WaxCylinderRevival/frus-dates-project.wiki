@@ -81,6 +81,15 @@ ana="#date_undated-inferred-from-document-head">May 27, 1919, 4 p.m.</date>
 
 Examples:
 
+
+* https://history.state.gov/historicaldocuments/frus1946v02/d240
+```xml
+<date from="1946-07-04T17:45:00+01:00" 
+  to="1946-07-04T18:50:00+01:00" 
+  ana="#date_undated-inferred-from-document-head"
+  >July 4, 1946, 5:45 p.m. to 6:50 p.m.</date>
+```
+
 * https://history.state.gov/historicaldocuments/frus1950v03/d437
 ```xml
 <date from="1950-03-22" to="1950-03-24" 
@@ -89,7 +98,10 @@ Examples:
 
 * https://history.state.gov/historicaldocuments/frus1950v01/d57
 ```xml
-<date from="1950-02-02T11:00:00-05:00" to="1950-02-02T13:00:00-05:00" ana="#date_undated-inferred-from-document-head">February 2, 1950, 11 a.m. to 1 p.m.</date>
+<date from="1950-02-02T11:00:00-05:00" 
+  to="1950-02-02T13:00:00-05:00" 
+  ana="#date_undated-inferred-from-document-head"
+  >February 2, 1950, 11 a.m. to 1 p.m.</date>
 ```
 
 *****
