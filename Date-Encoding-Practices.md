@@ -5,6 +5,8 @@
 
 A *supplied dateline date* is a date printed in the dateline in the original publication.
 
+/Users/atrossity/Desktop/Screen Shot 2017-08-16 at 1.21.42 PM.png
+
 1.1. For single dates (such as _January 1, 1918_ or _November 2, 1944, 5 p.m._), use **`@when`**
 
 1.1.1. Examples:
@@ -69,6 +71,8 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 ### 2. Document does not have a supplied dateline date
 
 An *undated document* is a document whose dateline in the original publication is missing a date or is labeled "undated" or the like.
+
+/Users/atrossity/Desktop/Screen Shot 2017-08-16 at 1.26.37 PM.png
 
 2.1. When a precise single date can be reasonably determined, use **`@when`/`@ana`**
 
