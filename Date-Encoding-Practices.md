@@ -7,7 +7,7 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 
 1.1. `@when`** (for a single date [yyyy-mm-dd])
 
-Examples:
+1.1.1. Examples:
 
 
 * https://history.state.gov/historicaldocuments/frus1950v01/d331
@@ -24,20 +24,25 @@ Examples:
 
 1.2. `@from`/`@to`** (for a date range)
 
+1.2.1. Examples:
+
+
 *****
 
 1.3. `@notBefore`/`@notAfter`/`@when`/`@ana`** (for imprecise date [yyyy-mm or yyyy])
 
    - If the supplied date is imprecise (e.g., the date is only a year or month in a year) and you can determine a more precise date range, record this date range with `@notBefore`/`@notAfter` and the method used for this analysis with `@ana`.
 
+1.3.1. Examples:
+
 
 ### Case 2: Document does not have a supplied dateline date
 
 An *undated document* is a document whose dateline in the original publication is missing a date or is labeled "undated" or the like.
 
-1. When a precise single date can be reasonably determined, use **`@when`/`@ana`**
+2.1. When a precise single date can be reasonably determined, use **`@when`/`@ana`**
 
-Examples:
+2.1.1. Examples:
 
 * https://history.state.gov/historicaldocuments/frus1919Parisv06/d8
 ```xml
@@ -77,9 +82,10 @@ ana="#date_undated-inferred-from-document-head">May 27, 1919, 4 p.m.</date>
 <date when="1955-04-05" ana="#date_undated-inferred-from-document-content-and-sibling-dates">undated</date>
 ```
 *****
-2. When a precise date range can be reasonably determined, use **`@from`/`@to`/`@ana`**
 
-Examples:
+2.2. When a precise date range can be reasonably determined, use **`@from`/`@to`/`@ana`**
+
+2.2.1. Examples:
 
 
 * https://history.state.gov/historicaldocuments/frus1946v02/d240
@@ -105,9 +111,10 @@ Examples:
 ```
 
 *****
-3. When the date or date range **cannot** be reasonably determined and thus can only be inferred using less precise methods (such as preceding/following document dates or volume date), use **`@notBefore`/`@notAfter`/`@ana`**
 
-Examples:
+2.3. When the date or date range **cannot** be reasonably determined and thus can only be inferred using less precise methods (such as preceding/following document dates or volume date), use **`@notBefore`/`@notAfter`/`@ana`**
+
+2.3.1. Examples:
 
 
 * https://history.state.gov/historicaldocuments/frus1914-20v02/d264
