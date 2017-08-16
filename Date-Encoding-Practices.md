@@ -1,7 +1,7 @@
 ## Tagging dateline dates in retrospectively digitized volumes
 
 
-### Case 1: Document has a supplied dateline date
+### 1. Document has a supplied dateline date
 
 A *supplied dateline date* is a date printed in the dateline in the original publication. It must be tagged with:
 
@@ -35,8 +35,9 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 
 1.3.1. Examples:
 
+*****
 
-### Case 2: Document does not have a supplied dateline date
+### 2. Document does not have a supplied dateline date
 
 An *undated document* is a document whose dateline in the original publication is missing a date or is labeled "undated" or the like.
 
