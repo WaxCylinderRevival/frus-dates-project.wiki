@@ -34,6 +34,11 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 
 1.2.1. Examples:
 
+* https://history.state.gov/historicaldocuments/frus1941-43/d
+```xml
+<date from="1943-01-22" to="1943-01-23"
+  >January 22–23, 1943</date>
+```
 
 *****
 
@@ -77,6 +82,13 @@ An *undated document* is a document whose dateline in the original publication i
   ana="#date_undated-inferred-from-document-head"
   >May 27, 1919, 4 p.m.</date>
 </dateline>
+```
+
+* https://history.state.gov/historicaldocuments/frus1944Quebec/d173
+```xml
+<date when="1944-09-12T12:00:00-04:00" 
+  ana="#date_undated-inferred-from-chapter-heading"
+  >September 12, 1944, noon</date>
 ```
 
 * https://history.state.gov/historicaldocuments/frus1950v03/d183
