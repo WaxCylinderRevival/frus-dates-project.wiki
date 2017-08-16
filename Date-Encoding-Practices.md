@@ -182,4 +182,4 @@ An *undated document* is a document whose dateline in the original publication i
 
 ***
 
-[Core texted initially drafted by @joewiz, 2017-08-10]
+[Core text initially drafted by @joewiz, 2017-08-10]
