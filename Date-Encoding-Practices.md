@@ -29,6 +29,8 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
   >January 22, 1971, 1727Z</date>
 ```
 
+* {INCLUDE #4 example with unusual time zone}
+
 *****
 
 1.2. For date ranges (such as _December 8-10, 1945_ or _June 3, 1951, 11 a.m.-1 p.m._), use **`@from`/`@to`**
