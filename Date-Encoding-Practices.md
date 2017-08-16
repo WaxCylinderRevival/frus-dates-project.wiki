@@ -74,14 +74,16 @@ An *undated document* is a document whose dateline in the original publication i
 * https://history.state.gov/historicaldocuments/frus1919Parisv06/d8
 ```xml
 <date when="1919-05-27T16:00:00+01:00" 
-ana="#date_undated-inferred-from-document-head">May 27, 1919, 4 p.m.</date>
+  ana="#date_undated-inferred-from-document-head"
+  >May 27, 1919, 4 p.m.</date>
 </dateline>
 ```
 
 * https://history.state.gov/historicaldocuments/frus1950v03/d183
 ```xml
 <date when="1950-09-15T14:40:00-04:00" 
-  ana="#date_undated-inferred-from-document-head">undated</date>
+  ana="#date_undated-inferred-from-document-head"
+  >undated</date>
 ```
 
 * https://history.state.gov/historicaldocuments/frus1952-54v01p2/d34
