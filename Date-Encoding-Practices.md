@@ -1,4 +1,4 @@
-## Tagging dateline dates in retrospectively digitized volumes
+## A. Tagging dateline dates in retrospectively digitized volumes
 
 - [1. Document has a supplied dateline date](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/1.-Document-has-a-supplied-dateline-date)
 
@@ -15,3 +15,5 @@
   - [2.2. Precise Date Ranges](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/2.-Document-does-not-have-a-supplied-dateline-date#22-when-a-precise-date-range-can-be-reasonably-determined-use-fromtoana)
 
    - [2.3. Imprecise Date Ranges](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/2.-Document-does-not-have-a-supplied-dateline-date#23-when-the-date-or-date-range-cannot-be-reasonably-determined-and-thus-can-only-be-inferred-using-less-precise-methods-such-as-precedingfollowing-document-dates-or-volume-date-range-use-notbeforenotafterana)
+
+## B. Tagging dateline dates in newly published volumes
