@@ -16,6 +16,12 @@
 
    - [A.2.3. Imprecise Date Ranges](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/2.-Document-does-not-have-a-supplied-dateline-date#23-when-the-date-or-date-range-cannot-be-reasonably-determined-and-thus-can-only-be-inferred-using-less-precise-methods-such-as-precedingfollowing-document-dates-or-volume-date-range-use-notbeforenotafterana)
 
-- A.3. Date Encoding Tutorial
+- A.3. Date Encoding Tutorials
 
 ## B. Tagging dateline dates in newly published volumes
+
+- B.1.
+
+- B.2.
+
+- B.3. Date Encoding Tutorials
