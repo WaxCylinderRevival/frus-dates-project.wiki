@@ -1,10 +1,15 @@
+
 ## 1. Document has a supplied dateline date
 
 A *supplied dateline date* is a date printed in the dateline in the original publication.
 
 ![](https://user-images.githubusercontent.com/8484286/29376712-7a461578-8287-11e7-9c85-8ebc514029b5.png)
 
-### 1.1. For single dates (such as _January 1, 1918_ or _November 2, 1944, 5 p.m._), use **`@when`**
+
+*****
+
+
+1.1. For single dates (such as _January 1, 1918_ or _November 2, 1944, 5 p.m._), use **`@when`**
 
 1.1.1. Examples:
 
@@ -30,9 +35,11 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 
 * {INCLUDE #4 example with unusual time zone}
 
+
 *****
 
-### 1.2. For date ranges (such as _December 8-10, 1945_ or _June 3, 1951, 11 a.m.-1 p.m._), use **`@from`/`@to`**
+
+1.2. For date ranges (such as _December 8-10, 1945_ or _June 3, 1951, 11 a.m.-1 p.m._), use **`@from`/`@to`**
 
 1.2.1. Examples:
 
@@ -44,9 +51,11 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 
 * {Include #2 from/to with time range}
 
+
 *****
 
-### 1.3. For imprecise dates for which a single date cannot be determined (such as _May 1921_), use **`@notBefore`/`@notAfter`/`@when`/`@ana`**
+
+1.3. For imprecise dates for which a single date cannot be determined (such as _May 1921_), use **`@notBefore`/`@notAfter`/`@when`/`@ana`**
 
 1.3.1. Examples:
 
