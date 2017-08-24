@@ -6,9 +6,9 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 *****
 
 
-#### 1.1. For single dates (such as _January 1, 1918_ or _November 2, 1944, 5 p.m._), use **`@when`**
+#### A.1.1. For single dates (such as _January 1, 1918_ or _November 2, 1944, 5 p.m._), use **`@when`**
 
-1.1.1. Examples:
+A.1.1.1. Examples:
 
 * https://history.state.gov/historicaldocuments/frus1950v01/d331
 ```xml
@@ -36,9 +36,9 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 *****
 
 
-#### 1.2. For date ranges (such as _December 8-10, 1945_ or _June 3, 1951, 11 a.m.-1 p.m._), use **`@from`/`@to`**
+#### A.1.2. For date ranges (such as _December 8-10, 1945_ or _June 3, 1951, 11 a.m.-1 p.m._), use **`@from`/`@to`**
 
-1.2.1. Examples:
+A.1.2.1. Examples:
 
 * https://history.state.gov/historicaldocuments/frus1941-43/d449
 ```xml
@@ -52,9 +52,9 @@ A *supplied dateline date* is a date printed in the dateline in the original pub
 *****
 
 
-#### 1.3. For imprecise dates for which a single date cannot be determined (such as _May 1921_), use **`@notBefore`/`@notAfter`/`@when`/`@ana`**
+#### A.1.3. For imprecise dates for which a single date cannot be determined (such as _May 1921_), use **`@notBefore`/`@notAfter`/`@when`/`@ana`**
 
-1.3.1. Examples:
+A.1.3.1. Examples:
 
 * https://history.state.gov/historicaldocuments/frus1916Supp/d254
 ```xml
