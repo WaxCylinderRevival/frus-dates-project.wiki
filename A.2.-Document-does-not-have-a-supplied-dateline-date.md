@@ -6,9 +6,9 @@ An *undated document* is a document whose dateline in the original publication i
 *****
 
 
-#### 2.1. When a precise single date can be reasonably determined, use **`@when`/`@ana`**
+#### A.2.1. When a precise single date can be reasonably determined, use **`@when`/`@ana`**
 
-2.1.1. Examples:
+A.2.1.1. Examples:
 
 * https://history.state.gov/historicaldocuments/frus1919Parisv06/d8
 ```xml
@@ -70,9 +70,9 @@ An *undated document* is a document whose dateline in the original publication i
 *****
 
 
-#### 2.2. When a precise date range can be reasonably determined, use **`@from`/`@to`/`@ana`**
+#### A.2.2. When a precise date range can be reasonably determined, use **`@from`/`@to`/`@ana`**
 
-2.2.1. Examples:
+A.2.2.1. Examples:
 
 * https://history.state.gov/historicaldocuments/frus1946v02/d240
 ```xml
@@ -100,9 +100,9 @@ An *undated document* is a document whose dateline in the original publication i
 *****
 
 
-#### 2.3. When the date or date range **cannot** be reasonably determined and thus can only be inferred using less precise methods (such as preceding/following document dates or volume date range), use **`@notBefore`/`@notAfter`/`@ana`**
+#### A.2.3. When the date or date range **cannot** be reasonably determined and thus can only be inferred using less precise methods (such as preceding/following document dates or volume date range), use **`@notBefore`/`@notAfter`/`@ana`**
 
-2.3.1. Examples:
+A.2.3.1. Examples:
 
 * https://history.state.gov/historicaldocuments/frus1914-20v02/d264
 ```xml
