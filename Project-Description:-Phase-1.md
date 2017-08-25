@@ -1,3 +1,15 @@
+# Phase 1 Summary
+- **Timeframe**
+  - October 2016 to September 2017
+- **Staff**
+  - Metadata Specialist: Amanda Ross (@WaxCylinderRevival)
+  - Search Prototype Designer: Joe Wicentowski (@joewiz)
+- **By the Numbers**
+  - ?
+  - ?
+  - ?
+
+# Project Brief
 As of August 2017, the majority of non-editorial note documents have now been given a date/date range, including those “undated” by FRUS compilers past.
 
 - The fall 2016-2017 project attempted to establish the most discrete date/date range per document, using:
@@ -52,7 +64,7 @@ As of August 2017, the majority of non-editorial note documents have now been gi
 
 - The documents should appear in the chronologically sort by the first day of their estimated or known date/date range.  Where time is not known, they are sorted as being at 12:00 a.m. of that day.
  
-For more on completed work and future development, please see [Issue Tracking](https://github.com/WaxCylinderRevival/frus-dates-project/issues))
+(For more on completed work and future development, please see [Issue Tracking](https://github.com/WaxCylinderRevival/frus-dates-project/issues))
 
 ***
 
