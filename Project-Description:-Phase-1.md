@@ -56,15 +56,15 @@ As of August 2017, the majority of non-editorial note documents have now been gi
 
 - These date/date ranges and the `@ana` reasoning can be revised/updated as needed.
 
-- We used `placeName` + `date` to add appropriate time zone adjustments, when needed.
+- We leveraged `placeName` + `date` to add appropriate time zone adjustments, when needed.
 
-  - We used https://www.timeanddate.com/ to identify appropriate historic time zones, which have shifted greatly throughout the FRUS publication span.
+  - We relied on https://www.timeanddate.com/ to identify appropriate historic time zones, which have shifted greatly throughout the FRUS publication span.
 
-- From there, we took the values of the manually established @when | @from, @to | @notBefore, @notAfter tags to devise a minimum dateTime and maximum dateTime for each document.  The search works on the min/max range and with some logical rules within the query, _et voila_!
+- From there, we took the values of the manually established `@when` | `@from`, `@to` | `@notBefore`, `@notAfter` attributes to devise a minimum dateTime (`div/@frus:doc-dateTime-min`) and maximum dateTime (`div/@frus:doc-dateTime-ax`) for each document.  The search prototype works on the `div/@frus:doc-dateTime-min`–`div/@frus:doc-dateTime-max` range.
 
 - The documents should appear in the chronologically sort by the first day of their estimated or known date/date range.  Where time is not known, they are sorted as being at 12:00 a.m. of that day.
  
-(For more on completed work and future development, please see [Issue Tracking](https://github.com/WaxCylinderRevival/frus-dates-project/issues))
+(For more on completed work and future development, please visit [Issue Tracking](https://github.com/WaxCylinderRevival/frus-dates-project/issues))
 
 ***
 
