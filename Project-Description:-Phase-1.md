@@ -68,4 +68,4 @@ As of August 2017, the majority of non-editorial note documents have now been gi
 
 ***
 
-**Previous:** [Introduction](https://github.com/WaxCylinderRevival/frus-dates-project/wiki)  |  **Next:** [Date Encoding Practices](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Encoding-Practices)
+**Previous:** [Introduction](https://github.com/WaxCylinderRevival/frus-dates-project/wiki)  |  **Next:** [Date Encoding Practices](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Encoding-Practices) 
