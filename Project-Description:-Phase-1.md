@@ -1,0 +1,59 @@
+As of August 2017, the majority of non-editorial note documents have now been given a date/date range, including those “undated” by FRUS compilers past.
+
+- The fall 2016-2017 project attempted to establish the most discrete date/date range per document, using:
+  - Document header
+  - Document content
+  - Chapter or subchapter headings with dates/dateTimes
+  - Dates of sibling documents within the same chapter or subchapter
+  - Outside research
+  - Logical rules
+  - Volume date spans
+
+- We used the same clues to generate date ranges for imprecise dates such as “April 1976”
+
+- We also identified non-Gregorian dates within the text, declared the original calendar used, and converted to Gregorian/UTC. Examples include:
+```xml
+<dateline>Dated the <date when="1947-10-09" calendar="tibetan-phugpa"
+  >25th of the 8th month of Tibetan Fire-Pig Year [1947]</date>.</dateline>
+
+<dateline>
+<date when="1865-06-18" ana="#date_undated-inferred-from-document-content" 
+  calendar="masonic-anno-lucis">24th day of the 3d month, 
+  in the year of light 5865</date>
+</dateline>
+```
+
+- Each `date` touched has received an `@ana` tag alerting editors to the reason/source behind the date range, in order to maintain an analytical history behind machine-readable date assignment. Examples include:
+  - `#date_apparent-typo-based-on-document-content`
+  - `#date_apparent-typo-based-on-document-scan`
+  - `#date_apparent-typo-based-on-outside-research`
+  - `#date_editorial-correction`
+  - `#date_imprecise-inferred-from-date-rules`
+  - `#date_imprecise-inferred-from-document-content`
+  - `#date_imprecise-inferred-from-document-scan`
+  - `#date_imprecise-inferred-from-document-content-and-sibling-dates`
+  - `#date_imprecise-inferred-from-outside-research`
+  - `#date_imprecise-inferred-from-sibling-dates`
+  - `#date_undated-inferred-from-chapter-heading`
+  - `#date_undated-inferred-from-document-content`
+  - `#date_undated-inferred-from-document-content-and-sibling-dates`
+  - `#date_undated-inferred-from-document-head`
+  - `#date_undated-inferred-from-document-scan`
+  - `#date_undated-inferred-from-sibling-dates`
+  - `#date_undated-inferred-from-outside-research`
+
+- These date/date ranges and the `@ana` reasoning can be revised/updated as needed.
+
+- We used the `placeName` + `date` ranges to add appropriate time zone adjustments, where needed.
+
+  - We used https://www.timeanddate.com/ to identify appropriate historic time zones, which have shifted greatly throughout the FRUS publication span.
+
+- From there, we took the values of the manually established @when | @from, @to | @notBefore, @notAfter tags to devise a minimum dateTime and maximum dateTime for each document.  The search works on the min/max range and with some logical rules within the query, _et voila_!
+
+- The documents should appear in the chronologically sort by the first day of their estimated or known date/date range.  Where time is not known, they are sorted as being at 12:00 a.m. of that day.
+ 
+For more on completed work and future development, please see [Issue Tracking](https://github.com/WaxCylinderRevival/frus-dates-project/issues))
+
+***
+
+**Next:** [Date Encoding Practices](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Encoding-Practices)
