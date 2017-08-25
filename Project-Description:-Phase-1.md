@@ -56,7 +56,7 @@ As of August 2017, the majority of non-editorial note documents have now been gi
 
 - These date/date ranges and the `@ana` reasoning can be revised/updated as needed.
 
-- We used the `placeName` + `date` ranges to add appropriate time zone adjustments, where needed.
+- We used `placeName` + `date` to add appropriate time zone adjustments, when needed.
 
   - We used https://www.timeanddate.com/ to identify appropriate historic time zones, which have shifted greatly throughout the FRUS publication span.
 
