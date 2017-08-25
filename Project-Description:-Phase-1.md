@@ -12,7 +12,7 @@ Total Documents in Digital Archive | 192,930  | 233,684 | +40,754 documents (21.
 _Historical Documents_ | 185,165 (95.98%) | 225,768 (96.61%) | +40,603 historical documents (21.93% increase)
 _Editorial Notes_ | 7,765 (4.02%) | 7,916 (3.39%) | +151 editorial notes (0.02% increase)
 Historical Documents w/at least 1 `dateline` | 166,774 (90.00%) | 216690 (95.98%) | +49,916 (29.93% increase)
-Historical Documents (not including attachments) w/at least 1 dateline | (No data) | 224,592 (99.48%) | 
+Historical Documents (not including attachments) w/at least 1 `dateline` | (No data) | 224,592 (99.48%) | 
 
 # Project Brief
 As of August 2017, the majority of non-editorial note documents have now been given a date/date range, including those “undated” by FRUS compilers past.
