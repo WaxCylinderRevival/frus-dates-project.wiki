@@ -76,5 +76,4 @@ A.1.3.1. Examples:
 
 ***
 
-**Previous:** [Date Encoding Practices](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Encoding-Practices)
-**Next:** [A.2. Document does not have a supplied dateline date](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/A.2.-Document-does-not-have-a-supplied-dateline-date)
+**Previous:** [Date Encoding Practices](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Encoding-Practices) |  **Next:** [A.2. Document does not have a supplied dateline date](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/A.2.-Document-does-not-have-a-supplied-dateline-date)
