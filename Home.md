@@ -8,6 +8,9 @@ Since its launch, the _Foreign Relations of the United States_ digital archive h
 
 In October 2016, the Office’s Digital Initiatives team launched the **FRUS Dates Project** to review dates across the series. In July 2017, the project achieved a major milestone: the completion of dates in all FRUS volumes released before 2017. Now, as of August 14, 2017, 222,891 of the 233,684 documents (95.4% of the archive) contain machine-readable dates in a format suitable for date-based searching and sorting. (Research on the remaining 10,793 documents is ongoing.) As we prepare to integrate this data into the history.state.gov’s search interface, the Office has released a [proof-of-concept search interface](https://history.state.gov/exist/apps/frus-dates/) for experimentation.
 
+
+# Project Wiki
+
 This wiki is intended to provide FRUS Dates Project documentation, reference examples, and (eventually) training exercises for HO editors familiar with typeset _FRUS_ documents.
 
 
