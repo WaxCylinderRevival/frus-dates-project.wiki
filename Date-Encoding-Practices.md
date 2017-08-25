@@ -25,3 +25,8 @@
 - B.2.
 
 - B.3. Date Encoding Tutorials
+
+
+***
+
+Previous: [Project Description: Phase 1](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Project-Description:-Phase-1)
