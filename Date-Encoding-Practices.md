@@ -29,5 +29,4 @@
 
 ***
 
-**Previous:** [Project Description: Phase 1](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Project-Description:-Phase-1)
-**Next:** [A.1. Document has a supplied dateline date](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/A.1.-Document-has-a-supplied-dateline-date)
+**Previous:** [Project Description: Phase 1](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Project-Description:-Phase-1) | **Next:** [A.1. Document has a supplied dateline date](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/A.1.-Document-has-a-supplied-dateline-date)
