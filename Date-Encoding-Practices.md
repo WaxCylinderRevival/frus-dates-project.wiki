@@ -8,7 +8,7 @@
 
   - [A.1.3. Imprecise Date Ranges](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/A.1.-Document-has-a-supplied-dateline-date#13-for-imprecise-dates-for-which-a-single-date-cannot-be-determined-such-as-may-1921-use-notbeforenotafterwhenana)
 
-- [A.2. Document does not have a supplied dateline date](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/2.-Document-does-not-have-a-supplied-dateline-date)
+- [A.2. Document does not have a supplied dateline date](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/A.2.-Document-does-not-have-a-supplied-dateline-date)
 
   - [A.2.1. Single Dates](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/A.2.-Document-does-not-have-a-supplied-dateline-date#21-when-a-precise-single-date-can-be-reasonably-determined-use-whenana)
 
