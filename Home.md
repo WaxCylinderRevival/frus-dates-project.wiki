@@ -17,6 +17,8 @@ This wiki is intended to provide FRUS Dates Project documentation, reference exa
 
 - [Date Encoding Practices](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Encoding-Practices#a-tagging-dateline-dates-in-retrospectively-digitized-volumes)
 
+- [Schematron Rules](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Schematron-Rules)
+
 - _FRUS_ Date Search
 
 - [Issue Tracking](https://github.com/WaxCylinderRevival/frus-dates-project/issues)
