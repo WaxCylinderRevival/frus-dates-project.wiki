@@ -17,7 +17,7 @@ IIb. Historical Documents (excluding attachments) w/at least 1 `dateline` | --- 
 # Project Brief
 As of August 2017, the majority of non-editorial note documents have now been given a date/date range, including those “undated” by FRUS compilers past.
 
-- The fall 2016-2017 project attempted to establish the most discrete date/date range per document, using:
+- We attempted to establish the most discrete date/date range per document, using:
   - Document header
   - Document content
   - Chapter or subchapter headings with dates/dateTimes
