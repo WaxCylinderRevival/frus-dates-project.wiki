@@ -2,8 +2,8 @@
 - **Timeframe**
   - October 2016 to September 2017
 - **Staff**
-  - Metadata Specialist: Amanda Ross (@WaxCylinderRevival)
-  - Search Prototype Designer: Joe Wicentowski (@joewiz)
+  - Metadata Specialist: Amanda Ross ([@WaxCylinderRevival](https://github.com/WaxCylinderRevival))
+  - Search Prototype Designer: Joe Wicentowski ([@joewiz](https://github.com/joewiz))
 - **By the Numbers**
   - ?
   - ?
