@@ -5,7 +5,7 @@
   - Metadata Specialist: Amanda Ross ([@WaxCylinderRevival](https://github.com/WaxCylinderRevival))
   - Search Prototype Designer: Joe Wicentowski ([@joewiz](https://github.com/joewiz))
 - **By the Numbers**
-  - Between October 12, 2017 and August 16, 2017, we've added at least one dateline to 49,916 historical documents (a 29.93% increase). As of August 16, 2017, 99.48% of historical documents (excluding attachments) in the FRUS digital archive have at least one dateline.
+  - Between October 21, 2016* and August 16, 2017, we've added at least one dateline to 49,916 historical documents (a 29.93% increase). As of August 16, 2017, 99.48% of historical documents (excluding attachments) in the FRUS digital archive have at least one dateline.
 
 Category | October 12, 2016 | August 16, 2017 | Change
 --- | --- | --- | ---
@@ -14,6 +14,8 @@ I. Editorial Notes | 7,765 (4.02%) | 7,916 (3.39%) | +151 editorial notes (0.02%
 II. Historical Documents | 185,165 (95.98%) | 225,768 (96.61%) | +40,603 historical documents (21.93% increase)
 IIa. Historical Documents w/at least 1 `dateline` | 166,774 (90.00%) | 216,690 (95.98%) | +49,916 (29.93% increase)
 IIb. Historical Documents (excluding attachments) w/at least 1 `dateline` | --- | 224,592 (99.48%) | ---
+
+[* October 21, 2016 is the date of the first FRUS-dates-project commit. October 12, 2016 is the date of the first query-based analysis of the FRUS corpus.]
 
 # Project Brief
 As of August 2017, the majority of non-editorial note documents have now been given a date/date range, including those “undated” by FRUS compilers past.
