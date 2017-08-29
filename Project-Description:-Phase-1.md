@@ -14,6 +14,9 @@ II. Historical Documents | 185,165 (95.98%) | 225,768 (96.61%) | +40,603 histori
 IIa. Historical Documents w/at least 1 `dateline` | 166,774 (90.00%) | 216,690 (95.98%) | +49,916 (29.93% increase)
 IIb. Historical Documents (excluding attachments) w/at least 1 `dateline` | --- | 224,592 (99.48%) | ---
 
+**Summary**
+Between October 12, 2017 and August 16, 2017, we've added at least one dateline to 49,916 historical documents (a 29.93% increase). As of August 16, 2017, 99.48% of historical documents (excluding attachments) in the FRUS digital archive have at least one dateline.
+
 # Project Brief
 As of August 2017, the majority of non-editorial note documents have now been given a date/date range, including those “undated” by FRUS compilers past.
 
