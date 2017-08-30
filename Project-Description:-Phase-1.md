@@ -4,6 +4,7 @@
 - **Staff**
   - Metadata Specialist: Amanda Ross ([@WaxCylinderRevival](https://github.com/WaxCylinderRevival))
   - Search Prototype Designer: Joe Wicentowski ([@joewiz](https://github.com/joewiz))
+  - Backlog Publishers: Virginia Kinniburgh, Stephanie Eckroth
 - **By the Numbers**
   - Between October 21, 2016* and August 16, 2017, we've added at least one dateline to 49,916 historical documents (a 29.93% increase).
   - As of August 30, 2017, 99.55% of historical documents (excluding attachments) in the FRUS digital archive have at least one dated dateline.
