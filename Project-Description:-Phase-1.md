@@ -14,7 +14,7 @@ I. Editorial Notes | 7,765 (4.02%) | 7,916 (3.39%) | +151 editorial notes (0.02%
 II. Historical Documents | 185,165 (95.98%) | 225,768 (96.61%) | +40,603 historical documents (21.93% increase) | ---
 IIa. Historical Documents w/at least 1 `dateline` | 166,774 (90.00%) | 216,690 (95.98%) | +49,916 (29.93% increase) | ---
 IIb. Historical Documents (excluding attachments) w/at least 1 `dateline` | --- | --- | --- | [225,113 (99.71%)]
-IIc. Historical Documents (excluding attachments) w/at least 1 `dateline/date` | --- | --- | --- | [224,751 (99.55%)]
+IIc. Historical Documents (excluding attachments) w/at least 1 `dateline//date` | --- | --- | --- | [224,751 (99.55%)]
 
 [* October 21, 2016 is the date of the first FRUS-dates-project commit. October 12, 2016 is the date of the first query-based analysis of the FRUS corpus.]
 
