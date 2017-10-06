@@ -1,5 +1,5 @@
 
-The following XPaths may be useful when working in a single volume or across volumes.  To use in oxygenXML, enter the XPath into the XPath/XQuery Builder.  Select the volume or volumes across which you want the XPath to run by highlighting the volume(s) in Project pane.  Press the run forward arrow button to run the XPath.
+The following XPaths may be useful when working in a single volume or across volumes.  To use in oxygenXML, enter the XPath into the XPath/XQuery Builder.  Select the volume or volumes across which you want the XPath to run by highlighting the volume(s) in Project pane.  Press the RUN (red forward arrow) button to run the XPath.
 
 ## A. Historical Documents
 
