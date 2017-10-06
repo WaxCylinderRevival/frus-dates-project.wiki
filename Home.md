@@ -20,6 +20,8 @@ This wiki is intended to provide FRUS Dates Project documentation, reference exa
 
 - Date Encoding Tutorial
 
+- [Useful XPaths](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Useful-XPaths)
+
 - [Schematron Rules](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Schematron-Rules)
 
 - _FRUS_ Date Search
