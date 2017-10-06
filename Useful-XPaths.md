@@ -1,7 +1,9 @@
 The following XPaths may be useful when working in a single volume or across volumes.  To use in oxygenXML:
-1. Type or copy the XPath into the XPath/XQuery Builder.
-2. Select the volume or volumes across which you want the XPath to run by highlighting the volume(s) in Project pane.
-3. Press the RUN (red forward arrow) button to run the XPath.
+1. Open the XPath/XQuery Builder [Window -> Show View -> XPath/XQuery Builder].
+2. Copy or type the XPath into the XPath/XQuery Builder (eliminate any line breaks, which are rendered below for readability).
+3. In the Project pane, select/highlight desired volume(s).
+4. Press the RUN (red forward arrow) button to run the XPath across your selections.
+5. Results should appear in a new pane at the bottom of your oxygenXML.
 
 ## A. Historical Documents
 
