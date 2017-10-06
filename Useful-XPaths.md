@@ -33,7 +33,7 @@ The following XPaths may be useful when working in a single volume or across vol
 
 ## B. Attachments
 
-### B.1. To find dates in last paragraphs of attachments without `date`:
+### B.1. To find date candidates in last paragraphs of attachments without `date`:
 
 ```xml
 //div[attribute::type='document'][not(attribute::subtype='editorial-note')]
@@ -47,7 +47,7 @@ The following XPaths may be useful when working in a single volume or across vol
   \s+\d{4})')]
 ```
 
-### B.2. To find dates in postscripts of attachments without `date`:
+### B.2. To find date candidates in postscripts of attachments without `date`:
 
 ```xml
 //div[attribute::type='document'][not(attribute::subtype='editorial-note')]
