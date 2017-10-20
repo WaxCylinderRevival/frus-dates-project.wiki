@@ -65,11 +65,11 @@ The following XPaths may be useful when working in a single volume or across vol
 ## C. Across all FRUS
 ### C.1. To find `date` without attributes within the _FRUS_ body:
 
-#### C.1.a. Includes `date` containing "undated"
+#### C.1.a. Including `date` containing "undated"
 ```xml
 //body//date[not(attribute::*)]
 ```
-#### C.1.b. Does not include `date` containing "undated"
+#### C.1.b. Excluding `date` containing "undated"
 ```xml
 //body//date[ancestor::closer][not(attribute::*)][not(contains(data(.),'undated'))]
 ```
