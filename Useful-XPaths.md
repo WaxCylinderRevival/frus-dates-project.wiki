@@ -63,8 +63,8 @@ The following XPaths may be useful when working in a single volume or across vol
   \s+\d{4})')]
 ```
 # C. Across all FRUS
-## C.1. To find `date` without attributes:
+## C.1. To find `date` without attributes within the FRUS body:
 
 ```xml
-//date[not(ancestor::publicationStmt)][not(attribute::*)]
+//date[ancestor::body][not(attribute::*)]
 ```
