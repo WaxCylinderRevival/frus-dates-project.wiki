@@ -66,5 +66,5 @@ The following XPaths may be useful when working in a single volume or across vol
 ## C.1. To find `date` without attributes:
 
 ```xml
-//date[not(attribute::*)]
+//date[not(ancestor::publicationStmt)][not(attribute::*)]
 ```
