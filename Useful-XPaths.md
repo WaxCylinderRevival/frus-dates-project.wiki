@@ -67,9 +67,9 @@ The following XPaths may be useful when working in a single volume or across vol
 
 #### C.1.a. Includes `date` containing "undated"
 ```xml
-//date[ancestor::body][not(attribute::*)]
+//body//date[not(attribute::*)]
 ```
 #### C.1.b. Does not include `date` containing "undated"
 ```xml
-//date[ancestor::body][ancestor::closer][not(attribute::*)][not(contains(data(.),'undated'))]
+//body//date[ancestor::closer][not(attribute::*)][not(contains(data(.),'undated'))]
 ```
