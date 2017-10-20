@@ -62,3 +62,9 @@ The following XPaths may be useful when working in a single volume or across vol
     \s+\d{1,2}[(st)(nd)(rd)(th)]*,
   \s+\d{4})')]
 ```
+# C. Across all FRUS
+## C.1. To find `date` without attributes:
+
+```xml
+//date[not(attribute::*)]
+```
