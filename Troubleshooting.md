@@ -2,7 +2,7 @@ Here are some issues you might encounter while working with dates:
 
 # Scenario 1
 
-After running ``Right click on file name in project pane -> "Transform" -> "Transform with..." -> "Update FRUS document dates,"`` you might receive the error message:
+After running ``Right click on file name in project pane -> "Transform" -> "Transform with..." -> "Update FRUS document dates,"`` you might receive the following error message:
 
 ```xml
 System ID: /Users/waxcylinderrevival/workspace/hsg-project/repos/frus/schema/saxon-configuration.xml
@@ -11,7 +11,7 @@ XML file: /Users/waxcylinderrevival/workspace/hsg-project/repos/frus/volumes/fru
 XSL file: /Users/waxcylinderrevival/workspace/hsg-project/repos/frus/schema/update-frus-doc-dates.xsl
 Engine name: Saxon-EE 9.6.0.7
 Severity: warning
-Description: Invalid configuration property xquery/@version. Supplied value '3.1'. languageVersion = 3.1
+**Description: Invalid configuration property xquery/@version. Supplied value '3.1'. languageVersion = 3.1**
 Start location: 4:28
 ```
 
