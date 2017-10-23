@@ -49,5 +49,5 @@ Example:
 
 ## Global Fix
 
-1. Right click on file name in project pane -> "Transform" -> "Configure Transformation Scenario(s)
-
+1. Check version of OxygenXML. You may need to update your local version of OxygenXML
+2. Follow the steps at https://github.com/HistoryAtState/hsg-project/wiki/setup#updating-from-our-old-setup-pre-may-2017
