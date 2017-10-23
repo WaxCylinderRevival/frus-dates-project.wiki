@@ -49,5 +49,5 @@ Example:
 
 ## Global Fix
 
-1. Check your desktop version of oXygenXML. You may need to update your local version of this software.
+1. Check your desktop version of oXygenXML. You may need to upgrade your local version of this software.
 2. If an oXygenXML upgrade is needed, follow the steps at https://github.com/HistoryAtState/hsg-project/wiki/setup#updating-from-our-old-setup-pre-may-2017
