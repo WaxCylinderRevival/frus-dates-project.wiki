@@ -71,5 +71,5 @@ The following XPaths may be useful when working in a single volume or across vol
 ```
 #### C.1.b. Excluding `date` containing "undated"
 ```xml
-//body//date[not(attribute::*)][not(contains(data(.),'[Uu]ndated'))]
+//body//date[not(attribute::*)][not(matches(data(.),'[Uu]ndated'))]
 ```
