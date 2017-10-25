@@ -29,7 +29,7 @@ The following XPaths may be useful when working in a single volume or across vol
     (January|February|March|April|May|June|July|August|September|October|November|December),
       *\s+\d{4}|
     ((January|February|March|April|May|June|July|August|September|October|November|December)
-      \s+\d{1,2}(st|d|nd|rd|th)?*,
+      \s+\d{1,2}(st|d|nd|rd|th)?,
     \s+\d{4})')]
 ```
 
