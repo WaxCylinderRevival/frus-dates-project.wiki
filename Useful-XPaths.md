@@ -125,18 +125,44 @@ The following XPaths may be useful when working in a single volume or across vol
 
 ### B.2. To find date candidates in postscripts of attachments without `date`:
 
+#### B.2.a. Dates in English-language text 
 ```xml
 //div[attribute::type='document'][not(attribute::subtype='editorial-note')]
   //*[local-name()='attachment'][not(descendant::date)]
   //postscript[matches(.,
-
   '\d{1,2}(st|d|nd|rd|th)?\s+(January|February|March|April|May|June|July|August|September|October|November|December),
     *\s+\d{4}|
   ((January|February|March|April|May|June|July|August|September|October|November|December)
     \s+\d{1,2}(st|d|nd|rd|th)?*,
   \s+\d{4})')]
 ```
+
+#### B.2.b. Dates in French-language text 
+```xml
+//div[attribute::type='document'][not(attribute::subtype='editorial-note')]
+  //*[local-name()='attachment'][not(descendant::date)]
+  //postscript[matches(.,'\d{1,2}(st|d|nd|rd|th)?\s+
+    (janvier|février|fevrier|mart|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)
+      ,*\s+\d{4}|
+    ((janvier|février|fevrier|mart|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)
+      \s+\d{1,2}(st|d|nd|rd|th)?,
+    \s+\d{4})')]
+```
+
+#### B.2.c. Dates in Spanish-language text 
+```xml
+//div[attribute::type='document'][not(attribute::subtype='editorial-note')]
+  //*[local-name()='attachment'][not(descendant::date)]
+  //postscript[matches(.,'\d{1,2}(st|d|nd|rd|th)?\s+(de\s+)?
+    (enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
+      ,*\s+((de|del)\s+)?\d{4}|
+    ((enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
+      \s+\d{1,2}(st|d|nd|rd|th)?,
+    \s+\d{4})')]
+```
+
 ## C. Across all FRUS
+
 ### C.1. To find `date` without attributes within the _FRUS_ body:
 
 #### C.1.a. Including `date` containing "undated"
