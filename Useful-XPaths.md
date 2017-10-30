@@ -44,10 +44,6 @@ The following XPaths may be useful when working in a single volume or across vol
       \s+\d{1,2}(st|d|nd|rd|th)?,
     \s+\d{4})')]
 ```
-#### A.1.d. To find `dateline//date` in document with `head` containing "Conversation" (in order to add subtype="conversation-or-meeting-date"):
-```xml
-//div[attribute::subtype = 'historical-document'][matches(head/., '[Mm]emorandum\s+of\s+(a\s+)?(Trans-Atlantic\s+)?(Telephone\s+)?[Cc]onversation')]//dateline[not(descendant::*[local-name() = 'attachment'])]//date
-```
 
 ### A.2. To find date candidates in last paragraphs of historical documents without `date`:
 
@@ -85,6 +81,11 @@ The following XPaths may be useful when working in a single volume or across vol
     ((enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
       \s+\d{1,2}(st|d|nd|rd|th)?,
     \s+\d{4})')]
+```
+
+#### A.3. To find `dateline//date` in document with `head` containing "Conversation" (in order to add subtype="conversation-or-meeting-date"):
+```xml
+//div[attribute::subtype = 'historical-document'][matches(head/., '[Mm]emorandum\s+of\s+(a\s+)?(Trans-Atlantic\s+)?(Telephone\s+)?[Cc]onversation')]//dateline[not(descendant::*[local-name() = 'attachment'])]//date
 ```
 
 ## B. Attachments
