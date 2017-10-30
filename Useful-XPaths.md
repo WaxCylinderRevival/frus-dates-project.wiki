@@ -85,7 +85,7 @@ The following XPaths may be useful when working in a single volume or across vol
 
 #### A.3. To find `dateline//date` in document with `head` containing "Conversation" (in order to add subtype="conversation-or-meeting-date"):
 ```xml
-//div[attribute::subtype = 'historical-document'][matches(head/., '[Mm]emorandum\s+of\s+(a\s+)?(Trans-Atlantic\s+)?(Telephone\s+)?[Cc]onversation')]//dateline[not(descendant::*[local-name() = 'attachment'])]//date
+//div[attribute::subtype = 'historical-document'][matches(head/., '[Mm]emorandum\s+of\s+(a\s+)?((Trans-Atlantic|Transatlantic)?\s+)?(Telephone\s+)?[Cc]onversation')]/dateline[not(descendant::*[local-name() = 'attachment'])]//date
 ```
 
 ## B. Attachments
