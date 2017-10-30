@@ -51,16 +51,16 @@ Example:
 
 ### Adjust Transformation Configuration Settings
 
-1. Right click on the folder "volumes"
+1. Right click on the folder "volumes" under the "frus" directory.
 2. Select "Transform" -> "Configure Transformation Scenario(s)"
-3. Select the Project Scenario you need to use -> Click Edit button
+3. Select the Project Scenario you need to use -> Click Edit button.
 4. Find "Transformer:" in middle of the screen. Select "Saxon EE-..." in dropdown. Then click gear button to the right of this dropdown.
 5. A new window opens. Check "Use a configuration file("-config")"
 6. In "URL:", enter "${pdu}/repos/frus/schema/saxon-configuration.xml"
 7. Make sure "Debugger trace into XPath expressions (applies to debugging sessions)" is checked.
 8. Click "OK".
 9. You return to the "Edit scenario" screen.  Click "OK."
-10. You return to the "Configure Transformation Scenario(s)" screen.  Click "Save and close."
+10. You return to the "Configure Transformation Scenario(s)" screen.  Click "Save and close"
 
 ### Update OxygenXML Software
 
