@@ -18,7 +18,13 @@ This wiki is intended to provide FRUS Dates Project documentation, reference exa
 
 - [Project Description: Phase I](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Project-Description:-Phase-1)
 
-- [Date Encoding Practices](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Encoding-Practices#a-tagging-dateline-dates-in-retrospectively-digitized-volumes)
+- [Date Encoding Practices](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Encoding-Practices)
+
+  - [Tagging dateline dates in retrospectively digitized volumes](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Encoding-Practices#a-tagging-dateline-dates-in-retrospectively-digitized-volumes)
+
+  - [Tagging dateline dates in newly published volumes](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Encoding-Practices#b-tagging-dateline-dates-in-newly-published-volumes)
+
+- [Sources of Information](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/C.-Sources-of-Information)
 
 - Date Encoding Tutorial
 
@@ -26,8 +32,8 @@ This wiki is intended to provide FRUS Dates Project documentation, reference exa
 
 - [Schematron Rules](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Schematron-Rules)
 
-- _FRUS_ Date Search
+- [_FRUS_ Date Search](https://history.state.gov/search)
 
-- [Issue Tracking](https://github.com/WaxCylinderRevival/frus-dates-project/issues)
+- [Dates Project Issue Tracking](https://github.com/WaxCylinderRevival/frus-dates-project/issues)
 
 - [External Resources](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/External-Resources)
