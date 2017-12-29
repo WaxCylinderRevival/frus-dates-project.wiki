@@ -10,7 +10,8 @@ ana="#date_undated-inferred-from-document-head"
 
 ### A.1. Examples
 
----
+
+***
 
 ## B. Document Content
 
@@ -22,7 +23,9 @@ ana="#date_undated-inferred-from-document-content"
 
 ### B.1. Examples
 
----
+
+***
+
 
 ## C. Chapter or Subchapter Headings with dates/dateTimes
 
@@ -32,7 +35,9 @@ ana="#date_undated-inferred-from-chapter-heading"
 
 ### C.1. Examples
 
----
+
+***
+
 
 ## D. Dates of Sibling Documents Within the Same Chapter or Subchapter
 
@@ -42,7 +47,9 @@ ana="#date_undated-inferred-from-sibling-dates"
 
 ### D.1. Examples
 
----
+
+***
+
 
 ## E. Outside Research
 
@@ -52,7 +59,9 @@ ana="#date_undated-inferred-from-outside-research"
 
 ### E.1. Examples
 
----
+
+***
+
 
 ## F. Logical Rules
 
