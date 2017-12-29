@@ -1,0 +1,1 @@
+![Date Complexity: Adoption of Gregorian Calendar Compared to FRUS Publication](https://user-images.githubusercontent.com/8484286/34442085-cbadd228-ec8d-11e7-85e7-6e0b27d269c6.png)
