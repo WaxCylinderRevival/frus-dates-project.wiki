@@ -1,4 +1,4 @@
-For undated or imprecisely dated _FRUS_ documents, a variety of sources offer clues to the single date or date range of the documents. 
+For undated or imprecisely dated _FRUS_ documents, a variety of sources offer clues to the single date or date range of the historical documents. 
 
 ## A. Document Header
 
@@ -15,7 +15,7 @@ ana="#date_undated-inferred-from-document-head"
 
 ## B. Document Content
 
-In the absence of a date declaration in the `head`, the content of 
+In the absence of a date declaration in the `head`, the content of the historical document or FRUS compiler's footnote may provide explicit or implicit indicators as to the exact date or probable date range in which the document was created.
 
 ```xml
 ana="#date_undated-inferred-from-document-content"
@@ -28,6 +28,8 @@ ana="#date_undated-inferred-from-document-content"
 
 
 ## C. Chapter or Subchapter Headings with dates/dateTimes
+
+_FRUS_ volumes covering major international conferences often list date or dateTime of meetings and proceedings in the parent chapter or subchapter of the documents in question.
 
 ```xml
 ana="#date_undated-inferred-from-chapter-heading"
