@@ -26,6 +26,10 @@ This wiki is intended to provide FRUS Dates Project documentation, reference exa
 
   - [Sources of Information](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/C.-Sources-of-Information)
 
+  - [Date Complexity](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Complexity)
+
+  - [Time Complexity](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Time-Complexity)
+
   - Date Encoding Tutorial
 
 - [Useful XPaths](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Useful-XPaths)
