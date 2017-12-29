@@ -1,6 +1,6 @@
 For undated, imprecisely dated, or misdated _FRUS_ documents, a variety of sources offer clues to the single date or date range of the historical documents. 
 
-## A. Document Header
+## A.1. Document Header
 
 Generally crafted by compilers at the time of publication, the document header serves as the most authoritative source of information.  When a date, dateTime, or range is present, staffers should defer to the temporal declaration in the `head` in the majority of cases.
 
@@ -11,12 +11,12 @@ ana="#date_undated-inferred-from-document-head"
 ana="#date_imprecise-inferred-from-document-head"
 ```
 
-### A.1. Examples
+### A.1.1. Examples
 
 
 ***
 
-## B. Document Content
+## A.2. Document Content
 
 In the absence of a date declaration in the `head`, the content of the historical document or FRUS compiler's footnote may provide explicit or implicit indicators as to the exact date or probable date range in which the document was created.
 
@@ -33,12 +33,12 @@ ana="#date_apparent-typo-based-on-document-content"
 ```
 
 
-### B.1. Examples
+### A.2.1. Examples
 
 ***
 
 
-## C. Dates of Sibling Documents Within the Same Chapter or Subchapter
+## A.3. Dates of Sibling Documents Within the Same Chapter or Subchapter
 
 ```xml
 ana="#date_undated-inferred-from-sibling-dates"
@@ -52,11 +52,11 @@ ana="#date_imprecise-inferred-from-document-content-and-sibling-dates"
 ana="#date_apparent-typo-based-on-sibling-dates"
 ```
 
-### C.1. Examples
+### A.3.1. Examples
 
 ***
 
-## D. Document Content and Dates of Sibling Documents Within the Same Chapter or Subchapter
+## A.4. Document Content and Dates of Sibling Documents Within the Same Chapter or Subchapter
 
 ```xml
 ana="#date_undated-inferred-from-document-content-and-sibling-dates"
@@ -65,13 +65,13 @@ ana="#date_undated-inferred-from-document-content-and-sibling-dates"
 ana="#date_imprecise-inferred-from-document-content-and-sibling-dates"
 ```
 
-### D.1. Examples
+### A.4.1. Examples
 
 
 ***
 
 
-## E. Chapter or Subchapter Headings with dates/dateTimes
+## A.5. Chapter or Subchapter Headings with dates/dateTimes
 
 _FRUS_ volumes covering major international conferences often list date or dateTime of meetings and proceedings in the parent chapter or subchapter of the documents in question.
 
@@ -79,13 +79,13 @@ _FRUS_ volumes covering major international conferences often list date or dateT
 ana="#date_undated-inferred-from-chapter-heading">
 ```
 
-### E.1. Examples
+### A.5.1. Examples
 
 
 ***
 
 
-## F. Outside Research
+## A.6. Outside Research
 
 ```xml
 ana="#date_undated-inferred-from-outside-research"
@@ -97,38 +97,38 @@ ana="#date_imprecise-inferred-from-outside-research"
 ana="date_apparent-typo-based-on-outside-research"
 ```
 
-### F.1. Examples
+### A.6.1. Examples
 
 
 ***
 
 
-## G. Logical Rules
+## A.7. Logical Rules
 
 ```xml
 ana="#date_imprecise-inferred-from-date-rules"
 ```
 
-### G.1. Examples
+### A.7.1. Examples
 
 
 ***
 
 
-## H. Volume Date Spans
+## A.8. Volume Date Spans
 
 ```xml
 ana="#date_undated-inferred-from-volume-rules"
 ana=="#date_undated-temporarily-inferred-from-volume-rules"
 ```
 
-### H.1. Examples
+### A.8.1. Examples
 
 
 ***
 
 
-## I. Document Scan
+## A.9. Document Scan
 
 ```xml
 ana="#date_undated-inferred-from-document-scan"
@@ -140,16 +140,16 @@ ana="#date_imprecise-inferred-from-document-scan"
 ana="#date_apparent-typo-based-on-document-scan"
 ```
 
-### I.1. Examples
+### A.9.1. Examples
 
 
 ***
 
 
-## J. Editorial Correction or Supplement
+## A.10. Editorial Correction or Supplement
 
 ```xml
 ana="#date_apparent-typo-based-on-document-content"
 ```
 
-### J.1. Examples
+### A.10.1. Examples
