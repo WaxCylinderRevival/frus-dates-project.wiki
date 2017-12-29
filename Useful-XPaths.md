@@ -25,7 +25,7 @@ The following XPaths may be useful when working in a single volume or across vol
 ```xml
 //div[attribute::type='document']
   [not(attribute::subtype='editorial-note')][not(descendant::date)]
-  //postscript[matches(.,'(le\s+)?\d{1,2}\s+(eme|ème|re)?(de\s+)?
+  //postscript[matches(.,'(le\s+)?\d{1,2}(eme|ème|re)?\s+(de\s+)?
     (janvier|février|fevrier|mart|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)
       ,*\s+\d{4}|
     ((janvier|février|fevrier|mart|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)
