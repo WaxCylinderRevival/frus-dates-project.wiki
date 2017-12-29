@@ -1,4 +1,4 @@
-For undated or imprecisely dated _FRUS_ documents, a variety of sources offer clues to the single date or date range of the historical documents. 
+For undated, imprecisely dated, or misdated _FRUS_ documents, a variety of sources offer clues to the single date or date range of the historical documents. 
 
 ## A. Document Header
 
@@ -6,6 +6,9 @@ Generally crafted by compilers at the time of publication, the document header s
 
 ```xml
 ana="#date_undated-inferred-from-document-head"
+```
+```xml
+ana="#date_imprecise-inferred-from-document-head"
 ```
 
 ### A.1. Examples
@@ -19,7 +22,16 @@ In the absence of a date declaration in the `head`, the content of the historica
 
 ```xml
 ana="#date_undated-inferred-from-document-content"
+ana="#date_undated-inferred-from-document-content-and-sibling-dates"
 ```
+```xml
+ana="#date_imprecise-inferred-from-document-content"
+ana="#date_imprecise-inferred-from-document-content-and-sibling-dates"
+```
+```xml
+ana="#date_apparent-typo-based-on-document-content"
+```
+
 
 ### B.1. Examples
 
@@ -32,7 +44,7 @@ ana="#date_undated-inferred-from-document-content"
 _FRUS_ volumes covering major international conferences often list date or dateTime of meetings and proceedings in the parent chapter or subchapter of the documents in question.
 
 ```xml
-ana="#date_undated-inferred-from-chapter-heading"
+ana="#date_undated-inferred-from-chapter-heading">
 ```
 
 ### C.1. Examples
@@ -45,6 +57,14 @@ ana="#date_undated-inferred-from-chapter-heading"
 
 ```xml
 ana="#date_undated-inferred-from-sibling-dates"
+ana="#date_undated-inferred-from-document-content-and-sibling-dates"
+```
+```xml
+ana="#date_imprecise-inferred-from-sibling-dates"
+ana="#date_imprecise-inferred-from-document-content-and-sibling-dates"
+```
+```xml
+ana="#date_apparent-typo-based-on-sibling-dates"
 ```
 
 ### D.1. Examples
@@ -57,6 +77,12 @@ ana="#date_undated-inferred-from-sibling-dates"
 
 ```xml
 ana="#date_undated-inferred-from-outside-research"
+```
+```xml
+ana="#date_imprecise-inferred-from-outside-research"
+```
+```xml
+ana="date_apparent-typo-based-on-outside-research"
 ```
 
 ### E.1. Examples
@@ -79,6 +105,7 @@ ana="#date_imprecise-inferred-from-date-rules"
 
 ```xml
 ana="#date_undated-inferred-from-volume-rules"
+ana=="#date_undated-temporarily-inferred-from-volume-rules"
 ```
 
 ### G.1. Examples
