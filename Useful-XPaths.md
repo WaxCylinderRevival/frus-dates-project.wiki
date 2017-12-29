@@ -15,10 +15,10 @@ The following XPaths may be useful when working in a single volume or across vol
   [not(attribute::subtype='editorial-note')][not(descendant::date)]
   //postscript[matches(.,'(the)?\s*\d{1,2}(st|d|nd|rd|th)?\s+(of\s+)?
     (January|February|March|April|May|June|July|August|September|October|November|December)
-      ,*\s+\d{4}|
+      ,?\s+\d{4}|
     ((January|February|March|April|May|June|July|August|September|October|November|December)
-      \s+\d{1,2}(st|d|nd|rd|th)?,
-    \s+\d{4})')]
+      \s+\d{1,2}(st|d|nd|rd|th)?
+      ,?\s+\d{4})')]
 ```
 
 #### A.1.b. Dates in French-language text
