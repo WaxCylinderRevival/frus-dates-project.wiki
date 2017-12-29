@@ -4,7 +4,9 @@ Since its launch, the _Foreign Relations of the United States_ digital archive h
 
 > “Metadata is a love note to the future”
 
-In October 2016, the Office’s Digital Initiatives team launched the **FRUS Dates Project** to review dates across the series. As of August 14, 2017, 222,891 of the 233,684 documents (95.4% of the archive) contain machine-readable dates in a format suitable for date-based searching and sorting. (Research on the remaining 10,793 documents is ongoing.) As we prepare to integrate this data into the history.state.gov’s main search interface, the Office has released a [proof-of-concept search interface](https://history.state.gov/exist/apps/frus-dates/) for experimentation.
+In October 2016, the Office’s Digital Initiatives team launched the **FRUS Dates Project** to review dates across the series. As of August 14, 2017, 222,891 of the 233,684 documents (95.4% of the archive) contain machine-readable dates in a format suitable for date-based searching and sorting. (Research on the remaining 10,793 documents is ongoing.) As we prepared to integrate this data into the history.state.gov’s main search interface, the Office released a [proof-of-concept search interface](https://history.state.gov/exist/apps/frus-dates/) for experimentation.
+
+As of December 11, 2017, the new, advanced search interface incorporates date-based search and sort: https://history.state.gov/search
 
 
 # Project Wiki
