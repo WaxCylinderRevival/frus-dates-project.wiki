@@ -25,11 +25,11 @@ The following XPaths may be useful when working in a single volume or across vol
 ```xml
 //div[attribute::type='document']
   [not(attribute::subtype='editorial-note')][not(descendant::date)]
-  //postscript[matches(.,'(le\s+)?\d{1,2}(eme|ème|re)?(de\s+)?\s+
+  //postscript[matches(.,'(le\s+)?\d{1,2}\s+(eme|ème|re)?(de\s+)?
     (janvier|février|fevrier|mart|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)
       ,*\s+\d{4}|
     ((janvier|février|fevrier|mart|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)
-      \s+\d{1,2}(st|d|nd|rd|th)?,
+      \s+\d{1,2}(eme|ème|re)?,
     \s+\d{4})')]
 ```
 
@@ -37,11 +37,11 @@ The following XPaths may be useful when working in a single volume or across vol
 ```xml
 //div[attribute::type='document']
   [not(attribute::subtype='editorial-note')][not(descendant::date)]
-  //postscript[matches(.,'(el\s+)?\d{1,2}?((de|del)\s+)?\s+
+  //postscript[matches(.,'(el\s+)?\d{1,2}\s+((de|del)\s+)?
     (enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
       ,*\s+\d{4}|
     ((enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
-      \s+\d{1,2}(st|d|nd|rd|th)?,
+      \s+\d{1,2},
     \s+\d{4})')]
 ```
 
@@ -63,7 +63,7 @@ The following XPaths may be useful when working in a single volume or across vol
 ```xml
 //div[attribute::type='document']
   [not(attribute::subtype='editorial-note')][not(descendant::date)]
-  //p[last()][matches(.,'(le\s+)?\d{1,2}(eme|ème|re)?(de\s+)?\s+
+  //p[last()][matches(.,'(le\s+)?\d{1,2}(eme|ème|re)?\s+(de\s+)?
     (janvier|février|fevrier|mart|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)
       ,*\s+\d{4}|
     ((janvier|février|fevrier|mart|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)
@@ -75,11 +75,11 @@ The following XPaths may be useful when working in a single volume or across vol
 ```xml
 //div[attribute::type='document']
   [not(attribute::subtype='editorial-note')][not(descendant::date)]
-  //p[last()][matches(.,'(el\s+)?\d{1,2}?((de|del)\s+)?\s+
+  //p[last()][matches(.,'(el\s+)?\d{1,2}?\s+((de|del)\s+)?
     (enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
       ,*\s+\d{4}|
     ((enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
-      \s+\d{1,2}(st|d|nd|rd|th)?,
+      \s+\d{1,2},
     \s+\d{4})')]
 ```
 
