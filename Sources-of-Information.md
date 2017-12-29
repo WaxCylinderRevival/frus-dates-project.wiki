@@ -123,3 +123,11 @@ ana="#date_apparent-typo-based-on-document-scan"
 ```
 
 ### H.1. Examples
+
+## I. Editorial Correction or Supplement
+
+```xml
+ana="#date_apparent-typo-based-on-document-content"
+```
+
+### I.1. Examples
