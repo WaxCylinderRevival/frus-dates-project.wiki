@@ -52,11 +52,11 @@ The following XPaths may be useful when working in a single volume or across vol
 //div[attribute::type='document']
   [not(attribute::subtype='editorial-note')][not(descendant::date)]
   //p[last()][matches(.,'(the)?\s*\d{1,2}(st|d|nd|rd|th)?\s+(of\s+)?
-    (January|February|March|April|May|June|July|August|September|October|November|December),
-      *\s+\d{4}|
+    (January|February|March|April|May|June|July|August|September|October|November|December)
+      ,?\s+\d{4}|
     ((January|February|March|April|May|June|July|August|September|October|November|December)
-      \s+\d{1,2}(st|d|nd|rd|th)?,
-    \s+\d{4})')]
+      \s+\d{1,2}(st|d|nd|rd|th)?,?
+      \s+\d{4})')]
 ```
 
 #### A.2.b. Dates in French-language text
@@ -65,10 +65,10 @@ The following XPaths may be useful when working in a single volume or across vol
   [not(attribute::subtype='editorial-note')][not(descendant::date)]
   //p[last()][matches(.,'(le\s+)?\d{1,2}(eme|ème|re)?\s+(de\s+)?
     (janvier|février|fevrier|mart|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)
-      ,*\s+\d{4}|
+      ,?\s+\d{4}|
     ((janvier|février|fevrier|mart|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)
-      \s+\d{1,2}(st|d|nd|rd|th)?,
-    \s+\d{4})')]
+      \s+\d{1,2}(st|d|nd|rd|th)?
+      ,?\s+\d{4})')]
 ```
 
 #### A.2.b. Dates in Spanish-language text
@@ -77,10 +77,10 @@ The following XPaths may be useful when working in a single volume or across vol
   [not(attribute::subtype='editorial-note')][not(descendant::date)]
   //p[last()][matches(.,'(el\s+)?\d{1,2}?\s+((de|del)\s+)?
     (enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
-      ,*\s+\d{4}|
+      ,?\s+\d{4}|
     ((enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
-      \s+\d{1,2},
-    \s+\d{4})')]
+      \s+\d{1,2}
+     ,?\s+\d{4})')]
 ```
 
 #### A.3. To find `dateline//date` in document with `head` containing "Conversation" (in order to add subtype="conversation-or-meeting-date"):
@@ -97,35 +97,36 @@ The following XPaths may be useful when working in a single volume or across vol
 //div[attribute::type='document'][not(attribute::subtype='editorial-note')]
   //*[local-name()='attachment'][not(descendant::date)]
   //p[last()][matches(.,
-  '\d{1,2}(st|d|nd|rd|th)?\s+(January|February|March|April|May|June|July|August|September|October|November|December),
-    *\s+\d{4}|
+  '(the\s+)?\d{1,2}(st|d|nd|rd|th)?\s+(of\s+)?
+    (January|February|March|April|May|June|July|August|September|October|November|December)
+    ,?\s+\d{4}|
   ((January|February|March|April|May|June|July|August|September|October|November|December)
-    \s+\d{1,2}(st|d|nd|rd|th)?,
-  \s+\d{4})')]
+    \s+\d{1,2}(st|d|nd|rd|th)?
+    ,?\s+\d{4})')]
 ```
 
 #### B.1.b. Dates in French-language text
 ```xml
 //div[attribute::type='document'][not(attribute::subtype='editorial-note')]
   //*[local-name()='attachment'][not(descendant::date)]
-  //p[last()][matches(.,'\d{1,2}(st|d|nd|rd|th)?\s+
+  //p[last()][matches(.,'(le\s+)?\d{1,2}(eme|ème|re)?\s+(de\s+)?
     (janvier|février|fevrier|mart|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)
-      ,*\s+\d{4}|
+      ,?\s+\d{4}|
     ((janvier|février|fevrier|mart|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)
-      \s+\d{1,2}(st|d|nd|rd|th)?,
-    \s+\d{4})')]
+      \s+\d{1,2}(eme|ème|re)?
+      ,?\s+\d{4})')]
 ```
 
 #### B.1.c. Dates in Spanish-language text
 ```xml
 //div[attribute::type='document'][not(attribute::subtype='editorial-note')]
   //*[local-name()='attachment'][not(descendant::date)]
-  //p[last()][matches(.,'\d{1,2}(st|d|nd|rd|th)?\s+(de\s+)?
+  //p[last()][matches(.,'(el\s+)?\d{1,2}?\s+((de|del)\s+)?
     (enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
-      ,*\s+((de|del)\s+)?\d{4}|
+      ,?\s+((de|del)\s+)?\d{4}|
     ((enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
-      \s+\d{1,2}(st|d|nd|rd|th)?,
-    \s+\d{4})')]
+      \s+\d{1,2}(st|d|nd|rd|th)?
+      ,?\s+\d{4})')]
 ```
 
 ### B.2. To find date candidates in postscripts of attachments without `date`:
