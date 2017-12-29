@@ -2,7 +2,7 @@ For undated or imprecisely dated _FRUS_ documents, a variety of sources offer cl
 
 ## A. Document Header
 
-The most authoritative source of information may be contained within the `head`, which was most often crafted by compilers at the time of publication.  When a date, dateTime, or range is present, staffers should defer to the temporal declaration in the `head` in the majority of cases.
+Most often crafted by compilers at the time of publication, the `head` serves as the most authoritative source of information.  When a date, dateTime, or range is present, staffers should defer to the temporal declaration in the `head` in the majority of cases.
 
 ```xml
 ana=“#date_undated-inferred-from-document-head”
