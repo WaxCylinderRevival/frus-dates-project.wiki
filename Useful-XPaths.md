@@ -13,7 +13,7 @@ The following XPaths may be useful when working in a single volume or across vol
 ```xml
 //div[attribute::type='document']
   [not(attribute::subtype='editorial-note')][not(descendant::date)]
-  //postscript[matches(.,'\d{1,2}(st|d|nd|rd|th)?\s+
+  //postscript[matches(.,'(the)?\d{1,2}(st|d|nd|rd|th)?\s+(of)?
     (January|February|March|April|May|June|July|August|September|October|November|December)
       ,*\s+\d{4}|
     ((January|February|March|April|May|June|July|August|September|October|November|December)
@@ -25,7 +25,7 @@ The following XPaths may be useful when working in a single volume or across vol
 ```xml
 //div[attribute::type='document']
   [not(attribute::subtype='editorial-note')][not(descendant::date)]
-  //postscript[matches(.,'\d{1,2}(st|d|nd|rd|th)?\s+
+  //postscript[matches(.,'(le)?\d{1,2}(st|d|nd|rd|th)?\s+
     (janvier|février|fevrier|mart|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)
       ,*\s+\d{4}|
     ((janvier|février|fevrier|mart|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)
