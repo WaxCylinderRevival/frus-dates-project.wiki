@@ -39,7 +39,7 @@ The following XPaths may be useful when working in a single volume or across vol
   [not(attribute::subtype='editorial-note')][not(descendant::date)]
   //postscript[matches(.,'(el\s+)?\d{1,2}\s+((de|del)\s+)?
     (enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
-      ,*\s+\d{4}|
+      ,*\s+((de|del)\s+)?\d{4}|
     ((enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
       \s+\d{1,2},
     \s+\d{4})')]
@@ -77,7 +77,7 @@ The following XPaths may be useful when working in a single volume or across vol
   [not(attribute::subtype='editorial-note')][not(descendant::date)]
   //p[last()][matches(.,'(el\s+)?\d{1,2}?\s+((de|del)\s+)?
     (enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
-      ,?\s+\d{4}|
+      ,?\s+((de|del)\s+)?\d{4}|
     ((enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
       \s+\d{1,2}
      ,?\s+\d{4})')]
@@ -96,11 +96,10 @@ The following XPaths may be useful when working in a single volume or across vol
 ```xml
 //div[attribute::type='document'][not(attribute::subtype='editorial-note')]
   //*[local-name()='attachment'][not(descendant::date)]
-  //p[last()][matches(.,
-  '(the\s+)?\d{1,2}(st|d|nd|rd|th)?\s+(of\s+)?
-    (January|February|March|April|May|June|July|August|September|October|November|December)
+  //p[last()][matches(., '(the\s+)?\d{1,2}(st|d|nd|rd|th)?\s+(of\s+)?
+   (January|February|March|April|May|June|July|August|September|October|November|December)
     ,?\s+\d{4}|
-  ((January|February|March|April|May|June|July|August|September|October|November|December)
+   ((January|February|March|April|May|June|July|August|September|October|November|December)
     \s+\d{1,2}(st|d|nd|rd|th)?
     ,?\s+\d{4})')]
 ```
@@ -135,36 +134,36 @@ The following XPaths may be useful when working in a single volume or across vol
 ```xml
 //div[attribute::type='document'][not(attribute::subtype='editorial-note')]
   //*[local-name()='attachment'][not(descendant::date)]
-  //postscript[matches(.,
-  '\d{1,2}(st|d|nd|rd|th)?\s+(January|February|March|April|May|June|July|August|September|October|November|December),
-    *\s+\d{4}|
-  ((January|February|March|April|May|June|July|August|September|October|November|December)
-    \s+\d{1,2}(st|d|nd|rd|th)?*,
-  \s+\d{4})')]
+  //postscript[matches(., '(the\s+)?\d{1,2}(st|d|nd|rd|th)?\s+(of\s+)?
+    (January|February|March|April|May|June|July|August|September|October|November|December)
+      ,?\s+\d{4}|
+    ((January|February|March|April|May|June|July|August|September|October|November|December)
+     \s+\d{1,2}(st|d|nd|rd|th)?
+      ,?\s+\d{4})')]
 ```
 
 #### B.2.b. Dates in French-language text 
 ```xml
 //div[attribute::type='document'][not(attribute::subtype='editorial-note')]
   //*[local-name()='attachment'][not(descendant::date)]
-  //postscript[matches(.,'\d{1,2}(st|d|nd|rd|th)?\s+
+  //postscript[matches(.,'(le\s+)?\d{1,2}(eme|ème|re)?\s+(de\s+)?
     (janvier|février|fevrier|mart|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)
-      ,*\s+\d{4}|
+      ,?\s+\d{4}|
     ((janvier|février|fevrier|mart|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)
-      \s+\d{1,2}(st|d|nd|rd|th)?,
-    \s+\d{4})')]
+      \s+\d{1,2}(eme|ème|re)?
+     ,?\s+\d{4})')]
 ```
 
 #### B.2.c. Dates in Spanish-language text 
 ```xml
 //div[attribute::type='document'][not(attribute::subtype='editorial-note')]
   //*[local-name()='attachment'][not(descendant::date)]
-  //postscript[matches(.,'\d{1,2}(st|d|nd|rd|th)?\s+(de\s+)?
+  //postscript[matches(.,'(el\s+)?\d{1,2}?\s+((de|del)\s+)?
     (enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
-      ,*\s+((de|del)\s+)?\d{4}|
+      ,?\s+((de|del)\s+)?\d{4}|
     ((enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)
-      \s+\d{1,2}(st|d|nd|rd|th)?,
-    \s+\d{4})')]
+      \s+\d{1,2}?
+      ,?\s+\d{4})')]
 ```
 
 ## C. Across all FRUS
