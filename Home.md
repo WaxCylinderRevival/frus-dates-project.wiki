@@ -24,9 +24,9 @@ This wiki is intended to provide FRUS Dates Project documentation, reference exa
 
   - [Tagging dateline dates in newly published volumes](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Encoding-Practices#b-tagging-dateline-dates-in-newly-published-volumes)
 
-- [Sources of Information](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/C.-Sources-of-Information)
+  - [Sources of Information](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/C.-Sources-of-Information)
 
-- Date Encoding Tutorial
+  - Date Encoding Tutorial
 
 - [Useful XPaths](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Useful-XPaths)
 
