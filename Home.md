@@ -36,8 +36,6 @@ This wiki is intended to provide FRUS Dates Project documentation, reference exa
 
 - [Schematron Rules](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Schematron-Rules)
 
-- [_FRUS_ Date Search](https://history.state.gov/search)
-
-- [Dates Project Issue Tracking](https://github.com/WaxCylinderRevival/frus-dates-project/issues)
+- [Issue Tracking](https://github.com/WaxCylinderRevival/frus-dates-project/issues)
 
 - [External Resources](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/External-Resources)
