@@ -35,25 +35,10 @@ ana="#date_apparent-typo-based-on-document-content"
 
 ### B.1. Examples
 
-
 ***
 
 
-## C. Chapter or Subchapter Headings with dates/dateTimes
-
-_FRUS_ volumes covering major international conferences often list date or dateTime of meetings and proceedings in the parent chapter or subchapter of the documents in question.
-
-```xml
-ana="#date_undated-inferred-from-chapter-heading">
-```
-
-### C.1. Examples
-
-
-***
-
-
-## D. Dates of Sibling Documents Within the Same Chapter or Subchapter
+## C. Dates of Sibling Documents Within the Same Chapter or Subchapter
 
 ```xml
 ana="#date_undated-inferred-from-sibling-dates"
@@ -67,13 +52,40 @@ ana="#date_imprecise-inferred-from-document-content-and-sibling-dates"
 ana="#date_apparent-typo-based-on-sibling-dates"
 ```
 
+### C.1. Examples
+
+***
+
+## D. Document Content and Dates of Sibling Documents Within the Same Chapter or Subchapter
+
+```xml
+ana="#date_undated-inferred-from-document-content-and-sibling-dates"
+```
+```xml
+ana="#date_imprecise-inferred-from-document-content-and-sibling-dates"
+```
+
 ### D.1. Examples
 
 
 ***
 
 
-## E. Outside Research
+## E. Chapter or Subchapter Headings with dates/dateTimes
+
+_FRUS_ volumes covering major international conferences often list date or dateTime of meetings and proceedings in the parent chapter or subchapter of the documents in question.
+
+```xml
+ana="#date_undated-inferred-from-chapter-heading">
+```
+
+### E.1. Examples
+
+
+***
+
+
+## F. Outside Research
 
 ```xml
 ana="#date_undated-inferred-from-outside-research"
@@ -85,32 +97,38 @@ ana="#date_imprecise-inferred-from-outside-research"
 ana="date_apparent-typo-based-on-outside-research"
 ```
 
-### E.1. Examples
+### F.1. Examples
 
 
 ***
 
 
-## F. Logical Rules
+## G. Logical Rules
 
 ```xml
 ana="#date_imprecise-inferred-from-date-rules"
 ```
 
-### F.1. Examples
+### G.1. Examples
 
----
 
-## G. Volume Date Spans
+***
+
+
+## H. Volume Date Spans
 
 ```xml
 ana="#date_undated-inferred-from-volume-rules"
 ana=="#date_undated-temporarily-inferred-from-volume-rules"
 ```
 
-### G.1. Examples
+### H.1. Examples
 
-## H. Document Scan
+
+***
+
+
+## I. Document Scan
 
 ```xml
 ana="#date_undated-inferred-from-document-scan"
@@ -122,12 +140,16 @@ ana="#date_imprecise-inferred-from-document-scan"
 ana="#date_apparent-typo-based-on-document-scan"
 ```
 
-### H.1. Examples
+### I.1. Examples
 
-## I. Editorial Correction or Supplement
+
+***
+
+
+## J. Editorial Correction or Supplement
 
 ```xml
 ana="#date_apparent-typo-based-on-document-content"
 ```
 
-### I.1. Examples
+### J.1. Examples
