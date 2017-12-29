@@ -5,7 +5,7 @@ For undated or imprecisely dated _FRUS_ documents, a variety of sources offer cl
 Most often crafted by compilers at the time of publication, the `head` serves as the most authoritative source of information.  When a date, dateTime, or range is present, staffers should defer to the temporal declaration in the `head` in the majority of cases.
 
 ```xml
-ana=“#date_undated-inferred-from-document-head”
+ana="#date_undated-inferred-from-document-head"
 ```
 
 ### A.1. Examples
@@ -16,11 +16,19 @@ ana=“#date_undated-inferred-from-document-head”
 
 In the absence of a date declaration in the `head`, the content of 
 
+```xml
+ana="#date_undated-inferred-from-document-content"
+```
+
 ### B.1. Examples
 
 ---
 
 ## C. Chapter or Subchapter Headings with dates/dateTimes
+
+```xml
+ana="#date_undated-inferred-from-chapter-heading"
+```
 
 ### C.1. Examples
 
@@ -28,11 +36,19 @@ In the absence of a date declaration in the `head`, the content of
 
 ## D. Dates of Sibling Documents Within the Same Chapter or Subchapter
 
+```xml
+ana="#date_undated-inferred-from-sibling-dates"
+```
+
 ### D.1. Examples
 
 ---
 
 ## E. Outside Research
+
+```xml
+ana="#date_undated-inferred-from-outside-research"
+```
 
 ### E.1. Examples
 
@@ -40,10 +56,18 @@ In the absence of a date declaration in the `head`, the content of
 
 ## F. Logical Rules
 
+```xml
+ana="#date_imprecise-inferred-from-date-rules"
+```
+
 ### F.1. Examples
 
 ---
 
 ## G. Volume Date Spans
+
+```xml
+ana="#date_undated-inferred-from-volume-rules"
+```
 
 ### G.1. Examples
