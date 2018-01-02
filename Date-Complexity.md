@@ -80,6 +80,7 @@ The Solar Hijri calendar, or Persian or Iranian calendar, is a solar calendar, w
 ### calendar="japanese-nengō"
 
 Gregorian Year | Nengō | Emperor
+--- | --- | ---
 1772 | An'ei | Emperor Kōkaku, 1780–1817
 1781 | Tenmei | 
 1789 | Kansei | 
