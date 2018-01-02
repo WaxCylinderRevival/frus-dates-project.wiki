@@ -1,3 +1,5 @@
+## Adoption of Gregorian Calendar
+
 ![Date Complexity: Adoption of Gregorian Calendar Compared to FRUS Publication](https://user-images.githubusercontent.com/8484286/34442085-cbadd228-ec8d-11e7-85e7-6e0b27d269c6.png)
 
 **Adoption of Gregorian Calendar, by Jurisdiction**
@@ -31,3 +33,43 @@ Turkey | 1926
 United States | Pre-_FRUS_
 USSR | 1918
 Yugoslavia | 1919
+
+## Calendar Conversion Resources
+
+### calendar="chinese-era"
+Reign Title | Other Names | Reign Years
+--- | ---
+Emperor Qianlong | Qiánlóng, Gāozōng, Hónglì | r. 1736–1795
+Emperor Jiaqing | Rénzōng, Jiāqìng, Yóngyǎn | r. 1796–1820
+Emperor Daoguang | Dàoguāng, Xuānzōng, Mínníng | r. 1821–1850
+Emperor Xianfeng | Wénzōng, Wenzong, Yìzhǔ | r. 1851–1861
+Emperor Dongzhi | Mùzōng, Muzong, Zǎichún | r. 1862–1874
+Emperor Guangxu | Dézōng, Tezong, Zǎitián | r. 1875–1908
+Emperor Xuantong  | Gongzōng, Pui | r. 1909–1911
+
+Sources:
+* The Metropolitan Museum of Art: https://www.metmuseum.org/toah/hd/chem/hd_chem.htm]
+* Wikipedia: https://en.wikipedia.org/wiki/List_of_rulers_of_China#Qing_dynasty_(清朝)_(1644–1912)
+
+### calendar="chinese-lunar"
+
+### calendar="ethiopian-ge'ez"
+### calendar="hijri"
+
+### calendar="iranian-persian"
+
+### calendar="japanese-nengō"
+
+### calendar="julian"
+
+### calendar="korean-era"
+
+### calendar="korean-lunar"
+
+### calendar="masonic-anno-lucis"
+
+### calendar="rumi"
+
+### calendar="thai-era"
+
+### calendar="tibetan-phugpa"
