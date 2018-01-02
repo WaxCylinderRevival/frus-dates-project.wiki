@@ -38,6 +38,25 @@ Yugoslavia | 1919
 
 ### calendar="chinese-era"
 
+```xml
+<date when="1904-03-09" calendar="chinese-era chinese-lunar">
+  Kuanghsü XXX year, first moon, 23d day. (March 9, 1904.)
+</date>
+```
+```xml
+<date when="1901-01-14" calendar="chinese-era">
+  <hi rend="smallcaps">Kuang Hsü</hi>, <hi rend="italic">26th year, 
+  11th month, 24th day</hi> (<hi rend="italic">January 14, 1901</hi>)
+</date>
+```
+
+```xml
+<date when="1926-01-16" calendar="chinese-era">
+  Of the Chinese Republic the fifteenth year, the first month, 
+  and the sixteenth day
+</date>
+```
+
 Reign Title | Other Names | Reign Years
 --- | --- | ---
 Emperor Qianlong | Qiánlóng, Gāozōng, Hónglì | r. 1736–1795
@@ -45,7 +64,7 @@ Emperor Jiaqing | Rénzōng, Jiāqìng, Yóngyǎn | r. 1796–1820
 Emperor Daoguang | Dàoguāng, Xuānzōng, Mínníng | r. 1821–1850
 Emperor Xianfeng | Wénzōng, Wenzong, Yìzhǔ | r. 1851–1861
 Emperor Dongzhi | Mùzōng, Muzong, Zǎichún | r. 1862–1874
-Emperor Guangxu | Dézōng, Tezong, Zǎitián | r. 1875–1908
+Emperor Guangxu | Kuanghsü, Kuang Hsü, Dézōng, Tezong, Zǎitián | r. 1875–1908
 Emperor Xuantong  | Gongzōng, Pui | r. 1909–1911
 
 Sources:
@@ -53,6 +72,18 @@ Sources:
 * Wikipedia: https://en.wikipedia.org/wiki/List_of_rulers_of_China#Qing_dynasty_(清朝)_(1644–1912)
 
 ### calendar="chinese-lunar"
+
+```xml
+<date when="1901-10-10" calendar="chinese-lunar">
+  Eighth moon, 28th day (October 10, 1901)
+</date>
+```
+
+```xml
+<date when="1904-03-09" calendar="chinese-era chinese-lunar">
+  Kuanghsü XXX year, first moon, 23d day. (March 9, 1904.)
+</date>
+```
 
 * Hong Kong Observatory - Gregorian-Lunar Calendar Conversion Table: http://www.hko.gov.hk/gts/time/conversion.htm
 * TimeAndDate.com - The Chinese Calendar: https://www.timeanddate.com/calendar/about-chinese.html
@@ -78,6 +109,18 @@ Sources:
 
 The Islamic calendar, or Hijri or Muslim calendar, is a lunar calendar, whose time reckoning is tied to the phases of the Earth's moon.  The Hijri calendar is used by many Muslim-majority countries and by Muslims around the world to determine the dates of religious events and observances.
 
+```xml
+<date when="1901-08-18" calendar="hijri">
+  Year 1319, Jamad-el-Ewel the third
+</date>
+```
+
+```xml
+<date when="1942-05-13" calendar="hijri">
+  27 Babee El Thani 1361 (13 May 1942)
+</date>
+```
+
 * IslamiCity - Hijri Gregorian Converter: http://www.islamicity.org/hijri-gregorian-converter/
 * TimeAndDate.com - The Islamic Calendar: https://www.timeanddate.com/calendar/islamic-calendar.html
 
@@ -85,11 +128,31 @@ The Islamic calendar, or Hijri or Muslim calendar, is a lunar calendar, whose ti
 
 The Solar Hijri calendar, or Persian or Iranian calendar, is a solar calendar, whose time reckoning is tied to the Earth's movements around its sun. The Persian calendar is officially used in Iran and Afghanistan.
 
+```xml
+<date when="1927-06-20" calendar="iranian-persian">
+  <hi rend="italic">Khordad 29, 1306/June 20, 1927</hi>
+</date>
+```
+
 * Persian Calendar Converter: https://calendar.zoznam.sk/persian_calendar-en.php
 * TimeAndDate.com Persian Calendar: https://www.timeanddate.com/calendar/persian-calendar.html
 * Wikipedia - Iranian Calendars: https://en.wikipedia.org/wiki/Iranian_calendars
 
 ### calendar="japanese-nengō"
+
+```xml
+<date when="1904-10-02" calendar="japanese-nengō">
+  the 10th day of the 2nd month of the 37th year of Meiji (1904)
+</date>
+```
+
+```xml
+<date when="1905-12-22" calendar="japanese-nengō">
+  this 22d  day of the 12th month of the 38th year of Meiji, corresponding 
+  to the 26th day of the 11th moon of the 31st year of Kuang Hsu 
+  (December 22, 1905)
+</date>
+```
 
 Gregorian Year | Nengō | Emperor
 --- | --- | ---
@@ -117,7 +180,30 @@ Source:
 
 ### calendar="julian"
 
+```xml
+<date when="1904-02-16" calendar="julian">
+  Russian calendar, February 3, 1904
+</date>
+```
+
+```xml
+<date when="1904-10-30" calendar="julian">
+  October 30/17, 1904
+</date>
+```
+
+```xml
+<date when="1913-06-11" calendar="julian">
+  <hi rend="italic">May 29, 1911.</hi>
+  <note n="2" xml:id="d1749fn2">June 11, 1913, new style.</note>
+</date>
+```
+
 ### calendar="korean-era"
+
+```xml
+
+```
 
 ### calendar="korean-lunar"
 
