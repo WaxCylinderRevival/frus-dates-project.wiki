@@ -202,15 +202,61 @@ Source:
 ### calendar="korean-era"
 
 ```xml
+<date when="1901-02-26" calendar="korean-era">
+  Fifth year Kwang Mu, February 26
+</date>
+```
 
+```xml
+<date when="1910-06-24" calendar="korean-era">
+  Twenty-fourth day of the sixth month of the fourth year of Lyung Heni
+</date>
 ```
 
 ### calendar="korean-lunar"
 
+
+
 ### calendar="masonic-anno-lucis"
+
+```xml
+<date when="1865-06-18" ana="#date_undated-inferred-from-document-content" calendar="masonic-anno-lucis">
+  24th day of the 3d month, in the year of light 5865
+</date>
+```
+
+```xml
+<date when="1865-06-10" calendar="masonic-anno-lucis">
+  <hi rend="italic">16th day of the 3d month, in the year of light</hi> 5865</date>
+```
 
 ### calendar="rumi"
 
+```xml
+<date when="1909-05-05" calendar="rumi">
+  <hi rend="smallcaps">Nissan</hi>, 21, 1325.<lb/>
+  (May 5, 1909.)
+</date>
+```
+
 ### calendar="thai-era"
 
+```xml
+<date when="1905-03-31" calendar="thai-era">
+  the 31st day of March, Ratanakosindr Sok, 123
+</date>
+```
+
 ### calendar="tibetan-phugpa"
+
+```xml
+<date when="1943-02-17" calendar="tibetan-phugpa">
+  13th Day of 1st month, Water Sheep Year. (Corresponding to February 1943.)
+</date>
+```
+
+```xml
+<date when="1947-10-09" calendar="tibetan-phugpa">
+  25th of 8th month Fire-Pig Tibetan Year [1947]
+</date>
+```
