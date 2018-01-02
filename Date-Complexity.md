@@ -64,14 +64,43 @@ Sources:
 
 ### calendar="hijri"
 
+The Islamic calendar, or Hijri or Muslim calendar, is a lunar calendar, whose time reckoning is tied to the phases of the Earth's moon.  The Hijri calendar is used by many Muslim-majority countries and by Muslims around the world to determine the dates of religious events and observances.
+
 * IslamiCity - Hijri Gregorian Converter: http://www.islamicity.org/hijri-gregorian-converter/
 * TimeAndDate.com - The Islamic Calendar: https://www.timeanddate.com/calendar/islamic-calendar.html
 
-### calendar="iranian-persian"
+### calendar="iranian-persian" (also known as "Solar Hijri")
 
+The Solar Hijri calendar, or Persian or Iranian calendar, is a solar calendar, whose time reckoning is tied to the Earth's movements around its sun. The Persian calendar is officially used in Iran and Afghanistan.
 
+* Persian Calendar Converter: https://calendar.zoznam.sk/persian_calendar-en.php
+* TimeAndDate.com Persian Calendar: https://www.timeanddate.com/calendar/persian-calendar.html
+* Wikipedia - Iranian Calendars: https://en.wikipedia.org/wiki/Iranian_calendars
 
 ### calendar="japanese-nengō"
+
+Gregorian Year | Nengō | Emperor
+1772 | An'ei | Emperor Kōkaku, 1780–1817
+1781 | Tenmei | 
+1789 | Kansei | 
+1801 | Kyōwa | 
+1804 | Bunka | Emperor Ninkō, 1817–1846
+1818 | Bunsei | 
+1830 | Tenpō (also Tenhō) | 
+1844 | Kōka | Emperor Kōmei, 1846–1867
+1848 | Kaei | 	
+1854 | Ansei | 	
+1860 | Man'en | 	
+1861 | Bunkyū | 	
+1864 | Genji | 
+1865 | Keiō | 
+1868 | Meiji | Emperor Meiji, 1868–1912
+1912 | Taishō | Emperor Taishō, 1912–1926
+1926 | Shōwa | Emperor Shōwa, 1926–1989
+1989 | Heisei | Akihito, 1989–
+
+Source: 
+* Wikipedia - List of Japanese Era Names: https://en.wikipedia.org/wiki/List_of_Japanese_era_names
 
 ### calendar="julian"
 
