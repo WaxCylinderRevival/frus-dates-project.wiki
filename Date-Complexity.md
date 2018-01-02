@@ -34,7 +34,7 @@ United States | Pre-_FRUS_
 USSR | 1918
 Yugoslavia | 1919
 
-## Calendar Conversion Resources
+## Calendar Examples and Conversion Resources
 
 ### calendar="chinese-era"
 
@@ -58,6 +58,18 @@ Sources:
 * TimeAndDate.com - The Chinese Calendar: https://www.timeanddate.com/calendar/about-chinese.html
 
 ### calendar="ethiopian-ge'ez"
+
+```xml
+<date when="1914-12-24" calendar="ethiopian-ge&#8217;ez">Written
+  15th Tehsass 1907 (Abyssinian date) Year of Grace Adis Ababa.<lb/> 
+  24th of December 1914 (European date)</date>
+```
+
+```xml
+<date when="1927-04-30" calendar="ethiopian-ge&#8217;ez">
+  <hi rend="italic">22nd of Mazia, 1919</hi> 
+  (<hi rend="italic">April 30, 1927</hi>)</date>
+```
 
 * Ethiopian calendar converter: https://calendar.zoznam.sk/ethiopian_calendar-en.php
 * TimeAndDate.com - The Ethiopian Calendar: https://www.timeanddate.com/calendar/ethiopia-calendar.html
