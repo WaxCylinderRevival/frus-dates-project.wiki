@@ -37,8 +37,9 @@ Yugoslavia | 1919
 ## Calendar Conversion Resources
 
 ### calendar="chinese-era"
+
 Reign Title | Other Names | Reign Years
---- | ---
+--- | --- | ---
 Emperor Qianlong | Qiánlóng, Gāozōng, Hónglì | r. 1736–1795
 Emperor Jiaqing | Rénzōng, Jiāqìng, Yóngyǎn | r. 1796–1820
 Emperor Daoguang | Dàoguāng, Xuānzōng, Mínníng | r. 1821–1850
@@ -46,6 +47,7 @@ Emperor Xianfeng | Wénzōng, Wenzong, Yìzhǔ | r. 1851–1861
 Emperor Dongzhi | Mùzōng, Muzong, Zǎichún | r. 1862–1874
 Emperor Guangxu | Dézōng, Tezong, Zǎitián | r. 1875–1908
 Emperor Xuantong  | Gongzōng, Pui | r. 1909–1911
+
 
 Sources:
 * The Metropolitan Museum of Art: https://www.metmuseum.org/toah/hd/chem/hd_chem.htm]
