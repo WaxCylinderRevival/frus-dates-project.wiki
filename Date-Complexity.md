@@ -48,17 +48,28 @@ Emperor Dongzhi | Mùzōng, Muzong, Zǎichún | r. 1862–1874
 Emperor Guangxu | Dézōng, Tezong, Zǎitián | r. 1875–1908
 Emperor Xuantong  | Gongzōng, Pui | r. 1909–1911
 
-
 Sources:
 * The Metropolitan Museum of Art: https://www.metmuseum.org/toah/hd/chem/hd_chem.htm]
 * Wikipedia: https://en.wikipedia.org/wiki/List_of_rulers_of_China#Qing_dynasty_(清朝)_(1644–1912)
 
 ### calendar="chinese-lunar"
 
+* Hong Kong Observatory - Gregorian-Lunar Calendar Conversion Table: http://www.hko.gov.hk/gts/time/conversion.htm
+* TimeAndDate.com - The Chinese Calendar: https://www.timeanddate.com/calendar/about-chinese.html
+
 ### calendar="ethiopian-ge'ez"
+
+* Ethiopian calendar converter: https://calendar.zoznam.sk/ethiopian_calendar-en.php
+* TimeAndDate.com - The Ethiopian Calendar: https://www.timeanddate.com/calendar/ethiopia-calendar.html
+
 ### calendar="hijri"
 
+* IslamiCity - Hijri Gregorian Converter: http://www.islamicity.org/hijri-gregorian-converter/
+* TimeAndDate.com - The Islamic Calendar: https://www.timeanddate.com/calendar/islamic-calendar.html
+
 ### calendar="iranian-persian"
+
+
 
 ### calendar="japanese-nengō"
 
