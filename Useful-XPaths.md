@@ -5,6 +5,11 @@ The following XPaths may be useful when working in a single volume or across vol
 4. Press the RUN (red forward arrow) button to run the XPath across your selections.
 5. Results should appear in a new pane at the bottom of your oxygenXML.
 
+To add as a favorite for re-use:
+1. In the XPath/XQuery builder, enter the desired XPath/XQuery expression and click on the star outline on the top right toolbar.
+2. Enter a descriptive name for your tool (e.g. "Dates in <postscript> (French)" and click OK.
+3. You may now re-use your favorited XPath/XQuery by clicking on the arrow to the right of the star and selecting your desired tool.
+
 ## A. Historical Documents
 
 ### A.1. To find date candidates in postscripts of historical documents without `date`:
