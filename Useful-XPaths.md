@@ -184,7 +184,7 @@ To add as a favorite for re-use:
 //body//date[not(attribute::*)][not(matches(data(.),'[Uu]ndated'))]
 ```
 
-### C.2. To find compilations/chapters/subchapters without descendant `div/@type="document"`
+### C.2. To find compilations/chapters/subchapters without descendant documents:
 ```xml
 //body//div[attribute::type = ('compilation', 'chapter', 'subchapter')][not(attribute::subtype = ('index', 'referral'))][not(descendant::div[attribute::type = ('document')])]
 ```
