@@ -188,3 +188,8 @@ To add as a favorite for re-use:
 ```xml
 //body//div[attribute::type = ('compilation', 'chapter', 'subchapter')][not(attribute::subtype = ('index', 'referral'))][not(descendant::div[attribute::type = ('document')])]
 ```
+
+### C.3. To find `div` without `frus:doc-dateTime-min`:
+```xml
+//body//div[not(attribute::subtype = ('editorial-note','errata_document-numbering-error'))][not(attribute::*[local-name() eq "doc-dateTime-min"])]
+```
