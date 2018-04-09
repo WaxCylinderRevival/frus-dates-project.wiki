@@ -129,7 +129,7 @@ Month in Islamic Calendar | Spelling Variants | Arabic
 Muḥarram | Muharram | مُحَرَّم
 Ṣafar | Safar, Sefer | صفر
 Rabī‘ al-awwal | Rabi' al-awwal | ربيع الأوّل
-Rabī‘ ath-thānī | Rabī‘ al-Thānī, Rabī‘ al-Tānī, Rabī’ al-Ākhir  | بيع الثاني , ربيع الآخر
+Rabī‘ ath-thānī | Rabī‘ al-Thānī, Rabī‘ al-Tānī, Rabī’ al-Ākhir, Rebbi-ul-Akbir  | بيع الثاني , ربيع الآخر
 Jumādá al-ūlá | Jumada al-awwal, Jumada al-ula, Jumada al-Ula, Jumadil Awwal, Jumada, Jumada I, Ǧumādā al-ʾAwwal | جمادى الأولى‎
 Jumādá al-ākhirah | ...
 Rajab | ...
