@@ -10,6 +10,12 @@ To add as a favorite for re-use:
 2. Enter a descriptive name for your tool (e.g. "Dates in <postscript> (French)" and click OK.
 3. You may now re-use your favorited XPath/XQuery by clicking on the arrow to the right of the star and selecting your desired tool.
 
+**NOTE**: Many of these XPaths have been used as the basis for Schematron Quick Fixes in `dates-only-secondary-review.sch` (currently in draft form).
+
+![Animated GIF of Secondary Date Review Schematron Quick Fix Example](https://user-images.githubusercontent.com/8484286/38757523-594bcd88-3f3b-11e8-88df-df22654584b8.gif)
+
+[Caption: _Animated GIF of Secondary Date Review Schematron Quick Fix Example_]
+
 ## A. Historical Documents
 
 ### A.1. To find date candidates in postscripts of historical documents without `date`:
