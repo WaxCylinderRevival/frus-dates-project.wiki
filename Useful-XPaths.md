@@ -12,7 +12,7 @@ To add as a favorite for re-use:
 
 **NOTE**: Many of these XPaths have been used as the basis for Schematron Quick Fixes in `dates-only-secondary-review.sch` (currently in draft form).
 
-![Animated GIF of Secondary Date Review Schematron Quick Fix Example](https://user-images.githubusercontent.com/8484286/38757523-594bcd88-3f3b-11e8-88df-df22654584b8.gif)
+![Animated GIF of Secondary Date Review Schematron Quick Fix Example](https://user-images.githubusercontent.com/8484286/38764841-a1a8eaa4-3f84-11e8-8c86-99eca0e69d44.gif)
 
 [Caption: _Animated GIF of Secondary Date Review Schematron Quick Fix Example_]
 
