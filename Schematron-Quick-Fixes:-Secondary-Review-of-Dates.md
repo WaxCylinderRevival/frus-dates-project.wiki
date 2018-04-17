@@ -1,3 +1,5 @@
+# Preparation
+
 To work with the secondary dates review quick fixes, you should first verify your validation scenario is properly configured to accept both the frus.sch and dates-secondary-review.sch files.
 
 1. In GitHub, navigate to `hsg-project` as current repository and fetch any updates from origin.
