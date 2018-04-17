@@ -20,7 +20,7 @@ To work with the secondary dates review quick fixes, first verify your validatio
 
 ![](https://user-images.githubusercontent.com/8484286/38890932-e010766c-4250-11e8-9cff-36911f8f003a.png)
 
-3b. Select one, more than one, or all FRUS volumes to validate
+2c. Select one, more than one, or all FRUS volumes to validate
   - Right-click and select `Validate` > `Validate with Schema`
 
 ![](https://user-images.githubusercontent.com/8484286/38891728-30c330d4-4253-11e8-8eca-2b5db6a32e39.png)
@@ -29,6 +29,10 @@ To work with the secondary dates review quick fixes, first verify your validatio
 
 ![](https://user-images.githubusercontent.com/8484286/38891718-2b311c8a-4253-11e8-8df6-80322061bdbb.png)
 
+
+2d. When you click on an error message in the batch validation screen, the file for the parent volume should open.  You should see blue tick marks on the right to indicate information messages triggered by particular sections of the XML.
+
+![](https://user-images.githubusercontent.com/8484286/38892108-4f5b04f8-4254-11e8-941e-af84bc14846a.png)
 
 
 Now, you are ready to perform secondary review of dates within your chosen set of FRUS volumes.
