@@ -7,9 +7,8 @@ To work with the secondary dates review quick fixes, first verify your software 
 1. In **oXygenXML**, use the toolbar's External Tools dropdown menu (with green left arrow) (also available from the `Tools` menu > `External Tools`) to select `Generate troubleshooting report`
   - In the report, find "Versions of installed apps" near the end of the build report.  Compare your local versions to the most current version of GitHub Desktop and oXygenXML.
   - As of April 17, 2018, the current software versions are:
-
-> GitHub Desktop v1.1.1
-> oXygen XML Editor v20.0
+    - GitHub Desktop v1.1.1
+    - oXygen XML Editor v20.0
 
   - To upgrade, follow the steps listed here: https://github.com/HistoryAtState/hsg-project/wiki/setup#updating-from-an-old-setup
 
