@@ -2,9 +2,11 @@
 
 To work with the secondary dates review quick fixes, first verify your validation scenario is properly configured to accept both the frus.sch and dates-secondary-review.sch files.
 
-1. In GitHub, navigate to `hsg-project` as current repository and fetch any updates from origin.
+1a. In GitHub, navigate to `hsg-project` as current repository and fetch any updates from origin.
 
 ![](https://user-images.githubusercontent.com/8484286/38890936-e24f0d30-4250-11e8-9b47-85c4cb9c124b.png)
+
+1b. If you had oXygenXML open, please quit the program and then restart it to make sure any project changes took.
 
 ---
 
