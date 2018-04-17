@@ -23,8 +23,10 @@ To work with the secondary dates review quick fixes, you should first verify you
 
 ![](https://user-images.githubusercontent.com/8484286/38891728-30c330d4-4253-11e8-8eca-2b5db6a32e39.png)
 
-  - Choose `file:/.../repos/frus/schema/dates-only-secondar-review.sch`
+  - Choose `file:/.../repos/frus/schema/dates-only-secondary-review.sch`
 
 ![](https://user-images.githubusercontent.com/8484286/38891718-2b311c8a-4253-11e8-8df6-80322061bdbb.png)
 
 
+
+Now, you are ready to perform secondary review of dates within your chosen set of FRUS volumes.
