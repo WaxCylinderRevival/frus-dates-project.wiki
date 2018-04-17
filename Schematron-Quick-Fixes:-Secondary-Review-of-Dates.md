@@ -30,7 +30,9 @@ To work with the secondary dates review quick fixes, first verify your validatio
 ![](https://user-images.githubusercontent.com/8484286/38891718-2b311c8a-4253-11e8-8df6-80322061bdbb.png)
 
 
-2d. When you click on an error message in the batch validation screen, the file for the parent volume should open.  You should see blue tick marks on the right to indicate information messages triggered by particular sections of the XML.
+2d. When you click on an error message in the batch validation screen, the file for the parent volume should open.  You should see blue tick marks on the right to indicate information messages triggered by particular sections of the XML. 
+
+(Please note: Upon human review, not all messages will be actionable. For that reason, the alerts are categorized as information messages and not warnings.)
 
 ![](https://user-images.githubusercontent.com/8484286/38892108-4f5b04f8-4254-11e8-941e-af84bc14846a.png)
 
