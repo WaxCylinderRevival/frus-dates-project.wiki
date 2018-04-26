@@ -130,16 +130,14 @@ Muḥarram | Muharram, Moharram | مُحَرَّم
 Ṣafar | Safar, Sefer | صفر
 Rabī‘ al-awwal | Rabi' al-awwal, Rebbi-al-ewel, Rabih | ربيع الأوّل
 Rabī‘ ath-thānī | Rabī‘ al-Thānī, Rabī‘ al-Tānī, Rabī’ al-Ākhir, Rabi el tami, Rabee El Thani, Rabi’Tani, Rebbi-ul-Akbir, Rebi-ul-Ewel, Rabih  | بيع الثاني , ربيع الآخر
-Jumādá al-ūlá | Ǧumādā al-ʾAwwal, Jumada al-awwal, Jumada al-ula, Jumada al-Ula, Jumada, Jumada I, Jamadi-ol-Aval, Jamad-el-Ewel, Jumadil Awwal, Djémazi-ul-ewel, Youmada 1st | جمادى الأولى‎
+Jumādá al-ūlá | Ǧumādā al-ʾAwwal, Jumada al-awwal, Jumada al-ula, Jumada al-Ula, Jumada, Jumada I, Jamadi-ol-Aval, Jumada al-Oola, Jamad-el-Ewel, Jumadil Awwal, Djémazi-ul-ewel, Youmada 1st, Jamadi-es-Sani | جمادى الأولى‎
 Jumādá al-ākhirah | Ǧumādā al-ʾĀḫir, Ǧumādā aṮ-Ṯānī, Iamadi, Jumaada al-Akhir, Jumada al-Akhira, Jumādā al-āḵir, Jumada II | جمادى الثاني‎
-Rajab | Rajah | ...
-Sha‘bān | Shaaban, Chaban | ...
-Ramaḍān | Ramazam | ...
-Shawwāl | Shawal | ...
-Dhū al-Qa‘dah | Zeekadeh, Zee Radah (typo for Zee Kadah?) | ...
-Dhū al-Ḥijjah | Zi El-Hidjah | ...
-
-Jamadi-es-Sani?
+Rajab | Rajah | رجب‎
+Sha’bān | Sha’ban, Sha‘bān, Sha‘ban, Shaaban, Chaban | شعبان‎
+Ramaḍān | Ramadan, Ramadhan, Ramazam | رمضان
+Shawwāl | Shawwal, Shawal | شوّال‎
+Dhū al-Qa‘dah | Dhu'l-Qi'dah, Dhu'l-Qa'dah, Ḏū l-Qaʿdah, Zulqida, Zeekadeh, Zee Radah (typo for Zee Kadah?) | ذو القعدة
+Dhū al-Ḥijjah | Dhu al-Hijjah, Dhu'l-Hijjah, Zulhijja, Zi El-Hidjah, Zil-Hajj | ذو الحجة‎
 
 ### calendar="iranian-persian" (also known as "Solar Hijri")
 
