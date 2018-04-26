@@ -164,6 +164,19 @@ The Solar Hijri calendar, or Persian or Iranian calendar, is a solar calendar, w
   <hi rend="italic">Khordad 29, 1306/June 20, 1927</hi>
 </date>
 ```
+Month in Iranian/Persian/Solar Hijri Calendar | Variant Spellings | Persian
+farvardin | Farvardin | فروردین
+ordibehešt | Ordibehesht | اردیبهشت
+xordâd | Khordad | خرداد
+tir | Tir | تیر
+mordâd | Mordad | مرداد 
+šahrivar | Shahrivar | شهریور 
+mehr | Mehr | مهر
+âbân | Aban | آبان 
+âzar | Azar | آذر 
+dey | Dey | دی
+bahman | Bahman | بهمن 
+esfand | Esfand | اسفند
 
 * Persian Calendar Converter: https://calendar.zoznam.sk/persian_calendar-en.php
 * TimeAndDate.com Persian Calendar: https://www.timeanddate.com/calendar/persian-calendar.html
