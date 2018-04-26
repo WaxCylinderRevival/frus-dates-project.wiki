@@ -104,18 +104,18 @@ Sources:
 
 Month in Ethopian ge’ez Calendar | Variant Spellings | Amharic
 --- | --- | ---
-Mäskäräm |  | መስከረም
-Ṭəqəmt | Ṭəqəmti | ጥቅምት
-Ḫədar |  | ኅዳር
-Taḫśaś | Tehsass | ታኅሣሥ
-Yäkatit | Läkatit | የካቲት
-Mägabit |  | መጋቢት
+Mäskäräm | Maskaram | መስከረም
+Ṭəqəmt | Ṭəqəmti, Teqemt, Teqemti | ጥቅምት
+Ḫədar | Hedar | ኅዳር
+Taḫśaś | Tahsas, Tehsass | ታኅሣሥ
+Yäkatit | Yakatit, Läkatit, Lakatit | የካቲት
+Mägabit | Magabit | መጋቢት
 Miyazya | Mazia | ሚያዝያ
-Gənbo | Gənbot | ግንቦት
-Säne |  | ሰኔ
-Ḥamle |  | ሐምሌ
-Nähase |  | ነሐሴ
-Ṗagʷəmen | Ṗagume | ጳጐሜን, ጳጉሜ
+Gənbo | Gənbot, Genbo, Genbot | ግንቦት
+Säne | Sane | ሰኔ
+Ḥamle | Hamle | ሐምሌ
+Nähase | Nahase | ነሐሴ
+Ṗagʷəmen | Ṗagume, Pagwemen, Pagume | ጳጐሜን, ጳጉሜ
 
 * Ethiopian calendar converter: https://calendar.zoznam.sk/ethiopian_calendar-en.php
 * TimeAndDate.com - The Ethiopian Calendar: https://www.timeanddate.com/calendar/ethiopia-calendar.html
