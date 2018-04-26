@@ -149,12 +149,10 @@ The Solar Hijri calendar, or Persian or Iranian calendar, is a solar calendar, w
 </date>
 ```
 
-Resources:
-[Persian Phrasebook: Seasons and Months](https://en.wikibooks.org/wiki/Persian/Phrasebook/Seasons_and_Months)
-
 * Persian Calendar Converter: https://calendar.zoznam.sk/persian_calendar-en.php
 * TimeAndDate.com Persian Calendar: https://www.timeanddate.com/calendar/persian-calendar.html
 * Wikipedia - Iranian Calendars: https://en.wikipedia.org/wiki/Iranian_calendars
+* Persian Phrasebook: Seasons and Months: https://en.wikibooks.org/wiki/Persian/Phrasebook/Seasons_and_Months
 
 ### calendar="japanese-nengō"
 
@@ -216,6 +214,9 @@ Source:
   <note n="2" xml:id="d1749fn2">June 11, 1913, new style.</note>
 </date>
 ```
+
+* Julian-Gregorian Calendar Converter: https://stevemorse.org/jcal/julian.html
+* Julian-Gregorian Conversion Table: https://en.wikipedia.org/wiki/Conversion_between_Julian_and_Gregorian_calendars#Conversion_table
 
 ### calendar="korean-era"
 
