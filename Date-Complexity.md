@@ -102,8 +102,24 @@ Sources:
   (<hi rend="italic">April 30, 1927</hi>)</date>
 ```
 
+Month in Ethopian ge’ez Calendar | Variant Spellings | Amharic
+--- | --- | ---
+Mäskäräm |  | መስከረም
+Ṭəqəmt | Ṭəqəmti | ጥቅምት
+Ḫədar |  | ኅዳር
+Taḫśaś | Tehsass | ታኅሣሥ
+Yäkatit | Läkatit | የካቲት
+Mägabit |  | መጋቢት
+Miyazya | Mazia | ሚያዝያ
+Gənbo | Gənbot | ግንቦት
+Säne |  | ሰኔ
+Ḥamle |  | ሐምሌ
+Nähase |  | ነሐሴ
+Ṗagʷəmen | Ṗagume | ጳጐሜን, ጳጉሜ
+
 * Ethiopian calendar converter: https://calendar.zoznam.sk/ethiopian_calendar-en.php
 * TimeAndDate.com - The Ethiopian Calendar: https://www.timeanddate.com/calendar/ethiopia-calendar.html
+* Wikipedia - The Ethiopian Calendar: https://en.wikipedia.org/wiki/Ethiopian_calendar
 
 ### calendar="hijri"
 
