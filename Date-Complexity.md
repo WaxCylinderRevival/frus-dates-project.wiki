@@ -57,7 +57,7 @@ Yugoslavia | 1919
 </date>
 ```
 
-Reign Title | Other Names | Reign Years
+Reign Title | Other Names and Variant Spellings | Reign Years
 --- | --- | ---
 Emperor Qianlong | Qiánlóng, Gāozōng, Hónglì | r. 1736–1795
 Emperor Jiaqing | Rénzōng, Jiāqìng, Yóngyǎn | r. 1796–1820
@@ -124,20 +124,24 @@ The Islamic calendar, or Hijri or Muslim calendar, is a lunar calendar, whose ti
 * IslamiCity - Hijri Gregorian Converter: http://www.islamicity.org/hijri-gregorian-converter/
 * TimeAndDate.com - The Islamic Calendar: https://www.timeanddate.com/calendar/islamic-calendar.html
 
-Month in Islamic Calendar | Spelling Variants | Arabic
+Month in Islamic Calendar | Variant Spellings | Arabic
 --- | --- | ---
 Muḥarram | Muharram | مُحَرَّم
 Ṣafar | Safar, Sefer | صفر
-Rabī‘ al-awwal | Rabi' al-awwal | ربيع الأوّل
-Rabī‘ ath-thānī | Rabī‘ al-Thānī, Rabī‘ al-Tānī, Rabī’ al-Ākhir, Rebbi-ul-Akbir  | بيع الثاني , ربيع الآخر
-Jumādá al-ūlá | Jumada al-awwal, Jumada al-ula, Jumada al-Ula, Jumadil Awwal, Jumada, Jumada I, Ǧumādā al-ʾAwwal | جمادى الأولى‎
-Jumādá al-ākhirah | ... | ...
+Rabī‘ al-awwal | Rabi' al-awwal, Rebbi-al-ewel | ربيع الأوّل
+Rabī‘ ath-thānī | Rabī‘ al-Thānī, Rabī‘ al-Tānī, Rabī’ al-Ākhir, Rebbi-ul-Akbir, Rabi el tami  | بيع الثاني , ربيع الآخر
+Jumādá al-ūlá | Jumada al-awwal, Jumada al-ula, Jumada al-Ula, Jumadil Awwal, Jumada, Jumada I, Ǧumādā al-ʾAwwal, Djémazi-ul-ewel | جمادى الأولى‎
+Jumādá al-ākhirah | Iamadi... | ...
 Rajab | Rajah | ...
-Sha‘bān | ... | ...
-Ramaḍān | ... | ...
+Sha‘bān | Chaban | ...
+Ramaḍān | Ramazam | ...
 Shawwāl | ... | ...
 Dhū al-Qa‘dah | ... | ...
-Dhū al-Ḥijjah | ... | ...
+Dhū al-Ḥijjah | Zi El-Hidjah | ...
+
+Rebbi-ul-Akbir?
+Zee Radah?
+
 
 ### calendar="iranian-persian" (also known as "Solar Hijri")
 
@@ -148,6 +152,9 @@ The Solar Hijri calendar, or Persian or Iranian calendar, is a solar calendar, w
   <hi rend="italic">Khordad 29, 1306/June 20, 1927</hi>
 </date>
 ```
+
+Resources:
+[Persian Phrasebook: Seasons and Months](https://en.wikibooks.org/wiki/Persian/Phrasebook/Seasons_and_Months)
 
 * Persian Calendar Converter: https://calendar.zoznam.sk/persian_calendar-en.php
 * TimeAndDate.com Persian Calendar: https://www.timeanddate.com/calendar/persian-calendar.html
