@@ -166,18 +166,18 @@ The Solar Hijri calendar, or Persian or Iranian calendar, is a solar calendar, w
 ```
 Month in Iranian/Persian/Solar Hijri Calendar | Variant Spellings | Persian
 --- | --- | ---
-farvardin | Farvardin | فروردین
-ordibehešt | Ordibehesht | اردیبهشت
-xordâd | Khordad | خرداد
+farvardin | Farvardin, Farvardīn | فروردین
+ordibehešt | Ordibehesht, Ordībehešt | اردیبهشت
+xordâd | Khordad, Khordād | خرداد
 tir | Tir | تیر
-mordâd | Mordad | مرداد 
-šahrivar | Shahrivar | شهریور 
-mehr | Mehr | مهر
-âbân | Aban | آبان 
-âzar | Azar | آذر 
+mordâd | Mordad, A-Mordād | مرداد 
+šahrivar | Shahrivar, Shahrīvar | شهریور 
+mehr | Mehr, Mehrmah | مهر
+âbân | Aban, Ābān | آبان 
+âzar | Azar, Āzar | آذر 
 dey | Dey | دی
 bahman | Bahman | بهمن 
-esfand | Esfand | اسفند
+esfand | Esfand, Espand | اسفند
 
 * Persian Calendar Converter: https://calendar.zoznam.sk/persian_calendar-en.php
 * TimeAndDate.com Persian Calendar: https://www.timeanddate.com/calendar/persian-calendar.html
