@@ -165,6 +165,7 @@ The Solar Hijri calendar, or Persian or Iranian calendar, is a solar calendar, w
 </date>
 ```
 Month in Iranian/Persian/Solar Hijri Calendar | Variant Spellings | Persian
+--- | --- | ---
 farvardin | Farvardin | فروردین
 ordibehešt | Ordibehesht | اردیبهشت
 xordâd | Khordad | خرداد
