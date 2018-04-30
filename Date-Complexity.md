@@ -44,7 +44,7 @@ Yugoslavia | 1919
 </date>
 ```
 ```xml
-<date when="1901-01-14" calendar="chinese-era Gregorian">
+<date when="1901-01-14" calendar="chinese-era gregorian">
   <hi rend="smallcaps">Kuang Hsü</hi>, <hi rend="italic">26th year, 
   11th month, 24th day</hi> (<hi rend="italic">January 14, 1901</hi>)
 </date>
@@ -120,6 +120,44 @@ Nähase | Nahase | ነሐሴ
 * Ethiopian calendar converter: https://calendar.zoznam.sk/ethiopian_calendar-en.php
 * TimeAndDate.com - The Ethiopian Calendar: https://www.timeanddate.com/calendar/ethiopia-calendar.html
 * Wikipedia - The Ethiopian Calendar: https://en.wikipedia.org/wiki/Ethiopian_calendar
+
+### calendar="gregorian"
+
+The Gregorian calendar is widely used internationally and is the calendar system used in the international standard for dates and times ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).  The solar-based Gregorian calendar is also known as the Western calendar or Christian calendar.
+
+Because the U.S. Department of State is headquartered in the United States, the majority of the dates refer to the Gregorian calendar or have parallel date statements.
+
+```xml
+<date when="1904-04-27" calendar="gregorian">
+  the 27th of April, 1904
+</date>
+```
+
+```xml
+<date when="1982-09-21T13:45:00" calendar="gregorian">
+  September 21, 1982, 1345Z
+</date>
+```
+
+```xml
+<date when="1917-03-18" calendar="julian gregorian">
+  <hi rend="italic">March 5/18, 1917</hi>
+</date>
+```
+
+```xml
+<date when="1918-03-01" calendar="gregorian julian">
+  March 1/February 16, 1918
+</date>
+```
+
+```xml
+<date when="1927-04-30" calendar="ethiopian-ge&#8217;ez gregorian">
+  <hi rend="italic">22nd of Mazia, 1919</hi> 
+  (<hi rend="italic">April 30, 1927</hi>)</date>
+```
+
+* TimeAndDate.com - The Gregorian Calendar: https://www.timeanddate.com/calendar/gregorian-calendar.html
 
 ### calendar="hijri"
 
