@@ -44,7 +44,7 @@ Yugoslavia | 1919
 </date>
 ```
 ```xml
-<date when="1901-01-14" calendar="chinese-era">
+<date when="1901-01-14" calendar="chinese-era Gregorian">
   <hi rend="smallcaps">Kuang Hsü</hi>, <hi rend="italic">26th year, 
   11th month, 24th day</hi> (<hi rend="italic">January 14, 1901</hi>)
 </date>
@@ -74,13 +74,13 @@ Sources:
 ### calendar="chinese-lunar"
 
 ```xml
-<date when="1901-10-10" calendar="chinese-lunar">
+<date when="1901-10-10" calendar="chinese-lunar gregorian">
   Eighth moon, 28th day (October 10, 1901)
 </date>
 ```
 
 ```xml
-<date when="1904-03-09" calendar="chinese-era chinese-lunar">
+<date when="1904-03-09" calendar="chinese-era chinese-lunar Gregorian">
   Kuanghsü XXX year, first moon, 23d day. (March 9, 1904.)
 </date>
 ```
@@ -91,13 +91,13 @@ Sources:
 ### calendar="ethiopian-ge'ez"
 
 ```xml
-<date when="1914-12-24" calendar="ethiopian-ge&#8217;ez">Written
+<date when="1914-12-24" calendar="ethiopian-ge&#8217;ez gregorian">Written
   15th Tehsass 1907 (Abyssinian date) Year of Grace Adis Ababa.<lb/> 
   24th of December 1914 (European date)</date>
 ```
 
 ```xml
-<date when="1927-04-30" calendar="ethiopian-ge&#8217;ez">
+<date when="1927-04-30" calendar="ethiopian-ge&#8217;ez gregorian">
   <hi rend="italic">22nd of Mazia, 1919</hi> 
   (<hi rend="italic">April 30, 1927</hi>)</date>
 ```
@@ -132,7 +132,7 @@ The Islamic calendar, or Hijri or Muslim calendar, is a lunar calendar, whose ti
 ```
 
 ```xml
-<date when="1942-05-13" calendar="hijri">
+<date when="1942-05-13" calendar="hijri gregorian">
   27 Babee El Thani 1361 (13 May 1942)
 </date>
 ```
@@ -160,7 +160,7 @@ Dhū al-Ḥijjah | Dhu al-Hijjah, Dhu'l-Hijjah, Zulhijja, Zi El-Hidjah, Zil-Hajj
 The Solar Hijri calendar, or Persian or Iranian calendar, is a solar calendar, whose time reckoning is tied to the Earth's movements around its sun. The Persian calendar is officially used in Iran and Afghanistan.
 
 ```xml
-<date when="1927-06-20" calendar="iranian-persian">
+<date when="1927-06-20" calendar="iranian-persian gregorian">
   <hi rend="italic">Khordad 29, 1306/June 20, 1927</hi>
 </date>
 ```
@@ -187,13 +187,13 @@ esfand | Esfand, Espand | اسفند
 ### calendar="japanese-nengō"
 
 ```xml
-<date when="1904-10-02" calendar="japanese-nengō">
+<date when="1904-10-02" calendar="japanese-nengō gregorian">
   the 10th day of the 2nd month of the 37th year of Meiji (1904)
 </date>
 ```
 
 ```xml
-<date when="1905-12-22" calendar="japanese-nengō">
+<date when="1905-12-22" calendar="japanese-nengō chinese-era chinese-lunar gregorian">
   this 22d  day of the 12th month of the 38th year of Meiji, corresponding 
   to the 26th day of the 11th moon of the 31st year of Kuang Hsu 
   (December 22, 1905)
@@ -233,13 +233,13 @@ Source:
 ```
 
 ```xml
-<date when="1904-10-30" calendar="julian">
+<date when="1904-10-30" calendar="julian gregorian">
   October 30/17, 1904
 </date>
 ```
 
 ```xml
-<date when="1913-06-11" calendar="julian">
+<date when="1913-06-11" calendar="julian gregorian">
   <hi rend="italic">May 29, 1911.</hi>
   <note n="2" xml:id="d1749fn2">June 11, 1913, new style.</note>
 </date>
@@ -282,7 +282,7 @@ Source:
 ### calendar="rumi"
 
 ```xml
-<date when="1909-05-05" calendar="rumi">
+<date when="1909-05-05" calendar="rumi gregorian">
   <hi rend="smallcaps">Nissan</hi>, 21, 1325.<lb/>
   (May 5, 1909.)
 </date>
@@ -299,13 +299,13 @@ Source:
 ### calendar="tibetan-phugpa"
 
 ```xml
-<date when="1943-02-17" calendar="tibetan-phugpa">
+<date when="1943-02-17" calendar="tibetan-phugpa gregorian">
   13th Day of 1st month, Water Sheep Year. (Corresponding to February 1943.)
 </date>
 ```
 
 ```xml
-<date when="1947-10-09" calendar="tibetan-phugpa">
+<date when="1947-10-09" calendar="tibetan-phugpa gregorian">
   25th of 8th month Fire-Pig Tibetan Year [1947]
 </date>
 ```
