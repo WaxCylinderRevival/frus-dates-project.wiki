@@ -276,13 +276,6 @@ Source:
 </date>
 ```
 
-```xml
-<date when="1913-06-11" calendar="julian gregorian">
-  <hi rend="italic">May 29, 1911.</hi>
-  <note n="2" xml:id="d1749fn2">June 11, 1913, new style.</note>
-</date>
-```
-
 * Julian-Gregorian Calendar Converter: https://stevemorse.org/jcal/julian.html
 * Julian-Gregorian Conversion Table: https://en.wikipedia.org/wiki/Conversion_between_Julian_and_Gregorian_calendars#Conversion_table
 
@@ -300,8 +293,18 @@ Source:
 </date>
 ```
 
-### calendar="korean-lunar"
+Reign | Personal Name (Westernized) | Personal Name (Hangul/Hanja) | Courtesy Name, Temple Name, and Other Variants
+--- | --- | --- | ---
+1724–1776 | Yi Geum | 이금 (李昑) | Gunjin, Songheon, Taejo, Emperor Go
+1776–1800 | Yi San | 이산 (李祘) | Hyeongun, Hongjae, Jeongjo
+1800–1834 | Yi Gong | 이공 (李玜) | Gongbo, Sunjae, Sunjo
+1834–1849 | Yi Hwan | 이환 (李烉) | Muneung, Wonheon, Heonjong
+1849–1863 | Yi Byeon | 이변 (李昪) | Doseung, Daeyongjae, Cheoljong
+1863–1907 | Yi Myeong-bok, Yi Hui | 이명복 (李命福), 이희 (李㷩) | Seongrim, Juyeon, Gojong, Kojong , Emperor Tae, Gaeguk, Geonyang, Gwangmu, Kwangmu, Kwang Mu, Gwangmuje, Kwangmuje
+1907-1910 | Yi Cheok | 이척 (李坧) | Gundang, Jeongheon, Sunjong, Emperor Hyo, Emperor Yunghui, Yunghui, Yunghuije, Yunghŭije, Lyung Heni
 
+Source:
+* Wikipedia - List of monarchs of Korean: https://en.wikipedia.org/wiki/List_of_monarchs_of_Korea
 
 
 ### calendar="masonic-anno-lucis"
