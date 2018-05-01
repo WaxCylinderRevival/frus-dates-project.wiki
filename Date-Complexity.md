@@ -194,6 +194,21 @@ Because the U.S. Department of State is headquartered in the United States, the 
 
 * TimeAndDate.com - The Gregorian Calendar: https://www.timeanddate.com/calendar/gregorian-calendar.html
 
+
+### calendar="haitian-republic"
+
+
+```xml
+
+```
+
+```xml
+<date when="1890-05-28" calendar="gregorian haitian-republic">
+  the 28th of May, 1890, the eighty-seventh year of independence
+</date>
+```
+
+
 ### calendar="hijri"
 
 The Islamic calendar, or Hijri or Muslim calendar, is a lunar calendar, whose time reckoning is tied to the phases of the Earth's moon.  The Hijri calendar is used by many Muslim-majority countries and by Muslims around the world to determine the dates of religious events and observances.
