@@ -203,6 +203,7 @@ Because the U.S. Department of State is headquartered in the United States, the 
 ```
 
 * TimeAndDate.com - The Gregorian Calendar: https://www.timeanddate.com/calendar/gregorian-calendar.html
+* TimeAndDate.com - From Julian to Gregorian Calendar: https://www.timeanddate.com/calendar/julian-gregorian-switch.html
 
 
 ### calendar="haitian-republic"
@@ -362,6 +363,7 @@ Reforming the lunar-based Roman calendar, the Julian calendar was solar-based an
 * Julian-Gregorian Calendar Converter: https://stevemorse.org/jcal/julian.html
 * Julian-Gregorian Conversion Table: https://en.wikipedia.org/wiki/Conversion_between_Julian_and_Gregorian_calendars#Conversion_table
 * TimeAndDate.com - The Julian Calendar: https://www.timeanddate.com/calendar/julian-calendar.html
+* TimeAndDate.com - From Julian to Gregorian Calendar: https://www.timeanddate.com/calendar/julian-gregorian-switch.html
 
 
 ### calendar="korean-era"
@@ -412,6 +414,7 @@ Derived from the Chinese calendar, the traditional Korean calendar is a lunisola
 </date>
 ```
 
+* Wikipedia: https://en.wikipedia.org/wiki/Korean_calendar
 
 ### calendar="liberian-republic"
 
