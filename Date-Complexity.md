@@ -38,7 +38,7 @@ Yugoslavia | 1919
 
 ### calendar="brazil-republic"
 
-Official documents such as treaties may include a parallel date phrase referencing the year of the republic of Brazil.
+Official documents such as treaties may include a parallel date phrase referring to the year in relation to the establishment of the republic of Brazil.
 
 ```xml
 <date when="1889-12-23" calendar="gregorian brazil-republic">
@@ -54,8 +54,10 @@ Official documents such as treaties may include a parallel date phrase referenci
 
 ### calendar="chinese-era"
 
+Prior to 1912, Chinese dating system often referring to the reign or era of particular rulers of China.
+
 ```xml
-<date when="1904-03-09" calendar="chinese-era chinese-lunar">
+<date when="1904-03-09" calendar="chinese-era chinese-lunar gregorian">
   Kuanghsü XXX year, first moon, 23d day. (March 9, 1904.)
 </date>
 ```
@@ -87,23 +89,9 @@ Sources:
 * The Metropolitan Museum of Art: https://www.metmuseum.org/toah/hd/chem/hd_chem.htm]
 * Wikipedia: https://en.wikipedia.org/wiki/List_of_rulers_of_China#Qing_dynasty_(清朝)_(1644–1912)
 
-### calendar="chinese-republic"
-
-Official documents such as treaties may include a parallel date phrase referencing the year of the republic of Brazil.
-
-```xml
-<date when="1912-03-10" calendar="gregorian chinese-republic">
-  March 10, 1st year of the Republic of China [1912]
-</date>
-```
-
-```xml
-<date when="1916-03-27" calendar="gregorian chinese-republic">
-  March 27, 1916 (27th day of the third month of the fifth year of the Chinese Republic)
-</date>
-```
-
 ### calendar="chinese-lunar"
+
+The Chinese calendar is a lunisolar calendar. While it has been supplanted by the Gregorian calendar for civil purposes, the Chinese calendar is still used in the determination of community events such as festivals.
 
 ```xml
 <date when="1901-10-10" calendar="chinese-lunar gregorian">
@@ -119,6 +107,23 @@ Official documents such as treaties may include a parallel date phrase referenci
 
 * Hong Kong Observatory - Gregorian-Lunar Calendar Conversion Table: http://www.hko.gov.hk/gts/time/conversion.htm
 * TimeAndDate.com - The Chinese Calendar: https://www.timeanddate.com/calendar/about-chinese.html
+
+### calendar="chinese-republic"
+
+Official documents such as treaties may include a parallel date phrase referring to the year in relation to the establishment of the republic of China.
+
+```xml
+<date when="1912-03-10" calendar="gregorian chinese-republic">
+  March 10, 1st year of the Republic of China [1912]
+</date>
+```
+
+```xml
+<date when="1916-03-27" calendar="gregorian chinese-republic">
+  March 27, 1916 (27th day of the third month of the fifth year of the Chinese Republic)
+</date>
+```
+
 
 ### calendar="ethiopian-geez"
 
@@ -159,7 +164,7 @@ Nähase | Nahase | ነሐሴ
 
 The Gregorian calendar is widely used internationally and is the calendar system used in the international standard for dates and times ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).  The solar-based Gregorian calendar is also known as the Western calendar or Christian calendar.
 
-Because the U.S. Department of State is headquartered in the United States, the majority of the dates refer to the Gregorian calendar or have parallel date statements.
+Because the U.S. Department of State is headquartered in the United States, the majority of datelines in FRUS refer to the Gregorian calendar or have parallel date statements.
 
 ```xml
 <date when="1904-04-27" calendar="gregorian">
@@ -196,6 +201,7 @@ Because the U.S. Department of State is headquartered in the United States, the 
 
 ### calendar="haitian-republic"
 
+Official documents such as treaties may include a parallel date phrase referencing the year of the republic of Haiti (originally Hayti).
 
 ```xml
 
@@ -414,7 +420,7 @@ Official documents such as treaties may include a parallel date phrase referenci
 
 ### calendar="us-republic"
 
-Official documents such as treaties may include a parallel date phrase referencing the year of the independence of the United States.
+Official documents such as treaties may include a parallel date phrase referring to the year in relation to the independence of the United States.
 
 ```xml
 
