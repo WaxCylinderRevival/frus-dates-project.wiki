@@ -345,6 +345,8 @@ Source:
 
 ### calendar="julian"
 
+Reforming the lunar-based Roman calendar, the Julian calendar was solar-based and tied to the Earth's rotation around the sun. Proposed by Julius Ceasar, the Julian calendar was widely used throughout the Roman Empire and in Christian churches and gained dominance in Europe and European-sponsored settlements. While the Gregorian calendar was first introduced in 1582, the Julian calendar was maintained in some countries even through the 1930s. The Julian calendar is still used by the Russian Orthodox Church, the Berber people of North Africa, and on Mount Athos.
+
 ```xml
 <date when="1904-02-16" calendar="julian">
   Russian calendar, February 3, 1904
@@ -359,9 +361,12 @@ Source:
 
 * Julian-Gregorian Calendar Converter: https://stevemorse.org/jcal/julian.html
 * Julian-Gregorian Conversion Table: https://en.wikipedia.org/wiki/Conversion_between_Julian_and_Gregorian_calendars#Conversion_table
+* TimeAndDate.com - The Julian Calendar: https://www.timeanddate.com/calendar/julian-calendar.html
 
 
 ### calendar="korean-era"
+
+Korean dating systems often referred to the reign or era of particular rulers of Korea.
 
 ```xml
 <date when="1901-02-26" calendar="korean-era">
