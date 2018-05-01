@@ -41,8 +41,14 @@ Yugoslavia | 1919
 Official documents such as treaties may include a parallel date phrase referencing the year of the republic of Brazil.
 
 ```xml
-<date when="1889-12-23" calendar="gregorian brazil-era">
+<date when="1889-12-23" calendar="gregorian brazil-republic">
   the 23d of December, 1889, first year of the Republic
+</date>
+```
+
+```xml
+<date when="1906-06-30" calendar="gregorian brazil-republic">
+   June 30, 1906, 18th of the Republic
 </date>
 ```
 
@@ -80,6 +86,16 @@ Reign Years | Reign Title | Other Names and Variant Spellings
 Sources:
 * The Metropolitan Museum of Art: https://www.metmuseum.org/toah/hd/chem/hd_chem.htm]
 * Wikipedia: https://en.wikipedia.org/wiki/List_of_rulers_of_China#Qing_dynasty_(清朝)_(1644–1912)
+
+### calendar="chinese-republic"
+
+Official documents such as treaties may include a parallel date phrase referencing the year of the republic of Brazil.
+
+```xml
+<date when="1912-03-10" calendar="gregorian chinese-republic">
+  March 10, 1st year of the Republic of China [1912]
+</date>
+```
 
 ### calendar="chinese-lunar"
 
