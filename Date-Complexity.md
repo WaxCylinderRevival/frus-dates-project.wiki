@@ -34,7 +34,9 @@ United States | Pre-_FRUS_
 USSR | 1918
 Yugoslavia | 1919
 
+
 ## Calendar Examples and Conversion Resources
+
 
 ### calendar="brazil-republic"
 
@@ -51,6 +53,7 @@ Official documents such as treaties may include a parallel date phrase referring
    June 30, 1906, 18th of the Republic
 </date>
 ```
+
 
 ### calendar="chinese-era"
 
@@ -89,6 +92,7 @@ Sources:
 * The Metropolitan Museum of Art: https://www.metmuseum.org/toah/hd/chem/hd_chem.htm]
 * Wikipedia: https://en.wikipedia.org/wiki/List_of_rulers_of_China#Qing_dynasty_(清朝)_(1644–1912)
 
+
 ### calendar="chinese-lunar"
 
 The Chinese calendar is a lunisolar calendar. While it has been supplanted by the Gregorian calendar for civil purposes, the Chinese calendar is still used in the determination of community events such as festivals.
@@ -107,6 +111,7 @@ The Chinese calendar is a lunisolar calendar. While it has been supplanted by th
 
 * Hong Kong Observatory - Gregorian-Lunar Calendar Conversion Table: http://www.hko.gov.hk/gts/time/conversion.htm
 * TimeAndDate.com - The Chinese Calendar: https://www.timeanddate.com/calendar/about-chinese.html
+
 
 ### calendar="chinese-republic"
 
@@ -159,6 +164,7 @@ Nähase | Nahase | ነሐሴ
 * Ethiopian calendar converter: https://calendar.zoznam.sk/ethiopian_calendar-en.php
 * TimeAndDate.com - The Ethiopian Calendar: https://www.timeanddate.com/calendar/ethiopia-calendar.html
 * Wikipedia - The Ethiopian Calendar: https://en.wikipedia.org/wiki/Ethiopian_calendar
+
 
 ### calendar="gregorian"
 
@@ -250,6 +256,7 @@ Shawwāl | Shawwal, Shawal | شوّال‎
 Dhū al-Qa‘dah | Dhu'l-Qi'dah, Dhu'l-Qa'dah, Ḏū l-Qaʿdah, Zulqida, Zeekadeh, Zee Radah (typo for Zee Kadah?) | ذو القعدة
 Dhū al-Ḥijjah | Dhu al-Hijjah, Dhu'l-Hijjah, Zulhijja, Zi El-Hidjah, Zil-Hajj | ذو الحجة‎
 
+
 ### calendar="iranian-persian" (also known as "Solar Hijri")
 
 The Solar Hijri calendar, or Persian or Iranian calendar, is a solar calendar, whose time reckoning is tied to the Earth's movements around its sun. The Persian calendar is officially used in Iran and Afghanistan.
@@ -286,9 +293,10 @@ esfand | Esfand, Espand | اسفند
 * Wikipedia - Iranian Calendars: https://en.wikipedia.org/wiki/Iranian_calendars
 * Persian Phrasebook: Seasons and Months: https://en.wikibooks.org/wiki/Persian/Phrasebook/Seasons_and_Months
 
+
 ### calendar="japanese-nengō"
 
-The Japanese nengō is a periodization system that, during the FRUS timeframe, is based on the reign of Japanese emperors.
+The Japanese nengō is a periodization system that, during the _FRUS_ timeframe, is based on the reign of Japanese emperors.
 
 ```xml
 <date when="1904-10-02" calendar="japanese-nengō gregorian">
@@ -301,6 +309,12 @@ The Japanese nengō is a periodization system that, during the FRUS timeframe, i
   this 22d day of the 12th month of the 38th year of Meiji, corresponding 
   to the 26th day of the 11th moon of the 31st year of Kuang Hsu 
   (December 22, 1905)
+</date>
+```
+
+```xml
+<date when="1940-10-15" calendar="japanese-nengō gregorian">
+  <hi rend="smallcaps">October</hi> 15, 15th Year of Showa (1940)
 </date>
 ```
 
@@ -328,6 +342,7 @@ Gregorian Year | Nengō | Emperor
 Source: 
 * Wikipedia - List of Japanese Era Names: https://en.wikipedia.org/wiki/List_of_Japanese_era_names
 
+
 ### calendar="julian"
 
 ```xml
@@ -344,6 +359,7 @@ Source:
 
 * Julian-Gregorian Calendar Converter: https://stevemorse.org/jcal/julian.html
 * Julian-Gregorian Conversion Table: https://en.wikipedia.org/wiki/Conversion_between_Julian_and_Gregorian_calendars#Conversion_table
+
 
 ### calendar="korean-era"
 
@@ -385,6 +401,7 @@ Official documents such as treaties may include a parallel date phrase referenci
 
 ```
 
+
 ### calendar="masonic-anno-lucis"
 
 ```xml
@@ -398,6 +415,7 @@ Official documents such as treaties may include a parallel date phrase referenci
   <hi rend="italic">16th day of the 3d month, in the year of light</hi> 5865</date>
 ```
 
+
 ### calendar="rumi"
 
 ```xml
@@ -407,6 +425,7 @@ Official documents such as treaties may include a parallel date phrase referenci
 </date>
 ```
 
+
 ### calendar="thai-era"
 
 ```xml
@@ -414,6 +433,7 @@ Official documents such as treaties may include a parallel date phrase referenci
   the 31st day of March, Ratanakosindr Sok, 123
 </date>
 ```
+
 
 ### calendar="tibetan-phugpa"
 
@@ -428,6 +448,7 @@ Official documents such as treaties may include a parallel date phrase referenci
   25th of 8th month Fire-Pig Tibetan Year [1947]
 </date>
 ```
+
 
 ### calendar="us-republic"
 
