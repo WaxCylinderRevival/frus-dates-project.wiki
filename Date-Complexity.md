@@ -97,6 +97,13 @@ Official documents such as treaties may include a parallel date phrase referenci
 </date>
 ```
 
+```xml
+<date
+                                        when="1916-03-27" calendar="gregorian chinese-republic">March 27, 1916 (27th
+                                        day of the third month of the fifth year of the Chinese
+                                        Republic)</date>
+```
+
 ### calendar="chinese-lunar"
 
 ```xml
@@ -335,6 +342,18 @@ Source:
 * Wikipedia - List of monarchs of Korean: https://en.wikipedia.org/wiki/List_of_monarchs_of_Korea
 
 
+### calendar="liberian-republic"
+
+Official documents such as treaties may include a parallel date phrase referencing the year of the republic of Liberia.
+
+```xml
+
+```
+
+```xml
+
+```
+
 ### calendar="masonic-anno-lucis"
 
 ```xml
@@ -381,7 +400,7 @@ Source:
 
 ### calendar="us-republic"
 
-Official documents such as treaties may include a parallel date phrase referencing the year of the republic of the United States.
+Official documents such as treaties may include a parallel date phrase referencing the year of the independence of the United States.
 
 ```xml
 
