@@ -98,10 +98,9 @@ Official documents such as treaties may include a parallel date phrase referenci
 ```
 
 ```xml
-<date
-                                        when="1916-03-27" calendar="gregorian chinese-republic">March 27, 1916 (27th
-                                        day of the third month of the fifth year of the Chinese
-                                        Republic)</date>
+<date when="1916-03-27" calendar="gregorian chinese-republic">
+  March 27, 1916 (27th day of the third month of the fifth year of the Chinese Republic)
+</date>
 ```
 
 ### calendar="chinese-lunar"
