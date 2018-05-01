@@ -36,6 +36,16 @@ Yugoslavia | 1919
 
 ## Calendar Examples and Conversion Resources
 
+### calendar="brazil-era"
+
+Official documents such as treaties may include a parallel date phrase referencing the year of the republic of Brazil.
+
+```xml
+<date when="1889-12-23" calendar="gregorian brazil-era">
+  the 23d of December, 1889, first year of the Republic
+</date>
+```
+
 ### calendar="chinese-era"
 
 ```xml
@@ -355,7 +365,7 @@ Source:
 
 ### calendar="us-era"
 
-Official documents such as treaties often include a parallel date phrase referencing the year of the United States republic.
+Official documents such as treaties may include a parallel date phrase referencing the year of the republic of the United States.
 
 ```xml
 
