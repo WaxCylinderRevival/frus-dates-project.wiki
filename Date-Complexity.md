@@ -95,7 +95,7 @@ Sources:
 
 ### calendar="chinese-lunar"
 
-The Chinese calendar is a lunisolar calendar. While it has been supplanted by the Gregorian calendar for civil purposes, the Chinese calendar is still used in the determination of community events such as festivals.
+The traditional Chinese calendar is a lunisolar calendar. While it has been supplanted by the Gregorian calendar for civil purposes, the Chinese calendar is still used in the determination of community events such as festivals.
 
 ```xml
 <date when="1901-10-10" calendar="chinese-lunar gregorian">
@@ -380,6 +380,13 @@ Korean dating systems often referred to the reign or era of particular rulers of
 </date>
 ```
 
+```xml
+<date when="1894-08-25" calendar="japanese-nengō korean-era korean-lunar gregorian">
+  this 26th day of the seventh moon of the five hundred and third year of Ta Chosen 
+  [Korea] and the 26th of August of the twenty-seventh year of Meiji [August 25, 1894]
+</date>
+```
+
 Reign | Personal Name (Westernized) | Personal Name (Hangul/Hanja) | Courtesy Name, Temple Name, and Other Variants
 --- | --- | --- | ---
 1724–1776 | Yi Geum | 이금 (李昑) | Gunjin, Songheon, Taejo, Emperor Go
@@ -392,6 +399,18 @@ Reign | Personal Name (Westernized) | Personal Name (Hangul/Hanja) | Courtesy Na
 
 Source:
 * Wikipedia - List of monarchs of Korean: https://en.wikipedia.org/wiki/List_of_monarchs_of_Korea
+
+
+### calendar="korean-lunar"
+
+Derived from the Chinese calendar, the traditional Korean calendar is a lunisolar calendar.
+
+```xml
+<date when="1894-08-25" calendar="japanese-nengō korean-era korean-lunar gregorian">
+  this 26th day of the seventh moon of the five hundred and third year of Ta Chosen 
+  [Korea] and the 26th of August of the twenty-seventh year of Meiji [August 25, 1894]
+</date>
+```
 
 
 ### calendar="liberian-republic"
