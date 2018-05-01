@@ -36,7 +36,7 @@ Yugoslavia | 1919
 
 ## Calendar Examples and Conversion Resources
 
-### calendar="brazil-era"
+### calendar="brazil-republic"
 
 Official documents such as treaties may include a parallel date phrase referencing the year of the republic of Brazil.
 
@@ -363,7 +363,7 @@ Source:
 </date>
 ```
 
-### calendar="us-era"
+### calendar="us-republic"
 
 Official documents such as treaties may include a parallel date phrase referencing the year of the republic of the United States.
 
