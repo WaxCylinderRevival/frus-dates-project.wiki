@@ -88,9 +88,9 @@ Sources:
 * Hong Kong Observatory - Gregorian-Lunar Calendar Conversion Table: http://www.hko.gov.hk/gts/time/conversion.htm
 * TimeAndDate.com - The Chinese Calendar: https://www.timeanddate.com/calendar/about-chinese.html
 
-### calendar="ethiopian-ge'ez"
+### calendar="ethiopian-geez"
 
-The Ethiopian Ge’ez calendar is used in Ethiopia's civil society as well as the Orthodox Church in Ethiopia and Eritrea. The Ethiopian calendar is related to the Coptic and Julian calendars.  According to TimeAndDate.com, "The main point of difference lies in the calculation of the date of the birth of Jesus, which means that the Ethiopian calendar is 7 to 8 years behind the Gregorian calendar."
+The Ethiopian Ge’ez calendar is used in Ethiopia's civil society as well as the Orthodox Church in Ethiopia and Eritrea. The solar-based Ethiopian calendar is related to the Coptic and Julian calendars.  According to TimeAndDate.com, "The main point of difference lies in the calculation of the date of the birth of Jesus, which means that the Ethiopian calendar is 7 to 8 years behind the Gregorian calendar."
 
 ```xml
 <date when="1914-12-24" calendar="ethiopian-geez gregorian">Written
