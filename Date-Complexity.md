@@ -57,15 +57,15 @@ Yugoslavia | 1919
 </date>
 ```
 
-Reign Title | Other Names and Variant Spellings | Reign Years
+Reign Years | Reign Title | Other Names and Variant Spellings
 --- | --- | ---
-Emperor Qianlong | Qiánlóng, Gāozōng, Hónglì | r. 1736–1795
-Emperor Jiaqing | Rénzōng, Jiāqìng, Yóngyǎn | r. 1796–1820
-Emperor Daoguang | Dàoguāng, Xuānzōng, Mínníng | r. 1821–1850
-Emperor Xianfeng | Wénzōng, Wenzong, Yìzhǔ | r. 1851–1861
-Emperor Dongzhi | Mùzōng, Muzong, Zǎichún, Tongzhi, Tungchi, T’ung Chi | r. 1862–1874
-Emperor Guangxu | Kuanghsü, Kuang Hsü, Kuang Sü, Dézōng, Tezong, Zǎitián | r. 1875–1908
-Emperor Xuantong  | Gongzōng, Pui | r. 1909–1911
+1736–1795 | Emperor Qianlong | Qiánlóng, Gāozōng, Hónglì
+1796–1820 | Emperor Jiaqing | Rénzōng, Jiāqìng, Yóngyǎn
+1821–1850 | Emperor Daoguang | Dàoguāng, Xuānzōng, Mínníng
+1851–1861 | Emperor Xianfeng | Wénzōng, Wenzong, Yìzhǔ
+1862–1874 | Emperor Dongzhi | Mùzōng, Muzong, Zǎichún, Tongzhi, Tungchi, T’ung Chi
+1875–1908 | Emperor Guangxu | Kuanghsü, Kuang Hsü, Kuang Sü, Dézōng, Tezong, Zǎitián
+1909–1911 | Emperor Xuantong  | Gongzōng, Pui
 
 Sources:
 * The Metropolitan Museum of Art: https://www.metmuseum.org/toah/hd/chem/hd_chem.htm]
@@ -90,19 +90,21 @@ Sources:
 
 ### calendar="ethiopian-ge'ez"
 
+The Ethiopian Ge’ez calendar is used in Ethiopia's civil society as well as the Orthodox Church in Ethiopia and Eritrea. The Ethiopian calendar is related to the Coptic and Julian calendars.  According to TimeAndDate.com, "The main point of difference lies in the calculation of the date of the birth of Jesus, which means that the Ethiopian calendar is 7 to 8 years behind the Gregorian calendar."
+
 ```xml
-<date when="1914-12-24" calendar="ethiopian-ge&#8217;ez gregorian">Written
+<date when="1914-12-24" calendar="ethiopian-geez gregorian">Written
   15th Tehsass 1907 (Abyssinian date) Year of Grace Adis Ababa.<lb/> 
   24th of December 1914 (European date)</date>
 ```
 
 ```xml
-<date when="1927-04-30" calendar="ethiopian-ge&#8217;ez gregorian">
+<date when="1927-04-30" calendar="ethiopian-geez gregorian">
   <hi rend="italic">22nd of Mazia, 1919</hi> 
   (<hi rend="italic">April 30, 1927</hi>)</date>
 ```
 
-Month in Ethopian ge’ez Calendar | Variant Spellings | Amharic
+Month in Ethopian Ge’ez Calendar | Other Names and Variant Spellings | Amharic
 --- | --- | ---
 Mäskäräm | Maskaram | መስከረም
 Ṭəqəmt | Ṭəqəmti, Teqemt, Teqemti | ጥቅምት
@@ -152,7 +154,7 @@ Because the U.S. Department of State is headquartered in the United States, the 
 ```
 
 ```xml
-<date when="1927-04-30" calendar="ethiopian-ge&#8217;ez gregorian">
+<date when="1927-04-30" calendar="ethiopian-geez gregorian">
   <hi rend="italic">22nd of Mazia, 1919</hi> 
   (<hi rend="italic">April 30, 1927</hi>)</date>
 ```
@@ -349,4 +351,16 @@ Source:
 <date when="1947-10-09" calendar="tibetan-phugpa gregorian">
   25th of 8th month Fire-Pig Tibetan Year [1947]
 </date>
+```
+
+### calendar="us-era"
+
+Official documents such as treaties often include a parallel date phrase referencing the year of the United States republic.
+
+```xml
+
+```
+
+```xml
+
 ```
