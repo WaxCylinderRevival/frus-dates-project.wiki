@@ -54,7 +54,7 @@ Official documents such as treaties may include a parallel date phrase referring
 
 ### calendar="chinese-era"
 
-Prior to 1912, Chinese dating system often referring to the reign or era of particular rulers of China.
+Prior to 1912, Chinese dating systems often referred to the reign or era of particular rulers of China.
 
 ```xml
 <date when="1904-03-09" calendar="chinese-era chinese-lunar gregorian">
@@ -162,7 +162,7 @@ Nähase | Nahase | ነሐሴ
 
 ### calendar="gregorian"
 
-The Gregorian calendar is widely used internationally and is the calendar system used in the international standard for dates and times ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).  The solar-based Gregorian calendar is also known as the Western calendar or Christian calendar.
+The Gregorian calendar is widely used worldwide and is the calendar system used in the international standard for dates and times ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).  The solar-based Gregorian calendar is also known as the Western calendar or Christian calendar.
 
 Because the U.S. Department of State is headquartered in the United States, the majority of datelines in FRUS refer to the Gregorian calendar or have parallel date statements.
 
@@ -201,10 +201,12 @@ Because the U.S. Department of State is headquartered in the United States, the 
 
 ### calendar="haitian-republic"
 
-Official documents such as treaties may include a parallel date phrase referencing the year of the republic of Haiti (originally Hayti).
+Official documents such as treaties may include a parallel date phrase referencing the year of the republic of Haiti (formerly Hayti).
 
 ```xml
-
+<date when="1906-08-28" calendar="haitian-era">
+  August 28, year 103 of the independence
+</date>
 ```
 
 ```xml
@@ -257,6 +259,13 @@ The Solar Hijri calendar, or Persian or Iranian calendar, is a solar calendar, w
   <hi rend="italic">Khordad 29, 1306/June 20, 1927</hi>
 </date>
 ```
+
+```xml
+<date when="1938-10-09" calendar="gregorian iranian-persian">
+  October 9, 1938 (Mehrmah, 17, 1317)
+</date>
+```
+
 Month in Iranian/Persian/Solar Hijri Calendar | Variant Spellings | Persian
 --- | --- | ---
 farvardin | Farvardin, Farvardīn | فروردین
@@ -279,6 +288,8 @@ esfand | Esfand, Espand | اسفند
 
 ### calendar="japanese-nengō"
 
+The Japanese nengō is a periodization system that, during the FRUS timeframe, is based on the reign of Japanese emperors.
+
 ```xml
 <date when="1904-10-02" calendar="japanese-nengō gregorian">
   the 10th day of the 2nd month of the 37th year of Meiji (1904)
@@ -287,7 +298,7 @@ esfand | Esfand, Espand | اسفند
 
 ```xml
 <date when="1905-12-22" calendar="japanese-nengō chinese-era chinese-lunar gregorian">
-  this 22d  day of the 12th month of the 38th year of Meiji, corresponding 
+  this 22d day of the 12th month of the 38th year of Meiji, corresponding 
   to the 26th day of the 11th moon of the 31st year of Kuang Hsu 
   (December 22, 1905)
 </date>
