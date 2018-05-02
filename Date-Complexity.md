@@ -93,7 +93,7 @@ Sources:
 * Wikipedia: https://en.wikipedia.org/wiki/List_of_rulers_of_China#Qing_dynasty_(清朝)_(1644–1912)
 
 
-### calendar="chinese-lunar"
+### calendar="chinese-lunisolar"
 
 The traditional Chinese calendar is a lunisolar calendar. While it has been supplanted by the Gregorian calendar for civil purposes, the Chinese calendar is still used in the determination of community events such as festivals.
 
@@ -403,7 +403,7 @@ Source:
 * Wikipedia - List of monarchs of Korean: https://en.wikipedia.org/wiki/List_of_monarchs_of_Korea
 
 
-### calendar="korean-lunar"
+### calendar="korean-lunisolar"
 
 Derived from the Chinese calendar, the traditional Korean calendar is a lunisolar calendar.
 
