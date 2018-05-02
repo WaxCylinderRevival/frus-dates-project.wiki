@@ -2,7 +2,7 @@
 
 * [Adoption of Gregorian Calendar](#adoption-of-gregorian-calendar)
 * [Calendar Examples and Conversion Resources](#calendar-examples-and-conversion-resources)
-  - [brazil-republic](#calendarbrazil-republic)
+  - [brazilian-republic](#calendarbrazil-republic)
   - [chinese-era](#calendarchinese-era)
   - [chinese-lunisolar](#calendarchinese-lunisolar)
   - [chinese-republic](#calendarchinese-republic)
@@ -68,18 +68,18 @@ Yugoslavia | 1919
 ## Calendar Examples and Conversion Resources
 
 
-### calendar="brazil-republic"
+### calendar="brazilian-republic"
 
 Official documents such as treaties may include a parallel date phrase referring to the year in relation to the establishment of the republic of Brazil.
 
 ```xml
-<date when="1889-12-23" calendar="gregorian brazil-republic">
+<date when="1889-12-23" calendar="gregorian brazilian-republic">
   the 23d of December, 1889, first year of the Republic
 </date>
 ```
 
 ```xml
-<date when="1906-06-30" calendar="gregorian brazil-republic">
+<date when="1906-06-30" calendar="gregorian brazilian-republic">
    June 30, 1906, 18th of the Republic
 </date>
 ```
