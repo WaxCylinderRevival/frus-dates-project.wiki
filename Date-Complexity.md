@@ -585,9 +585,15 @@ Animal Order
 Official documents such as treaties may include a parallel date phrase referring to the year in relation to the independence of the United States (1776).
 
 ```xml
-
+<date when="1888-01-16" calendar="gregorian us-republic">
+  this 16th day of January, in the year of our Lord one thousand eight hundred 
+  and eighty-eight, and of the independence of the United States the one 
+  hundred and twelfth</date>
 ```
 
 ```xml
-
+<date when="1941-05-28" calendar="gregorian us-republic">
+  this 28th day of May, in the year of our Lord nineteen hundred and forty-one, 
+  and of the Independence of the United States of America the one hundred and 
+  sixty-fifth</date>
 ```
