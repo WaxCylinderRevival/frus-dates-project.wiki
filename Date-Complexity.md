@@ -448,6 +448,8 @@ Among the different Masonic calendars, _Anno Lucis_ (A.L. or A:.L:. or the year 
 
 ### calendar="papal-era"
 
+Papal era dates referred to the year in relation to the term of the current Catholic pope.
+
 ```xml
 <date when="1873-05-20" calendar="gregorian papal-era">
   die XX Maii MDCCCLXXIII Pontificatus Nostri anno vicesimo septimo
@@ -463,7 +465,7 @@ Among the different Masonic calendars, _Anno Lucis_ (A.L. or A:.L:. or the year 
 
 ### calendar="roman"
 
-The Roman calendar was used by the Roman Kingdom and Roman Republic. Roman months included three principal days: kalends (the first of the month), nones (a day between the kalends and the ides), and ides (a day prior to the middle of the month). 
+The Roman calendar was used by the Roman Kingdom and Roman Republic. Roman dates were referenced by their distance from one of three principal days: the nones (fifth or seventh, depending on the length of the month), the ides (the thirteenth or fifteenth of a month), and the kalends (the first of the next month). 
 
 ```xml
 <date when="1840-04-27" calendar="roman papal-era gregorian">
@@ -473,7 +475,10 @@ The Roman calendar was used by the Roman Kingdom and Roman Republic. Roman month
 </date>
 ```
 
+
 ### calendar="rumi"
+
+The Rumi calendar (Rumi takvim), a solar calendar based on the Julian calendar, was used by the Ottoman Empire and its successor, the Republic of Turkey, from 1839 to 1926.
 
 ```xml
 <date when="1909-05-05" calendar="rumi gregorian">
@@ -481,6 +486,25 @@ The Roman calendar was used by the Roman Kingdom and Roman Republic. Roman month
   (May 5, 1909.)
 </date>
 ```
+
+Month | Turkish | Ottoman
+--- | --- | ---
+1 | Kânûn-ı Sânî | كانون ثانی
+2 | Şubat | شباط
+3 | Mart | مارت
+4 | Nisan | نیسان
+5 | Mayıs | مایس
+6 | Haziran | حزیران
+7 | Temmuz | تموز
+8 | Ağustos | اغستوس
+9 | Eylül | ایلول
+10 | Teşrin-i Evvel | تشرین اول
+11 | Teşrin-i Sânî | تشرین ثانی
+12 | Kânûn-ı Evvel | كانون اول
+
+
+* Wikipedia - Rumi calendar: https://en.wikipedia.org/wiki/Rumi_calendar
+* Wikipedia - Conversion between the Rumi and Gregorian calendars: https://en.wikipedia.org/wiki/Rumi_calendar#Conversion_between_the_Rumi_and_Gregorian_calendars
 
 
 ### calendar="thai-era"
