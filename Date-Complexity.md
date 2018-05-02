@@ -25,6 +25,8 @@
   - [us-republic](#calendarus-republic)
 
 
+***
+
 
 ## Adoption of Gregorian Calendar
 
