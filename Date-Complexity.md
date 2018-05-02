@@ -466,7 +466,7 @@ Papal era dates referred to the year in relation to the term of the current Cath
 
 ### calendar="roman"
 
-The Roman calendar was used by the Roman Kingdom and Roman Republic. Roman dates were referenced by their duration from one of three principal days: the nones (fifth or seventh, depending on the length of the month), the ides (the thirteenth or fifteenth of a month), and the kalends (the first of the next month). 
+The Roman calendar was used by the Roman Kingdom and Roman Republic. Roman dates were referenced by their duration from one of three key days: the nones (fifth or seventh, depending on the length of the month), the ides (the thirteenth or fifteenth of a month), and the kalends (the first of the next month). 
 
 ```xml
 <date when="1840-04-27" calendar="roman papal-era gregorian">
@@ -511,13 +511,14 @@ Month | Turkish | Spelling Variants | Ottoman
 
 ### calendar="thai-era"
 
-Thailand (formerly Siam)
+Official documents such as treaties may include a parallel date phrase referring to the year in relation to the 1782 establishment of the Rattanakosin Kingdom (Siam and, later, the Kingdom of Thailand).
 
 ```xml
 <date when="1905-03-31" calendar="thai-era">
   the 31st day of March, Ratanakosindr Sok, 123
 </date>
 ```
+[Note: the 123 above refers to 123rd year of Rattanakosin Kingdom, or 1905]
 
 Reign | Name | Other Name and Spelling Variants
 --- | --- | ---
@@ -535,6 +536,34 @@ Reign | Name | Other Name and Spelling Variants
 
 ### calendar="tibetan-phugpa"
 
+Introduced in 1447, the lunisolar Tibetan phugpa calendar is modified from Indian calendar systems and based on the Kālacakra Tantra.  In the phugpa calendar, each year is associated with an element and an animal; pairings recur in 60-year cycles.
+
+Element Order
+* Fire (male aspect)
+* Fire (female aspect)
+* Earth (male aspect)
+* Earth (female aspect)
+* Iron (male aspect)
+* Iron (female aspect)
+* Water (male aspect)
+* Water (female aspect)
+* Wood (male aspect)
+* Wood (female aspect)
+
+Animal Order
+* Rabbit
+* Dragon
+* Snake
+* Horse
+* Goat
+* Monkey	
+* Rooster
+* Dog
+* Pig
+* Rat
+* Ox
+* Tiger
+
 ```xml
 <date when="1943-02-17" calendar="tibetan-phugpa gregorian">
   13th Day of 1st month, Water Sheep Year. (Corresponding to February 1943.)
@@ -547,10 +576,13 @@ Reign | Name | Other Name and Spelling Variants
 </date>
 ```
 
+* Tibetan Phugpa Calendar Converter: http://www.digitaltibetan.org/cgi-bin/phugpa.pl
+* Tibetan Calendar Mathematics: http://www2.math.uu.se/~svante/papers/calendars/tibet.pdf
+
 
 ### calendar="us-republic"
 
-Official documents such as treaties may include a parallel date phrase referring to the year in relation to the independence of the United States.
+Official documents such as treaties may include a parallel date phrase referring to the year in relation to the independence of the United States (1776).
 
 ```xml
 
