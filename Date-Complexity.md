@@ -2,7 +2,7 @@
 
 * [Adoption of Gregorian Calendar](#adoption-of-gregorian-calendar)
 * [Calendar Examples and Conversion Resources](#calendar-examples-and-conversion-resources)
-  - [brazilian-republic](#calendarbrazil-republic)
+  - [brazilian-republic](#calendarbrazilian-republic)
   - [chinese-era](#calendarchinese-era)
   - [chinese-lunisolar](#calendarchinese-lunisolar)
   - [chinese-republic](#calendarchinese-republic)
