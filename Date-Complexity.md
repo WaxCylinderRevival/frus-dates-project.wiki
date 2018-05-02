@@ -479,7 +479,7 @@ The Roman calendar was used by the Roman Kingdom and Roman Republic. Roman dates
 
 ### calendar="rumi"
 
-The Rumi calendar (Rumi takvim), a solar calendar based on the Julian calendar, was used by the Ottoman Empire and its successor, the Republic of Turkey, from 1839 to 1926.
+The Rumi calendar (Rumi takvim), a hsolar calendar based on the Julian calendar but with year one corresponding to 622 A.D., This calendar was used by the Ottoman Empire and its successor, the Republic of Turkey, from 1839 to 1926. 
 
 ```xml
 <date when="1909-05-05" calendar="rumi gregorian">
@@ -506,15 +506,31 @@ Month | Turkish | Spelling Variants | Ottoman
 
 * Wikipedia - Rumi calendar: https://en.wikipedia.org/wiki/Rumi_calendar
 * Wikipedia - Conversion between the Rumi and Gregorian calendars: https://en.wikipedia.org/wiki/Rumi_calendar#Conversion_between_the_Rumi_and_Gregorian_calendars
+* American University LibGuides - Calendar Converters: http://aub.edu.lb.libguides.com/c.php?g=276493
 
 
 ### calendar="thai-era"
+
+Thailand (formerly Siam)
 
 ```xml
 <date when="1905-03-31" calendar="thai-era">
   the 31st day of March, Ratanakosindr Sok, 123
 </date>
 ```
+
+Reign | Name | Other Name and Spelling Variants
+--- | --- | ---
+1782-1809 | Rama I | Phrabat Somdet Phra Ramathibodi Sri Sinthra, Maha Chakri Boromanat, Phra Phutthayotfa Chulalok the Great
+1809-1824 | Rama II | Phrabat Somdet Phra Ramathibodi Sri Sinthra, Maha Itsarasunthon, Phra Phutthaloetla Naphalai
+1824-1851 | Rama III | Phrabat Somdet Phra Ramathibodi Sri Sinthra, Maha Jessadabodindra, Phra Nang Klao Chao Yu Hua, Phra Maha Jesataraj Chao
+1851-1868 | Rama IV | Phrabat Somdet Phra Paramenthra, Maha Mongkut, Phra Chom Klao Chao Yu Hua
+1868-1910 | Rama V | Phrabat Somdet Phra Paraminthra, Maha Chulalongkorn, Phra Chulachomklao Chao Yu Hua, the Great, Phra Piya Maharaj
+1910-1925 | Rama VI | Phrabat Somdet Phra Paramenthra, Maha Vajiravudh, Phra Mongkut Klao Chao Yu Hua, Phra Maha Dhiraraj Chao
+1925-1935 | Rama VII | Phrabat Somdet Phra Paraminthra, Maha Prajadhipok, Phra Pok Klao Chao Yu Hua
+1935-1946 | Rama VIII | Phrabat Somdet Phra Paramenthra, Maha Ananda Mahidol, Phra Atthama Ramathibodin
+1946-2016 | Rama IX | Phrabat Somdet Phra Paraminthra, Maha Bhumibol Adulyadej, Siamindradhiraj Borommanathbobitra, the Great, Somdet Phra Phatthara Maharat
+2016-present | Rama X | Somdet Phra Chao Yu Hua, Maha Vajiralongkorn, Bodindradebayavarangkun
 
 
 ### calendar="tibetan-phugpa"
