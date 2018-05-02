@@ -2,10 +2,27 @@
 
 * [Adoption of Gregorian Calendar](#adoption-of-gregorian-calendar)
 * [Calendar Examples and Conversion Resources](#calendar-examples-and-conversion-resources)
-  - [brazil-republic](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Complexity#calendarbrazil-republic)
-  - [chinese-era](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Complexity#calendarchinese-era)
-  - [chinese-lunisolar](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Complexity#calendarchinese-lunisolar)
-  - 
+  - [brazil-republic](#calendarbrazil-republic)
+  - [chinese-era](#calendarchinese-era)
+  - [chinese-lunisolar](#calendarchinese-lunisolar)
+  - [chinese-republic](#calendarchinese-republic)
+  - [ethiopian-geez](#calendarethiopian-geez)
+  - [gregorian](#calendargregorian)
+  - [haitian-republic](#calendarhaitian-republic)
+  - [hijri](#calendarhijri)
+  - [iranian-persian](#calendariranian-persian-also-known-as-solar-hijri)
+  - [japanese-nengō](#calendarjapanese-nengō)
+  - [julian](#calendarjulian)
+  - [korean-era](#calendarkorean-era)
+  - [korean-lunisolar](#calendarkorean-lunisolar)
+  - [liberian-republic](#calendarliberian-republic)
+  - [masonic-anno-lucis](#calendarmasonic-anno-lucis)
+  - [papal-era](#calendarpapal-era)
+  - [roman](#calendarroman)
+  - [rumi](#calendarrumi)
+  - [thai-era](#calendarthai-era)
+  - [tibetan-phugpa](#calendartibetan-phugpa)
+  - [us-republic](#calendarus-republic)
 
 
 
