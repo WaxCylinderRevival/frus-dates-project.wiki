@@ -488,20 +488,20 @@ The Rumi calendar (Rumi takvim), a solar calendar based on the Julian calendar, 
 </date>
 ```
 
-Month | Turkish | Ottoman
---- | --- | ---
-1 | Kânûn-ı Sânî | كانون ثانی
-2 | Şubat | شباط
-3 | Mart | مارت
-4 | Nisan | نیسان
-5 | Mayıs | مایس
-6 | Haziran | حزیران
-7 | Temmuz | تموز
-8 | Ağustos | اغستوس
-9 | Eylül | ایلول
-10 | Teşrin-i Evvel | تشرین اول
-11 | Teşrin-i Sânî | تشرین ثانی
-12 | Kânûn-ı Evvel | كانون اول
+Month | Turkish | Spelling Variants | Ottoman
+--- | --- | --- | ---
+1 | Kânûn-ı Sânî | Kanun-i Sani | كانون ثانی
+2 | Şubat | Subat | شباط
+3 | Mart |  | مارت
+4 | Nisan | | نیسان
+5 | Mayıs | Mayis | مایس
+6 | Haziran | | حزیران
+7 | Temmuz | | تموز
+8 | Ağustos | Agustos | اغستوس
+9 | Eylül | Eylul | ایلول
+10 | Teşrin-i Evvel | Tesrin-i Evvel | تشرین اول
+11 | Teşrin-i Sânî | Tesrin-i Sani | تشرین ثانی
+12 | Kânûn-ı Evvel | Kanun-i Evvel | كانون اول
 
 
 * Wikipedia - Rumi calendar: https://en.wikipedia.org/wiki/Rumi_calendar
