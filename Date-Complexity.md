@@ -421,15 +421,16 @@ Derived from the Chinese calendar, the traditional Korean calendar is a lunisola
 Official documents such as treaties may include a parallel date phrase referencing the year of the republic of Liberia.
 
 ```xml
-
-```
-
-```xml
-
+<date when="1930-04-07" calendar="gregorian liberian-republic">
+  this 7th day of April in the Year of our Lord One Thousand Nine
+  Hundred and Thirty and of the Republic the Eighty-Third
+</date>
 ```
 
 
 ### calendar="masonic-anno-lucis"
+
+Among the different Masonic calendars, _Anno Lucis_ (A.L. or A:.L:. or the year of light) is used by Freemasons in Scotland, England, Ireland, France, Germany, and the United States. The “year of light” refers to a particular Biblical interpretation of the creation of the world (~4000 BCE).
 
 ```xml
 <date when="1865-06-18" ana="#date_undated-inferred-from-document-content" calendar="masonic-anno-lucis">
@@ -442,6 +443,35 @@ Official documents such as treaties may include a parallel date phrase referenci
   <hi rend="italic">16th day of the 3d month, in the year of light</hi> 5865</date>
 ```
 
+* Masonic Calendar: https://www.masonic-lodge-of-education.com/masonic-calendar.html
+
+
+### calendar="papal-era"
+
+```xml
+<date when="1873-05-20" calendar="gregorian papal-era">
+  die XX Maii MDCCCLXXIII Pontificatus Nostri anno vicesimo septimo
+</date>
+```
+
+```xml
+<date when="1853-07-29" calendar="gregorian papal-era">
+  the 29th day of July, 1853, in the eighth year of our pontificate
+</date>
+```
+
+
+### calendar="roman"
+
+
+
+```xml
+<date when="1840-04-27" calendar="roman papal-era gregorian">
+  in the year of the incarnation of our Lord, one thousand eight hundred 
+  and forty, on the fifth day before the kalends of May (27th April, 1840), 
+  in the tenth year of our pontificate
+</date>
+```
 
 ### calendar="rumi"
 
