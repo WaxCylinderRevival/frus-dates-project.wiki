@@ -463,7 +463,7 @@ Among the different Masonic calendars, _Anno Lucis_ (A.L. or A:.L:. or the year 
 
 ### calendar="roman"
 
-
+The Roman calendar was used by the Roman Kingdom and Roman Republic. Roman months included three principal days: kalends (the first of the month), nones (a day between the kalends and the ides), and ides (a day prior to the middle of the month). 
 
 ```xml
 <date when="1840-04-27" calendar="roman papal-era gregorian">
