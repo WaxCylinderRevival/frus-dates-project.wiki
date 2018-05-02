@@ -466,7 +466,7 @@ Papal era dates referred to the year in relation to the term of the current Cath
 
 ### calendar="roman"
 
-The Roman calendar was used by the Roman Kingdom and Roman Republic. Roman dates were referenced by their distance from one of three principal days: the nones (fifth or seventh, depending on the length of the month), the ides (the thirteenth or fifteenth of a month), and the kalends (the first of the next month). 
+The Roman calendar was used by the Roman Kingdom and Roman Republic. Roman dates were referenced by their duration from one of three principal days: the nones (fifth or seventh, depending on the length of the month), the ides (the thirteenth or fifteenth of a month), and the kalends (the first of the next month). 
 
 ```xml
 <date when="1840-04-27" calendar="roman papal-era gregorian">
