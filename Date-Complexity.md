@@ -434,7 +434,8 @@ Official documents such as treaties may include a parallel date phrase referenci
 Among the different Masonic calendars, _Anno Lucis_ (A.L. or A:.L:. or the year of light) is used by Freemasons in Scotland, England, Ireland, France, Germany, and the United States. The “year of light” refers to a particular Biblical interpretation of the creation of the world (~4000 BCE).
 
 ```xml
-<date when="1865-06-18" ana="#date_undated-inferred-from-document-content" calendar="masonic-anno-lucis">
+<date when="1865-06-18" ana="#date_undated-inferred-from-document-content" 
+  calendar="masonic-anno-lucis">
   24th day of the 3d month, in the year of light 5865
 </date>
 ```
@@ -445,6 +446,7 @@ Among the different Masonic calendars, _Anno Lucis_ (A.L. or A:.L:. or the year 
 ```
 
 * Masonic Calendar: https://www.masonic-lodge-of-education.com/masonic-calendar.html
+* Wikipedia - Anno Lucis: https://en.wikipedia.org/wiki/Anno_Lucis
 
 
 ### calendar="papal-era"
