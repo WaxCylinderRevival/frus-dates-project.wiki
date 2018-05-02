@@ -10,7 +10,7 @@
   - [gregorian](#calendargregorian)
   - [haitian-republic](#calendarhaitian-republic)
   - [hijri](#calendarhijri)
-  - [iranian-persian](#calendariranian-persian-also-known-as-solar-hijri)
+  - [iranian-persian](#calendariranian-persian)
   - [japanese-nengō](#calendarjapanese-nengō)
   - [julian](#calendarjulian)
   - [korean-era](#calendarkorean-era)
@@ -288,7 +288,8 @@ Dhū al-Qa‘dah | Dhu'l-Qi'dah, Dhu'l-Qa'dah, Ḏū l-Qaʿdah, Zulqida, Zeekade
 Dhū al-Ḥijjah | Dhu al-Hijjah, Dhu'l-Hijjah, Zulhijja, Zi El-Hidjah, Zil-Hajj | ذو الحجة‎
 
 
-### calendar="iranian-persian" (also known as "Solar Hijri")
+### calendar="iranian-persian"
+#### (also known as "Solar Hijri")
 
 The Solar Hijri calendar, or Persian or Iranian calendar, is a solar calendar, whose time reckoning is tied to the Earth's movements around its sun. The Persian calendar is officially used in Iran and Afghanistan.
 
