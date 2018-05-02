@@ -551,7 +551,7 @@ Order | Element | Aspect
 9 | Wood | male
 10 | Wood | female
 
-Order | Animal Order
+Order | Animal
 --- | ---
 1 | Rabbit
 2 | Dragon
