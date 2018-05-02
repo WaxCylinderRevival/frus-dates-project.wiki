@@ -342,6 +342,7 @@ Gregorian Year | Nengō | Emperor
 
 Source: 
 * Wikipedia - List of Japanese Era Names: https://en.wikipedia.org/wiki/List_of_Japanese_era_names
+* Britannia - Chronology - Japanese: https://www.britannica.com/topic/chronology#ref523174
 
 
 ### calendar="julian"
