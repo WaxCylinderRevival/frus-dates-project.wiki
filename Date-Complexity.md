@@ -538,31 +538,32 @@ Reign | Name | Other Name and Spelling Variants
 
 Introduced in 1447, the lunisolar Tibetan phugpa calendar is modified from Indian calendar systems and based on the Kālacakra Tantra.  In the phugpa calendar, each year is associated with an element and an animal; pairings recur in 60-year cycles.
 
-Element Order
-* Fire (male aspect)
-* Fire (female aspect)
-* Earth (male aspect)
-* Earth (female aspect)
-* Iron (male aspect)
-* Iron (female aspect)
-* Water (male aspect)
-* Water (female aspect)
-* Wood (male aspect)
-* Wood (female aspect)
+Order | Element (in order) | Aspect
+--- | --- | ---
+1 | Fire | male
+2 | Fire | female
+3 | Earth | male
+4 | Earth | female
+5 | Iron | male
+6 | Iron | female 
+7 | Water | male
+8 | Water | female
+9 | Wood | male
+10 | Wood | female
 
-Animal Order
-* Rabbit
-* Dragon
-* Snake
-* Horse
-* Goat
-* Monkey	
-* Rooster
-* Dog
-* Pig
-* Rat
-* Ox
-* Tiger
+Order | Animal Order
+1 | Rabbit
+2 | Dragon
+3 | Snake
+4 | Horse
+5 | Goat
+6 | Monkey
+7 | Rooster
+8 | Dog
+9 | Pig
+10 | Rat
+11 | Ox
+12 | Tiger
 
 ```xml
 <date when="1943-02-17" calendar="tibetan-phugpa gregorian">
