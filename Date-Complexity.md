@@ -1,3 +1,14 @@
+**Table of Contents**
+
+* [Adoption of Gregorian Calendar](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Complexity#adoption-of-gregorian-calendar)
+* [Calendar Examples and Conversion Resources](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Complexity#calendar-examples-and-conversion-resources)
+  - [brazil-republic](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Complexity#calendarbrazil-republic)
+  - [chinese-era](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Complexity#calendarchinese-era)
+  - [chinese-lunisolar](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Complexity#calendarchinese-lunisolar)
+  - 
+
+
+
 ## Adoption of Gregorian Calendar
 
 ![Date Complexity: Adoption of Gregorian Calendar Compared to FRUS Publication](https://user-images.githubusercontent.com/8484286/34442085-cbadd228-ec8d-11e7-85e7-6e0b27d269c6.png)
