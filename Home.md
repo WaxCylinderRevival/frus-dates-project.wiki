@@ -32,7 +32,9 @@ This wiki is intended to provide FRUS Dates Project documentation, reference exa
 
   - [Time Complexity](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Time-Complexity)
 
-  - Date Encoding Tutorial
+  - Date Encoding Tutorials
+
+    - Date and Time Formatting
 
 - [Useful XPaths](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Useful-XPaths)
 
