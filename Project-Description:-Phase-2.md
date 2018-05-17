@@ -17,8 +17,8 @@ II. Historical Documents | 185,165 (95.98%) | 276,000 (97.15%) | +90,835 histori
 IIa. Historical Documents w/at least 1 `dateline` | 166,774 (90.00%) | 275,704 (99.89%) | +108,930 (65.32% increase) | --- | --- | ---
 IIb. Historical Documents (excluding attachments) w/at least 1 `dateline` | --- | --- | --- | 225,113 (99.71%) | 276,137 (100%) | 51,024 (22.67% increase)
 IIc. Historical Documents (excluding attachments) w/at least 1 `dateline//date` | --- | --- | --- | 224,751 (99.55%) | 276,136 (100%) | +51,385 (22.86% increase)
-III. Parent Subchapters, Chapters, Compilations (etc.) w/dateTime-min/max | 0 | 22,139 (100%) | +22,139 increase | --- | --- | ---
-III. Front and Back Matter w/dateTime-min/max | 0 | 2,539 (100%) | +2,539 increase | --- | --- | ---
+**Parent Subchapters, Chapters, Compilations (etc.) w/dateTime-min/max** | 0 | 22,139 (100%) | +22,139 increase | --- | --- | ---
+**Front and Back Matter w/dateTime-min/max** | 0 | 2,539 (100%) | +2,539 increase | --- | --- | ---
 
 [* October 21, 2016 is the date of the first FRUS-dates-project commit. October 12, 2016 is the date of the first query-based analysis of the FRUS corpus.]
 
