@@ -6,8 +6,8 @@
   - Search Product Owner: Joe Wicentowski ([@joewiz](https://github.com/joewiz))
   - Backlog Publishers: Virginia Kinniburgh, Stephanie Eckroth
 - **By the Numbers**
-  - Between October 21, 2016* and June 1, 2018, we've added at least one dateline to x historical documents (a x% increase).
-  - As of May 17, 2018, x% of historical documents (excluding attachments) in the FRUS digital archive have at least one dated dateline.
+  - Between October 21, 2016* and June 1, 2018, we've added at least one dateline to 275,704 historical documents (a 65.32% increase).
+  - As of May 17, 2018, 100% of historical documents (excluding attachments) in the FRUS digital archive have at least one dated dateline.
 
 Category | October 12, 2016 | May 17, 2018 | Change | [May 17, 2018]
 --- | --- | --- | --- | ---
@@ -16,7 +16,7 @@ I. Editorial Notes | 7,765 (4.02%) | 8,080 (2.84%) | +315 editorial notes (0.04%
 II. Historical Documents | 185,165 (95.98%) | 276,000 (97.15%) | +90,835 historical documents (49.06% increase) | ---
 IIa. Historical Documents w/at least 1 `dateline` | 166,774 (90.00%) | 275,704 (99.89%) | +108,930 (65.32% increase) | ---
 IIb. Historical Documents (excluding attachments) w/at least 1 `dateline` | --- | --- | --- | [276,137 (100%)]
-IIc. Historical Documents (excluding attachments) w/at least 1 `dateline//date` | --- | --- | --- | [276136 (100%)]
+IIc. Historical Documents (excluding attachments) w/at least 1 `dateline//date` | --- | --- | --- | [276,136 (100%)]
 
 [* October 21, 2016 is the date of the first FRUS-dates-project commit. October 12, 2016 is the date of the first query-based analysis of the FRUS corpus.]
 
