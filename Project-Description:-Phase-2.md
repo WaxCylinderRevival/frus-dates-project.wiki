@@ -21,9 +21,9 @@ IIc. Historical Documents (excluding attachments) w/at least 1 `dateline//date` 
 [* October 21, 2016 is the date of the first FRUS-dates-project commit. October 12, 2016 is the date of the first query-based analysis of the FRUS corpus.]
 
 # Project Brief
-As of May 2018, we completed the work detailed in [Phase 1](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Project-Description:-Phase-1) and 100% of historical documents have been assigned a date/date range, including those “undated” by FRUS compilers past.
+As of May 2018, we completed the work detailed in [Phase 1](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Project-Description:-Phase-1) for the existing digital corpus and newly integrated quarterly releases. 100% of historical documents have been assigned a date/date range, including those “undated” by FRUS compilers past.
 
-https://history.state.gov/search
+In December 2017, the Office of the Historian launched its new search function, which allows date searching and sorting: https://history.state.gov/search
  
 (For more on completed work and future development, please visit [Issue Tracking](https://github.com/WaxCylinderRevival/frus-dates-project/issues))
 
