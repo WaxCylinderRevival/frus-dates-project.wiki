@@ -11,9 +11,9 @@
 
 Category | October 12, 2016 | May 17, 2018 | Change | [May 17, 2018]
 --- | --- | --- | --- | ---
-**Total Documents** | 192,930  | x | +x documents (x% increase) | ---
-I. Editorial Notes | 7,765 (4.02%) | x (x%) | +x editorial notes (x% increase) | ---
-II. Historical Documents | 185,165 (95.98%) | x (x%) | +x historical documents (x% increase) | ---
+**Total Documents** | 192,930  | 284,088 | +91,158 documents (47.25% increase) | ---
+I. Editorial Notes | 7,765 (4.02%) | 8,080 (2.84%) | +315 editorial notes (0.04% increase) | ---
+II. Historical Documents | 185,165 (95.98%) | 276,000 (97.15%) | +90,835 historical documents (49.06% increase) | ---
 IIa. Historical Documents w/at least 1 `dateline` | 166,774 (90.00%) | x (x%) | +x (x% increase) | ---
 IIb. Historical Documents (excluding attachments) w/at least 1 `dateline` | --- | --- | --- | [x (x%)]
 IIc. Historical Documents (excluding attachments) w/at least 1 `dateline//date` | --- | --- | --- | [x (x%)]
