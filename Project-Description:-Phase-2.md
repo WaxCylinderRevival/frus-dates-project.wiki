@@ -24,6 +24,10 @@ IIc. Historical Documents (excluding attachments) w/at least 1 `dateline//date` 
 As of May 2018, we completed the work detailed in [Phase 1](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Project-Description:-Phase-1) for the existing digital corpus and newly integrated quarterly releases. 100% of historical documents have been assigned a date/date range, including those “undated” by FRUS compilers past.
 
 In December 2017, the Office of the Historian launched its new search function, which allows date searching and sorting: https://history.state.gov/search
+
+We developed logic for applying comprehensive dateTime ranges as `div/@frus:doc-dateTime-min` and `div/@frus:doc-dateTime-max` for parent subchapters, chapters, and compilations.
+
+We analyzed front and back matter sections, applying `div/@subtype` as well as `div/@frus:doc-dateTime-min` and `div/@frus:doc-dateTime-max`.
  
 (For more on completed work and future development, please visit [Issue Tracking](https://github.com/WaxCylinderRevival/frus-dates-project/issues))
 
