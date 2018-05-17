@@ -8,6 +8,7 @@
 - **By the Numbers**
   - Between October 21, 2016* and June 1, 2018, we've added at least one dateline to 275,704 historical documents (a 65.32% increase).
   - As of May 17, 2018, 100% of historical documents (excluding attachments) in the FRUS digital archive have at least one dated dateline.
+  - As of May 17, 2018, 303,711 (99.97%) `tei:div` have been assigned machine-readable dateTime values and are date-searchable and -sortable.
 
 Category | October 12, 2016 | May 17, 2018 | Change | August 30, 2017 | May 17, 2018 | Change |
 --- | --- | --- | --- | --- | --- | --- |
