@@ -16,7 +16,9 @@ This wiki is intended to provide FRUS Dates Project documentation, reference exa
 
 # Table of Contents
 
-- [Project Description: Phase I](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Project-Description:-Phase-1)
+- [Project Description: Phase 1](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Project-Description:-Phase-1)
+
+- [Project Description: Phase 2](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Project-Description:-Phase-2)
 
 - [Date Encoding Practices](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Encoding-Practices)
 
