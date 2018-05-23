@@ -1,3 +1,5 @@
+![](https://user-images.githubusercontent.com/8484286/40449761-85e78fcc-5ea7-11e8-972a-c44db509cb32.png)
+
 # Phase 2 Summary
 - **Timeframe**
   - October 2017 to May 2018
