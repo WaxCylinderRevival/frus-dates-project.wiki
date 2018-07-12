@@ -114,7 +114,7 @@ Reign Years | Reign Title | Other Names and Variant Spellings
 1796–1820 | Emperor Jiaqing | Rénzōng, Jiāqìng, Yóngyǎn
 1821–1850 | Emperor Daoguang | Dàoguāng, Xuānzōng, Mínníng
 1851–1861 | Emperor Xianfeng | Wénzōng, Wenzong, Yìzhǔ
-1862–1874 | Emperor Dongzhi | Mùzōng, Muzong, Zǎichún, Tongzhi, Tungchi, T’ung Chi
+1862–1874 | Emperor Dongzhi | Mùzōng, Muzong, Zǎichún, Tongzhi, Tungchi, T’ung Chi, [Dochi (?)]
 1875–1908 | Emperor Guangxu | Kuanghsü, Kuang Hsü, Kuang Sü, Dézōng, Tezong, Zǎitián
 1909–1911 | Emperor Xuantong  | Gongzōng, Pui
 
