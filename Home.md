@@ -44,7 +44,7 @@ This wiki is intended to provide FRUS Dates Project documentation, reference exa
 
     - Module 1: Date and Time Formatting
 
-    - Module 2:
+    - Module 2: Datelines, Dates, and Analytics
 
     - Module x:
 
