@@ -46,7 +46,11 @@ This wiki is intended to provide FRUS Dates Project documentation, reference exa
 
     - Module 2: Datelines, Dates, and Analytics
 
-    - Module x:
+    - Module 3: Imprecise Dates
+
+    - Module 4: Undated Documents
+
+    - Module 5: Putting It All Together
 
 - [Useful XPaths](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Useful-XPaths)
 
