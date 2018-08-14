@@ -34,6 +34,10 @@ This wiki is intended to provide FRUS Dates Project documentation, reference exa
 
   - [Date Complexity](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Complexity)
 
+    - Adoption of Gregorian calendar
+
+    - Calendar Examples and Conversion Resources
+
   - [Time Complexity](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Time-Complexity)
 
   - Date Encoding Tutorials
