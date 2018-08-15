@@ -350,26 +350,26 @@ The Japanese nengō is a periodization system that, during the _FRUS_ timeframe,
 </date>
 ```
 
-Gregorian Year | Nengō | Emperor
---- | --- | ---
-1772 | An'ei | Emperor Kōkaku, 1780–1817
-1781 | Tenmei | 
-1789 | Kansei | 
-1801 | Kyōwa | 
-1804 | Bunka | Emperor Ninkō, 1817–1846
-1818 | Bunsei | 
-1830 | Tenpō (also Tenhō) | 
-1844 | Kōka | Emperor Kōmei, 1846–1867
-1848 | Kaei | 	
-1854 | Ansei | 	
-1860 | Man'en | 	
-1861 | Bunkyū | 	
-1864 | Genji | 
-1865 | Keiō | 
-1868 | Meiji | Emperor Meiji, 1868–1912
-1912 | Taishō | Emperor Taishō, 1912–1926
-1926 | Shōwa | Emperor Shōwa, 1926–1989
-1989 | Heisei | Akihito, 1989–
+Gregorian Year | Nengō | Emperor | Variant and Other Spellings
+--- | --- | --- | ---
+1772 | An'ei | Emperor Kōkaku, 1780–1817 | 
+1781 | Tenmei |  | 
+1789 | Kansei |  | 
+1801 | Kyōwa |  | 
+1804 | Bunka | Emperor Ninkō, 1817–1846 | 
+1818 | Bunsei |  | 
+1830 | Tenpō (also Tenhō) |  | 
+1844 | Kōka | Emperor Kōmei, 1846–1867 | 
+1848 | Kaei |  | 
+1854 | Ansei | 	 | 
+1860 | Man'en |  | 	
+1861 | Bunkyū |  | 	
+1864 | Genji |  | 
+1865 | Keiō |  | 
+1868 | Meiji | Emperor Meiji, 1868–1912 | Miji
+1912 | Taishō | Emperor Taishō, 1912–1926 | 
+1926 | Shōwa | Emperor Shōwa, 1926–1989 | 
+1989 | Heisei | Akihito, 1989– | 
 
 Source: 
 * Wikipedia - List of Japanese Era Names: https://en.wikipedia.org/wiki/List_of_Japanese_era_names
