@@ -178,18 +178,18 @@ The Ethiopian Ge’ez calendar is used in Ethiopia's civil society as well as th
 
 Month in Ethopian Ge’ez Calendar | Other Names and Variant Spellings | Amharic
 --- | --- | ---
-Mäskäräm | Maskaram | መስከረም
-Ṭəqəmt | Ṭəqəmti, Teqemt, Teqemti | ጥቅምት
-Ḫədar | Hedar | ኅዳር
+Mäskäräm | Maskaram, Maskarram | መስከረም
+Ṭəqəmt | Ṭəqəmti, Teqemt, Teqemti, Tekemr | ጥቅምት
+Ḫədar | Hedar, Hadar | ኅዳር
 Taḫśaś | Tahsas, Tehsass | ታኅሣሥ
-Yäkatit | Yakatit, Läkatit, Lakatit | የካቲት
-Mägabit | Magabit | መጋቢት
-Miyazya | Mazia | ሚያዝያ
+Yäkatit | Yakatit, Läkatit, Lakatit, Yekatit | የካቲት
+Mägabit | Magabit, Makawit | መጋቢት
+Miyazya | Mazia, Miaziah | ሚያዝያ
 Gənbo | Gənbot, Genbo, Genbot | ግንቦት
-Säne | Sane | ሰኔ
+Säne | Sane, Sanni | ሰኔ
 Ḥamle | Hamle | ሐምሌ
-Nähase | Nahase | ነሐሴ
-Ṗagʷəmen | Ṗagume, Pagwemen, Pagume | ጳጐሜን, ጳጉሜ
+Nähase | Nahase, Nashi | ነሐሴ
+Ṗagʷəmen | Ṗagume, Pagwemen, Pagume, Quaggimi | ጳጐሜን, ጳጉሜ
 
 * Ethiopian calendar converter: https://calendar.zoznam.sk/ethiopian_calendar-en.php
 * TimeAndDate.com - The Ethiopian Calendar: https://www.timeanddate.com/calendar/ethiopia-calendar.html
