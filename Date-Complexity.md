@@ -182,6 +182,7 @@ Mäskäräm | Maskaram, Maskarram | መስከረም
 Ṭəqəmt | Ṭəqəmti, Teqemt, Teqemti, Tekemr | ጥቅምት
 Ḫədar | Hedar, Hadar | ኅዳር
 Taḫśaś | Tahsas, Tehsass | ታኅሣሥ
+Ṭərr | Ṭərri, Tubah, Tarr | ጥር
 Yäkatit | Yakatit, Läkatit, Lakatit, Yekatit | የካቲት
 Mägabit | Magabit, Makawit | መጋቢት
 Miyazya | Mazia, Miaziah | ሚያዝያ
