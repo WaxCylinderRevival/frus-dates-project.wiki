@@ -365,8 +365,8 @@ Gregorian Year | Nengō | Emperor | Variant and Other Spellings
 1854 | Ansei | 	 | 
 1860 | Man'en |  | 	
 1861 | Bunkyū |  | 	
-1864 | Genji |  | 
-1865 | Keiō |  | 
+1864 | Genji |  | Gengi
+1865 | Keiō |  | Ke Yu, Kaiao, 
 1868 | Meiji | Emperor Meiji, 1868–1912 | Miji
 1912 | Taishō | Emperor Taishō, 1912–1926 | 
 1926 | Shōwa | Emperor Shōwa, 1926–1989 | 
