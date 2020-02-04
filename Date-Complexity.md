@@ -90,7 +90,7 @@ Official documents such as treaties may include a parallel date phrase referring
 Prior to 1912, Chinese dating systems often referred to the reign or era of particular rulers of China.
 
 ```xml
-<date when="1904-03-09" calendar="chinese-era chinese-lunar gregorian">
+<date when="1904-03-09" calendar="chinese-era chinese-lunisolar gregorian">
   Kuanghsü XXX year, first moon, 23d day. (March 9, 1904.)
 </date>
 ```
@@ -128,13 +128,13 @@ Sources:
 The traditional Chinese calendar is a lunisolar calendar. While it has been supplanted by the Gregorian calendar for civil purposes, the Chinese calendar is still used in the determination of community events such as festivals.
 
 ```xml
-<date when="1901-10-10" calendar="chinese-lunar gregorian">
+<date when="1901-10-10" calendar="chinese-lunisolar gregorian">
   Eighth moon, 28th day (October 10, 1901)
 </date>
 ```
 
 ```xml
-<date when="1904-03-09" calendar="chinese-era chinese-lunar Gregorian">
+<date when="1904-03-09" calendar="chinese-era chinese-lunisolar Gregorian">
   Kuanghsü XXX year, first moon, 23d day. (March 9, 1904.)
 </date>
 ```
@@ -338,7 +338,7 @@ The Japanese nengō is a periodization system that, during the _FRUS_ timeframe,
 ```
 
 ```xml
-<date when="1905-12-22" calendar="japanese-nengō chinese-era chinese-lunar gregorian">
+<date when="1905-12-22" calendar="japanese-nengō chinese-era chinese-lunisolar gregorian">
   this 22d day of the 12th month of the 38th year of Meiji, corresponding 
   to the 26th day of the 11th moon of the 31st year of Kuang Hsu 
   (December 22, 1905)
