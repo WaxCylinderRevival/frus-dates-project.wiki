@@ -21,6 +21,7 @@
   - [roman](#calendarroman)
   - [rumi](#calendarrumi)
   - [thai-era](#calendarthai-era)
+  - [thai-lunisolar](#calendarthai-lunisolar)
   - [tibetan-phugpa](#calendartibetan-phugpa)
   - [us-republic](#calendarus-republic)
 
