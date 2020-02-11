@@ -560,13 +560,19 @@ Reign | Name | Other Name and Spelling Variants
 1809-1824 | Rama II | Phrabat Somdet Phra Ramathibodi Sri Sinthra, Maha Itsarasunthon, Phra Phutthaloetla Naphalai
 1824-1851 | Rama III | Phrabat Somdet Phra Ramathibodi Sri Sinthra, Maha Jessadabodindra, Phra Nang Klao Chao Yu Hua, Phra Maha Jesataraj Chao
 1851-1868 | Rama IV | Phrabat Somdet Phra Paramenthra, Maha Mongkut, Phra Chom Klao Chao Yu Hua
-1868-1910 | Rama V | Phrabat Somdet Phra Paraminthra, Maha Chulalongkorn, Phra Chulachomklao Chao Yu Hua, the Great, Phra Piya Maharaj
+1868-1910 | Rama V | Phrabat Somdet Phra Paraminthra, Maha Chulalongkorn, Phra Chulachomklao Chao Yu Hua the Great, Phra Piya Maharaj
 1910-1925 | Rama VI | Phrabat Somdet Phra Paramenthra, Maha Vajiravudh, Phra Mongkut Klao Chao Yu Hua, Phra Maha Dhiraraj Chao
 1925-1935 | Rama VII | Phrabat Somdet Phra Paraminthra, Maha Prajadhipok, Phra Pok Klao Chao Yu Hua
 1935-1946 | Rama VIII | Phrabat Somdet Phra Paramenthra, Maha Ananda Mahidol, Phra Atthama Ramathibodin
 1946-2016 | Rama IX | Phrabat Somdet Phra Paraminthra, Maha Bhumibol Adulyadej, Siamindradhiraj Borommanathbobitra, the Great, Somdet Phra Phatthara Maharat
 2016-present | Rama X | Somdet Phra Chao Yu Hua, Maha Vajiralongkorn, Bodindradebayavarangkun
 
+
+### calendar="Thai-lunisolar"
+The Thai lunar calendar is a Buddhist lunisolar calendar.  In 1888, the Thai lunar calendar was replaced by the Thai solar calendar as the legal calendar in Thailand.  It is currently used for calculating holy days and other religious and traditional events.
+
+* TimeAndDate.com - Buddhist calendar: https://www.timeanddate.com/calendar/buddhist-calendar.html
+* Wikipedia - Thai lunar calendar: https://en.wikipedia.org/wiki/Thai_lunar_calendar
 
 ### calendar="tibetan-phugpa"
 
