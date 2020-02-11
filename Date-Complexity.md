@@ -572,6 +572,13 @@ Reign | Name | Other Name and Spelling Variants
 ### calendar="thai-lunisolar"
 The Thai lunar calendar is a Buddhist lunisolar calendar.  In 1888, the Thai lunar calendar was replaced by the Thai solar calendar as the legal calendar in Thailand.  It is currently used for calculating holy days and other religious and traditional events.
 
+```xml
+<date when="1879-09-21" calendar="thai-era thai-lunisolar gregorian">
+  Sunday, 6 of waxing moon, 11th month, year of Rallit, 1st of the 
+  decade, 1241 of civil era, corresponding to September 21, 1879, 
+  of Christian era</date>
+```
+
 * TimeAndDate.com - Buddhist calendar: https://www.timeanddate.com/calendar/buddhist-calendar.html
 * Wikipedia - Thai lunar calendar: https://en.wikipedia.org/wiki/Thai_lunar_calendar
 * Wikipedia - Thai solar calendar: https://en.wikipedia.org/wiki/Thai_solar_calendar
