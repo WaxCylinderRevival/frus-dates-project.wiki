@@ -46,7 +46,13 @@ A.1.2.1. Examples:
   >January 22–23, 1943</date>
 ```
 
-* {Include #2 from/to with time range}
+* https://history.state.gov/historicaldocuments/frus1977-80v01/d19
+```xml
+<date from="1977-02-01T09:45:00-05:00" 
+  to="1977-02-01T11:00:00-05:00"
+  calendar="gregorian">
+     February 1, 1977, 9:45–11 a.m.</date>
+```
 
 
 *****
