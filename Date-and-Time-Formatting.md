@@ -17,7 +17,7 @@ Examples:
 
 ## Expressing Date and Time
 
-yyyy-mm-ddThh:mm:ss
+### yyyy-mm-ddThh:mm:ss
 [4-digit year] [hyphen] [2-digit month] [hyphen] [2-digit day] [time separator "T"] [2-digit hours] [2-digit minutes] [2-digit seconds]
 
 Examples:
@@ -25,10 +25,11 @@ Examples:
 * 11:36 am on June 6, 1951: 1951-06-06T11:30:00
 * Noon on March 4m 2001: 2001-03-04T12:00:00
 
-
+![](https://user-images.githubusercontent.com/8484286/74294961-92bd1400-4d0d-11ea-988d-be72dad7a4cf.png)
 
 ## Expressing Midnight
-yyyy-mm-ddT00:00:00
+
+### yyyy-mm-ddT00:00:00
 [4-digit year] [hyphen] [2-digit month] [hyphen] [2-digit day] [time separator "T"] 00:00:00
 
 Examples:
