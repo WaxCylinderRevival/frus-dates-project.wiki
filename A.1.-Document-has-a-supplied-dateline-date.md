@@ -31,7 +31,7 @@ A.1.1.1. Examples:
 * https://history.state.gov/historicaldocuments/frus1862/d226
 ```xml
 <date when="1862-04-14T15:00:00-04:56" calendar="gregorian">
-  <hi rend="italic">April</hi> 14, 1862—3 <hi rend="italic">p. m.</hi></date>
+  April 14, 1862—3 p. m.</date>
 ```
 
 *****
