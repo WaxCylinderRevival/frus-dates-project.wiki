@@ -36,7 +36,7 @@ A.1.1.1. Examples:
 *****
 
 
-#### A.1.2. For date ranges (such as _December 8-10, 1945_ or _June 3, 1951, 11 a.m.-1 p.m._), use **`@from`/`@to`**
+#### A.1.2. For concrete date ranges (such as _December 8-10, 1945_ or _June 3, 1951, 11 a.m.-1 p.m._), use **`@from`/`@to`**
 
 A.1.2.1. Examples:
 
