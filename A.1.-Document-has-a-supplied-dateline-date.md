@@ -12,19 +12,19 @@ A.1.1.1. Examples:
 
 * https://history.state.gov/historicaldocuments/frus1950v01/d331
 ```xml
-<date when="1950-06-08">June 8, 1950</date>
+<date when="1950-06-08" calendar="gregorian">June 8, 1950</date>
 ```
 
 * https://history.state.gov/historicaldocuments/frus1969-76v01/d4
 ```xml
-<date when="1969-04-01" 
+<date when="1969-04-01" calendar="gregorian"
   ana="#date_imprecise-inferred-from-outside-research"
   >1969</date>
 ```
 
 * https://history.state.gov/historicaldocuments/frus1969-76ve01/d249
 ```xml
-<date when="1971-01-22T17:27:00+00:00"
+<date when="1971-01-22T17:27:00+00:00" calendar="gregorian"
   >January 22, 1971, 1727Z</date>
 ```
 
@@ -43,7 +43,7 @@ A.1.2.1. Examples:
 
 * https://history.state.gov/historicaldocuments/frus1941-43/d449
 ```xml
-<date from="1943-01-22" to="1943-01-23"
+<date from="1943-01-22" to="1943-01-23" calendar="gregorian"
   >January 22–23, 1943</date>
 ```
 
@@ -69,7 +69,7 @@ A.1.3.1. Examples:
 <date notBefore="1915-04-01T00:00:00+00:00" 
   notAfter="1915-04-30T23:59:59+00:00" 
   ana="#date_imprecise-inferred-from-date-rules" 
-  when="1915-04">
+  when="1915-04" calendar="gregorian">
       <hi rend="italic">April 1915</hi>
 </date>
 ```
@@ -79,7 +79,7 @@ A.1.3.1. Examples:
 <date notBefore="1966-06-29T00:00:00-04:00" 
   notAfter="1966-06-30T23:59:59-04:00" 
   ana="#date_imprecise-inferred-from-sibling-dates" 
-  when="1966-06">June 1966</date>
+  when="1966-06" calendar="gregorian">June 1966</date>
 ```
 
 ***
