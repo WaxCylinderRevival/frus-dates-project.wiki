@@ -30,7 +30,7 @@ This wiki is intended to provide FRUS Dates Project documentation, reference exa
 
   - [Sources of Information](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/C.-Sources-of-Information)
 
-  - Date and Time Formatting
+  - [Date and Time Formatting](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-and-Time-Formatting)
 
   - [Date Complexity](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Date-Complexity)
 
