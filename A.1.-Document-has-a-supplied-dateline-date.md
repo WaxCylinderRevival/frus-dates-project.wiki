@@ -47,12 +47,13 @@ A.1.2.1. Examples:
   >January 22–23, 1943</date>
 ```
 
-* https://history.state.gov/historicaldocuments/frus1977-80v01/d19
+* https://history.state.gov/historicaldocuments/frus1955-57v13/d271
 ```xml
-<date from="1977-02-01T09:45:00-05:00" 
-  to="1977-02-01T11:00:00-05:00"
+<date from="1957-02-07T15:30:00-05:00" 
+  to="1957-02-07T19:30:00-05:00" 
+  type="conversation-or-meeting-date" 
   calendar="gregorian">
-     February 1, 1977, 9:45–11 a.m.</date>
+    February 7, 1957, 3:30–7:30 p.m.</date>
 ```
 
 
