@@ -22,16 +22,17 @@ A.1.1.1. Examples:
   >1969</date>
 ```
 
-{Try to recreate steps to find publication date of essay, include screenshots of footnote}
-
 * https://history.state.gov/historicaldocuments/frus1969-76ve01/d249
 ```xml
 <date when="1971-01-22T17:27:00+00:00"
   >January 22, 1971, 1727Z</date>
 ```
 
-* {INCLUDE #4 example with unusual time zone}
-
+* https://history.state.gov/historicaldocuments/frus1862/d226
+```xml
+<date when="1862-04-14T15:00:00-04:56" calendar="gregorian">
+  <hi rend="italic">April</hi> 14, 1862—3 <hi rend="italic">p. m.</hi></date>
+```
 
 *****
 
