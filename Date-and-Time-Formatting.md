@@ -2,8 +2,6 @@
 
 [ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html) is the international standard for representing dates and times numerically for machine-readability.  This standard can be used by anyone who wants to reduce uncertainty and confusion, especially when communicating or exchanging data internationally.
 
-![](https://user-images.githubusercontent.com/8484286/74294941-85078e80-4d0d-11ea-9577-c27aefb0f6fb.png)
-
 ## Expressing Date
 
 ### yyyy-mm-dd
@@ -36,6 +34,8 @@ Examples:
 * Midnight on December 31, 1882: 1883-01-01T00:00:00
 * Midnight on June 6, 1951: 1951-06-07T00:00:00
 * Midnight on March 4, 2001: 2001-03-05T00:00:00
+
+![](https://user-images.githubusercontent.com/8484286/74294941-85078e80-4d0d-11ea-9577-c27aefb0f6fb.png)
 
 ## Expressing Date and Time with UTC Offset
 
