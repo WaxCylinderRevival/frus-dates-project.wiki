@@ -50,7 +50,9 @@ This wiki is intended to provide FRUS Dates Project documentation, reference exa
 
     - Module 4: Undated Documents
 
-    - Module 5: Putting It All Together
+    - Practice Exercise 1
+
+    - Practice Exercise 2
 
 - [Useful XPaths](https://github.com/WaxCylinderRevival/frus-dates-project/wiki/Useful-XPaths)
 
